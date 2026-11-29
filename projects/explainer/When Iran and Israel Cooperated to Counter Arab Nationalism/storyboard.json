@@ -1,0 +1,1271 @@
+{
+  "version": 1,
+  "title": "When Iran and Israel Cooperated to Counter Arab Nationalism",
+  "language": "en",
+  "fps": 30,
+  "duration": 97.56,
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    },
+    "shah": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "square",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#7d817b",
+        "skin": "#dbb091",
+        "shirt": "#3e514d",
+        "outfit": "suit",
+        "accessory": "medal"
+      }
+    },
+    "nasser": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "square",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#2f2c2a",
+        "skin": "#c99a74",
+        "shirt": "#4a4e57",
+        "outfit": "suit",
+        "accessory": "tie",
+        "facial": "mustache"
+      }
+    },
+    "bengurion": {
+      "preset": "grandpa",
+      "look": {
+        "build": "adult",
+        "head": "round",
+        "eyes": "iris",
+        "hair": "bald",
+        "hairColor": "#f1eee8",
+        "skin": "#e8bf9c",
+        "shirt": "#c9b48a",
+        "outfit": "shirt"
+      }
+    },
+    "saddam": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#1f1c1b",
+        "skin": "#c48f68",
+        "shirt": "#565b4a",
+        "outfit": "suit",
+        "accessory": "tie",
+        "facial": "mustache"
+      }
+    }
+  },
+  "directedBy": "Wendy explainer production",
+  "scenes": [
+    {
+      "id": "s1-embassy-hook",
+      "start": 0,
+      "end": 5.66,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/embassy-hook.svg"
+      },
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "facing": "right",
+          "enter": "fade",
+          "x": 0.16,
+          "y": 0.97,
+          "size": 0.34,
+          "pose": "shrug",
+          "expression": "smug",
+          "at": "@Officially"
+        }
+      ],
+      "actions": [],
+      "props": [
+        {
+          "name": "stamp_not_exist",
+          "x": 0.63,
+          "y": 0.735,
+          "size": 0.3,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@Officially"
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "cut",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s2-map-1948",
+      "start": 5.66,
+      "end": 9.4,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-1948.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.03
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s3-map-nasser",
+      "start": 9.4,
+      "end": 15.98,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-nasser.svg"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "nasser",
+          "x": 0.2,
+          "y": 0.97,
+          "size": 0.38,
+          "pose": "explain",
+          "expression": "determined",
+          "facing": "right",
+          "enter": "fade",
+          "at": "@Gamal"
+        }
+      ],
+      "actions": [
+        {
+          "who": "nasser",
+          "at": "@uniting",
+          "pose": "fist",
+          "expression": "proud"
+        }
+      ],
+      "props": [],
+      "texts": [
+        {
+          "text": "ARAB NATIONALISM",
+          "style": "label",
+          "at": "@nationalism",
+          "x": 0.62,
+          "y": 0.69
+        }
+      ],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.03,
+          1.03
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s4-bengurion-office",
+      "start": 15.98,
+      "end": 21.49,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/bengurion-office.svg"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "bengurion",
+          "x": 0.34,
+          "y": 0.97,
+          "size": 0.72,
+          "pose": "think",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none",
+          "emote": "idea",
+          "emoteAt": "@plan"
+        }
+      ],
+      "actions": [
+        {
+          "who": "bengurion",
+          "at": "@plan",
+          "pose": "point_up",
+          "expression": "determined"
+        }
+      ],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.04
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s5-map-inner",
+      "start": 21.49,
+      "end": 23.28,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-inner.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s6-map-outer",
+      "start": 23.28,
+      "end": 32.18,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-outer.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "check",
+          "x": 0.2568,
+          "y": 0.3387,
+          "size": 0.09,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@Turkey"
+        },
+        {
+          "name": "check",
+          "x": 0.3919,
+          "y": 0.7779999999999999,
+          "size": 0.09,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@Ethiopia"
+        },
+        {
+          "name": "check",
+          "x": 0.7973,
+          "y": 0.431,
+          "size": 0.13,
+          "enter": "pop",
+          "motion": "pulse",
+          "at": "@Iran"
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s7-map-doctrine",
+      "start": 32.18,
+      "end": 34.1,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-doctrine.svg"
+      },
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "facing": "right",
+          "enter": "fade",
+          "x": 0.11,
+          "y": 0.97,
+          "size": 0.3,
+          "pose": "point",
+          "expression": "happy",
+          "at": 0.04
+        }
+      ],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s8-shah-palace",
+      "start": 34.1,
+      "end": 38.19,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/shah-palace.svg"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "shah",
+          "x": 0.3,
+          "y": 0.97,
+          "size": 0.72,
+          "pose": "idle",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none",
+          "emote": "exclaim",
+          "emoteAt": "@threat"
+        }
+      ],
+      "actions": [
+        {
+          "who": "shah",
+          "at": "@Nasser",
+          "expression": "worried"
+        }
+      ],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s8b-shah-recognizes",
+      "start": 38.19,
+      "end": 42.41,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/shah-palace.svg"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "shah",
+          "x": 0.3,
+          "y": 0.97,
+          "size": 0.72,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "actions": [
+        {
+          "who": "shah",
+          "at": "@recognized",
+          "pose": "present",
+          "expression": "smug"
+        }
+      ],
+      "props": [
+        {
+          "name": "scroll",
+          "x": 0.77,
+          "y": 0.55,
+          "size": 0.22,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@recognized",
+          "label": "Israel: yes"
+        },
+        {
+          "name": "stamp_not_exist",
+          "x": 0.77,
+          "y": 0.56,
+          "size": 0.3,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@officially"
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "cut",
+      "camera": {
+        "zoom": [
+          1.035,
+          1.035
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s9-embassy-mission",
+      "start": 42.41,
+      "end": 47.12,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/embassy-mission.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "magnifier",
+          "x": 0.43,
+          "y": 0.585,
+          "size": 0.16,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@mission"
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s10-trident-file",
+      "start": 47.12,
+      "end": 53.15,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/trident-file.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "dagger",
+          "x": 0.264,
+          "y": 0.6,
+          "size": 0.3,
+          "rotate": -14,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@Israel",
+          "move": [
+            {
+              "at": "@pact",
+              "duration": 0.7,
+              "x": 0.42,
+              "y": 0.6,
+              "facing": "keep",
+              "ease": "power2.out"
+            }
+          ]
+        },
+        {
+          "name": "dagger",
+          "x": 0.5,
+          "y": 0.59,
+          "size": 0.32,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@Iran"
+        },
+        {
+          "name": "dagger",
+          "x": 0.736,
+          "y": 0.6,
+          "size": 0.3,
+          "rotate": 14,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@Turkey",
+          "move": [
+            {
+              "at": "@pact",
+              "duration": 0.7,
+              "x": 0.58,
+              "y": 0.6,
+              "facing": "keep",
+              "ease": "power2.out"
+            }
+          ]
+        }
+      ],
+      "texts": [
+        {
+          "text": "TRIDENT",
+          "style": "big",
+          "at": "@called",
+          "x": 0.5,
+          "y": 0.745
+        }
+      ],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s10b-trident-shared",
+      "start": 53.15,
+      "end": 57.03,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/trident-file.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "dagger",
+          "x": 0.42,
+          "y": 0.6,
+          "size": 0.3,
+          "rotate": -14,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "dagger",
+          "x": 0.5,
+          "y": 0.59,
+          "size": 0.32,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "dagger",
+          "x": 0.58,
+          "y": 0.6,
+          "size": 0.3,
+          "rotate": 14,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "eye",
+          "x": 0.18,
+          "y": 0.76,
+          "size": 0.13,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@spies"
+        },
+        {
+          "name": "lock",
+          "x": 0.5,
+          "y": 0.76,
+          "size": 0.13,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@secrets"
+        },
+        {
+          "name": "target",
+          "x": 0.82,
+          "y": 0.76,
+          "size": 0.13,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@joint"
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "cut",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s11-map-trade",
+      "start": 57.03,
+      "end": 63.22,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-trade.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "barrel",
+          "x": 0.7432,
+          "y": 0.4657,
+          "size": 0.09,
+          "enter": "pop",
+          "motion": "none",
+          "at": 0.04,
+          "label": "Oil",
+          "out": "@farming",
+          "move": [
+            {
+              "at": 0.6,
+              "duration": 0.57,
+              "x": 0.6264,
+              "y": 0.4337,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 1.21,
+              "duration": 0.57,
+              "x": 0.5095,
+              "y": 0.42600000000000005,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 1.82,
+              "duration": 0.57,
+              "x": 0.3926,
+              "y": 0.44279999999999997,
+              "facing": "keep",
+              "ease": "linear"
+            }
+          ]
+        },
+        {
+          "name": "tractor",
+          "x": 0.2757,
+          "y": 0.549,
+          "size": 0.1,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@farming",
+          "move": [
+            {
+              "at": 3.94,
+              "duration": 0.45,
+              "x": 0.3926,
+              "y": 0.5078,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 4.43,
+              "duration": 0.45,
+              "x": 0.5095,
+              "y": 0.4910000000000001,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 4.91,
+              "duration": 0.45,
+              "x": 0.6264,
+              "y": 0.49870000000000003,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 5.38,
+              "duration": 0.45,
+              "x": 0.7432,
+              "y": 0.5307000000000001,
+              "facing": "keep",
+              "ease": "linear"
+            }
+          ]
+        },
+        {
+          "name": "shield",
+          "x": 0.2757,
+          "y": 0.484,
+          "size": 0.08,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@military",
+          "move": [
+            {
+              "at": 4.55,
+              "duration": 0.38,
+              "x": 0.3926,
+              "y": 0.44279999999999997,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 4.96,
+              "duration": 0.38,
+              "x": 0.5095,
+              "y": 0.42600000000000005,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 5.36,
+              "duration": 0.38,
+              "x": 0.6264,
+              "y": 0.4337,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 5.86,
+              "duration": 0.38,
+              "x": 0.7432,
+              "y": 0.4657,
+              "facing": "keep",
+              "ease": "linear"
+            }
+          ]
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s12-map-cows",
+      "start": 63.22,
+      "end": 66.97,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-cows.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "plane",
+          "x": 0.2757,
+          "y": 0.459,
+          "size": 0.15,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@Israel",
+          "move": [
+            {
+              "at": 2.14,
+              "duration": 0.32,
+              "x": 0.3926,
+              "y": 0.41779999999999995,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 2.47,
+              "duration": 0.4,
+              "x": 0.5095,
+              "y": 0.401,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 2.9,
+              "duration": 0.4,
+              "x": 0.6264,
+              "y": 0.40869999999999995,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 3.3,
+              "duration": 0.4,
+              "x": 0.7432,
+              "y": 0.4407,
+              "facing": "keep",
+              "ease": "linear"
+            }
+          ]
+        },
+        {
+          "name": "cow",
+          "x": 0.2757,
+          "y": 0.41400000000000003,
+          "size": 0.1,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@flew",
+          "move": [
+            {
+              "at": 2.14,
+              "duration": 0.32,
+              "x": 0.3926,
+              "y": 0.37279999999999996,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 2.47,
+              "duration": 0.4,
+              "x": 0.5095,
+              "y": 0.35600000000000004,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 2.9,
+              "duration": 0.4,
+              "x": 0.6264,
+              "y": 0.36369999999999997,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 3.3,
+              "duration": 0.4,
+              "x": 0.7432,
+              "y": 0.3957,
+              "facing": "keep",
+              "ease": "linear"
+            }
+          ]
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s13-kurds-iraq",
+      "start": 66.97,
+      "end": 71.19,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/kurds-iraq.svg"
+      },
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "facing": "right",
+          "enter": "fade",
+          "x": 0.2,
+          "y": 0.97,
+          "size": 0.34,
+          "pose": "explain",
+          "expression": "excited",
+          "at": 0.08,
+          "emote": "exclaim",
+          "emoteAt": "@boldest"
+        }
+      ],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s14-kurds-rebels",
+      "start": 71.19,
+      "end": 74.6,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/kurds-rebels.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s15-kurds-route",
+      "start": 74.6,
+      "end": 77.36,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/kurds-route.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s16-algiers-1975",
+      "start": 77.36,
+      "end": 81.25,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/algiers-1975.svg"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "shah",
+          "x": 0.3,
+          "y": 0.97,
+          "size": 0.62,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        },
+        {
+          "who": "saddam",
+          "x": 0.7,
+          "y": 0.97,
+          "size": 0.62,
+          "pose": "idle",
+          "expression": "smug",
+          "facing": "left",
+          "enter": "fade",
+          "at": "@Saddam"
+        }
+      ],
+      "actions": [
+        {
+          "who": "shah",
+          "at": "@deal",
+          "pose": "present",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        {
+          "name": "handshake",
+          "x": 0.5,
+          "y": 0.74,
+          "size": 0.22,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@Hussein"
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.03
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s16b-route-held",
+      "start": 81.25,
+      "end": 82.18,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/kurds-route.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s17-kurds-dropped",
+      "start": 82.18,
+      "end": 85.43,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/kurds-dropped.svg"
+      },
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "facing": "right",
+          "enter": "fade",
+          "x": 0.2,
+          "y": 0.97,
+          "size": 0.34,
+          "pose": "cross",
+          "expression": "angry",
+          "at": "@Israel",
+          "emote": "anger",
+          "emoteAt": "@betrayal"
+        }
+      ],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s18-embassy-1979",
+      "start": 85.43,
+      "end": 89.17,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/embassy-1979.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [
+        {
+          "text": "1979",
+          "style": "big",
+          "at": 0.23,
+          "x": 0.5,
+          "y": 0.42
+        }
+      ],
+      "light": "none",
+      "transition": "flash",
+      "camera": {
+        "zoom": [
+          1,
+          1.04
+        ],
+        "drift": false,
+        "shake": [
+          0.23,
+          "@revolution",
+          "@swept"
+        ]
+      }
+    },
+    {
+      "id": "s19-embassy-ties",
+      "start": 89.17,
+      "end": 94.53,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/embassy-ties.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "cross",
+          "x": 0.432,
+          "y": 0.567,
+          "size": 0.1,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@cut"
+        },
+        {
+          "name": "stamp_not_exist",
+          "x": 0.63,
+          "y": 0.735,
+          "size": 0.3,
+          "enter": "pop",
+          "motion": "none",
+          "at": "@officially"
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.03
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s20-embassy-closed",
+      "start": 94.53,
+      "end": 95.92,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/embassy-closed.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "stamp_not_exist",
+          "x": 0.63,
+          "y": 0.735,
+          "size": 0.3,
+          "enter": "none",
+          "motion": "none",
+          "at": 0.55
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.03,
+          1.03
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "s21-embassy-palestine",
+      "start": 95.92,
+      "end": 97.56,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/embassy-palestine.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.03,
+          1.06
+        ],
+        "drift": false
+      }
+    }
+  ],
+  "inputsHash": "499bd5508720",
+  "captionsByFormat": {
+    "shorts": true
+  },
+  "endHold": 1.2,
+  "captions": {
+    "enabled": true,
+    "style": "box",
+    "fontSize": 54,
+    "maxChars": 19,
+    "position": 0.128
+  }
+}

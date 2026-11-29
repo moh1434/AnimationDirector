@@ -1,0 +1,1306 @@
+{
+  "version": 1,
+  "title": "عندما تعاونت إيران وإسرائيل في مواجهة القومية العربية",
+  "language": "ar",
+  "fps": 30,
+  "duration": 153.17,
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    },
+    "shah": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "square",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#7d817b",
+        "skin": "#dbb091",
+        "shirt": "#3e514d",
+        "outfit": "suit",
+        "accessory": "medal"
+      }
+    },
+    "nasser": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "square",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#2f2c2a",
+        "skin": "#c99a74",
+        "shirt": "#4a4e57",
+        "outfit": "suit",
+        "accessory": "tie",
+        "facial": "mustache"
+      }
+    },
+    "bengurion": {
+      "preset": "grandpa",
+      "look": {
+        "build": "adult",
+        "head": "round",
+        "eyes": "iris",
+        "hair": "bald",
+        "hairColor": "#f1eee8",
+        "skin": "#e8bf9c",
+        "shirt": "#c9b48a",
+        "outfit": "shirt"
+      }
+    },
+    "saddam": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#1f1c1b",
+        "skin": "#c48f68",
+        "shirt": "#565b4a",
+        "outfit": "suit",
+        "accessory": "tie",
+        "facial": "mustache"
+      }
+    }
+  },
+  "directedBy": "adapted from When Iran and Israel Cooperated to Counter Arab Nationalism",
+  "scenes": [
+    {
+      "id": "s1-embassy-hook",
+      "start": 0,
+      "end": 7.26,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/embassy-hook.svg"
+      },
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "facing": "right",
+          "enter": "fade",
+          "x": 0.16,
+          "y": 0.97,
+          "size": 0.34,
+          "pose": "shrug",
+          "expression": "smug",
+          "at": 5.09
+        }
+      ],
+      "actions": [],
+      "props": [
+        {
+          "name": "stamp_not_exist",
+          "x": 0.63,
+          "y": 0.735,
+          "size": 0.3,
+          "enter": "pop",
+          "motion": "none",
+          "at": 5.09
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "cut",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ],
+        "drift": false
+      },
+      "text": "على مدى ثلاثين عاماً تقريباً، كانت لإسرائيل سفارة في إيران. لكن ليس بشكل رسمي."
+    },
+    {
+      "id": "s2-map-1948",
+      "start": 7.26,
+      "end": 13.52,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-1948.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.03
+        ],
+        "drift": false
+      },
+      "text": "في عام ألف وتسعمئة وثمانية وأربعين، كانت إسرائيل محاطة بجيرانٍ"
+    },
+    {
+      "id": "s3-map-nasser",
+      "start": 13.52,
+      "end": 21.83,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-nasser.svg"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "nasser",
+          "x": 0.2,
+          "y": 0.97,
+          "size": 0.38,
+          "pose": "explain",
+          "expression": "determined",
+          "facing": "right",
+          "enter": "fade",
+          "at": 0.38
+        }
+      ],
+      "actions": [
+        {
+          "who": "nasser",
+          "at": 2.29,
+          "pose": "fist",
+          "expression": "proud"
+        }
+      ],
+      "props": [],
+      "texts": [
+        {
+          "text": "القومية العربية",
+          "style": "label",
+          "at": 6.16,
+          "x": 0.62,
+          "y": 0.69
+        }
+      ],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.03,
+          1.03
+        ],
+        "drift": false
+      },
+      "text": "عرب معادين. ثم بدأ الرئيس المصري جمال عبد الناصر يوَحِد العالم العربي حول فكرة القومية العربية."
+    },
+    {
+      "id": "s4-bengurion-office",
+      "start": 21.83,
+      "end": 28.68,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/bengurion-office.svg"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "bengurion",
+          "x": 0.34,
+          "y": 0.97,
+          "size": 0.72,
+          "pose": "think",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none",
+          "emote": "idea",
+          "emoteAt": 5.64
+        }
+      ],
+      "actions": [
+        {
+          "who": "bengurion",
+          "at": 5.64,
+          "pose": "point_up",
+          "expression": "determined"
+        }
+      ],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.04
+        ],
+        "drift": false
+      },
+      "text": "وضع ديفيد بن غوريون، أول رئيس وزراء لإسرائيل، استراتيجية تقوم على فكرة"
+    },
+    {
+      "id": "s5-map-inner",
+      "start": 28.68,
+      "end": 32.38,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-inner.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "text": "بسيطة. إذا كانت الدول العربية المحيطة بإسرائيل"
+    },
+    {
+      "id": "s6-map-outer",
+      "start": 32.38,
+      "end": 49.07,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-outer.svg"
+      },
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "facing": "right",
+          "enter": "fade",
+          "x": 0.11,
+          "y": 0.97,
+          "size": 0.3,
+          "pose": "point",
+          "expression": "happy",
+          "at": 4.22
+        }
+      ],
+      "actions": [],
+      "props": [
+        {
+          "name": "check",
+          "x": 0.2568,
+          "y": 0.3387,
+          "size": 0.09,
+          "enter": "pop",
+          "motion": "none",
+          "at": 9.48
+        },
+        {
+          "name": "check",
+          "x": 0.3919,
+          "y": 0.7779999999999999,
+          "size": 0.09,
+          "enter": "pop",
+          "motion": "none",
+          "at": 10.02
+        },
+        {
+          "name": "check",
+          "x": 0.7973,
+          "y": 0.431,
+          "size": 0.13,
+          "enter": "pop",
+          "motion": "pulse",
+          "at": 13.25
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "text": "معادية لها، فلماذا لا تبحث عن حلفاء في الدائرة الأبعد، أي الدول غير العربية الواقعة على أطراف المنطقة، مثل تركيا وإثيوبيا، والأهم من ذلك كله، إيران؟ وأُطلق على هذه الاستراتيجية اسم:"
+    },
+    {
+      "id": "s7-map-doctrine",
+      "start": 49.07,
+      "end": 52.35,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-doctrine.svg"
+      },
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "facing": "right",
+          "enter": "none",
+          "x": 0.11,
+          "y": 0.97,
+          "size": 0.3,
+          "pose": "point",
+          "expression": "happy",
+          "at": 0.15
+        }
+      ],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "text": "عقيدة الأطراف."
+    },
+    {
+      "id": "s8-shah-palace",
+      "start": 52.35,
+      "end": 60.28,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/shah-palace.svg"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "shah",
+          "x": 0.3,
+          "y": 0.97,
+          "size": 0.72,
+          "pose": "idle",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none",
+          "emote": "exclaim",
+          "emoteAt": 6.72
+        }
+      ],
+      "actions": [
+        {
+          "who": "shah",
+          "at": 4.32,
+          "expression": "worried"
+        }
+      ],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ],
+        "drift": false
+      },
+      "text": "وكان شاه إيران يُصغي، لأنه هو الآخر رأى في عبد الناصر تهديداً. في عام ألف"
+    },
+    {
+      "id": "s8b-shah-recognizes",
+      "start": 60.28,
+      "end": 65.61,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/shah-palace.svg"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "shah",
+          "x": 0.3,
+          "y": 0.97,
+          "size": 0.72,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "actions": [
+        {
+          "who": "shah",
+          "at": 1.6,
+          "pose": "present",
+          "expression": "smug"
+        }
+      ],
+      "props": [
+        {
+          "name": "scroll",
+          "x": 0.77,
+          "y": 0.55,
+          "size": 0.22,
+          "enter": "pop",
+          "motion": "none",
+          "at": 1.6,
+          "label": "اعتراف صامت"
+        },
+        {
+          "name": "stamp_not_exist",
+          "x": 0.77,
+          "y": 0.56,
+          "size": 0.3,
+          "enter": "pop",
+          "motion": "none",
+          "at": 4.62
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "cut",
+      "camera": {
+        "zoom": [
+          1.035,
+          1.035
+        ],
+        "drift": false
+      },
+      "text": "وتسعمئة وخمسين، اعترفت إيران بإسرائيل بصمت، لكن بشكل غير رسمي."
+    },
+    {
+      "id": "s9-embassy-mission",
+      "start": 65.61,
+      "end": 74,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/embassy-mission.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "magnifier",
+          "x": 0.43,
+          "y": 0.585,
+          "size": 0.16,
+          "enter": "pop",
+          "motion": "none",
+          "at": 1.26
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ],
+        "drift": false
+      },
+      "text": "فقد كانت البعثة الإسرائيلية في طهران بمثابة سفارة في كل شيء إلا الاسم."
+    },
+    {
+      "id": "s10-trident-file",
+      "start": 74,
+      "end": 85.43,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/trident-file.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "dagger",
+          "x": 0.264,
+          "y": 0.6,
+          "size": 0.3,
+          "rotate": -14,
+          "enter": "pop",
+          "motion": "none",
+          "at": 3.94,
+          "move": [
+            {
+              "at": 6.67,
+              "duration": 1.06,
+              "x": 0.42,
+              "y": 0.6,
+              "facing": "keep",
+              "ease": "power2.out"
+            }
+          ]
+        },
+        {
+          "name": "dagger",
+          "x": 0.5,
+          "y": 0.59,
+          "size": 0.32,
+          "enter": "pop",
+          "motion": "none",
+          "at": 4.7
+        },
+        {
+          "name": "dagger",
+          "x": 0.736,
+          "y": 0.6,
+          "size": 0.3,
+          "rotate": 14,
+          "enter": "pop",
+          "motion": "none",
+          "at": 4.9,
+          "move": [
+            {
+              "at": 6.67,
+              "duration": 1.06,
+              "x": 0.58,
+              "y": 0.6,
+              "facing": "keep",
+              "ease": "power2.out"
+            }
+          ]
+        }
+      ],
+      "texts": [
+        {
+          "text": "ترايدنت",
+          "style": "big",
+          "at": 7.25,
+          "x": 0.5,
+          "y": 0.745
+        }
+      ],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "text": "في عام ألف وتسعمئة وثمانية وخمسين، شكّلت إسرائيل وإيران وتركيا حلفاً استخباراتياً سريا يُدعى ترايدنت، أي الرمح الثلاثي،"
+    },
+    {
+      "id": "s10b-trident-shared",
+      "start": 85.43,
+      "end": 91.9,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/trident-file.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "dagger",
+          "x": 0.42,
+          "y": 0.6,
+          "size": 0.3,
+          "rotate": -14,
+          "enter": "none",
+          "motion": "none",
+          "at": 0.07
+        },
+        {
+          "name": "dagger",
+          "x": 0.5,
+          "y": 0.59,
+          "size": 0.32,
+          "enter": "none",
+          "motion": "none",
+          "at": 0.07
+        },
+        {
+          "name": "dagger",
+          "x": 0.58,
+          "y": 0.6,
+          "size": 0.3,
+          "rotate": 14,
+          "enter": "none",
+          "motion": "none",
+          "at": 0.07
+        },
+        {
+          "name": "eye",
+          "x": 0.18,
+          "y": 0.76,
+          "size": 0.13,
+          "enter": "pop",
+          "motion": "none",
+          "at": 0.88
+        },
+        {
+          "name": "lock",
+          "x": 0.5,
+          "y": 0.76,
+          "size": 0.13,
+          "enter": "pop",
+          "motion": "none",
+          "at": 2.52
+        },
+        {
+          "name": "target",
+          "x": 0.82,
+          "y": 0.76,
+          "size": 0.13,
+          "enter": "pop",
+          "motion": "none",
+          "at": 4.15
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "cut",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "text": "يحتوي على جواسيس مشتركين، وأسرار مشتركة، وعمليات مشتركة."
+    },
+    {
+      "id": "s11-map-trade",
+      "start": 91.9,
+      "end": 100.99,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-trade.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "barrel",
+          "x": 0.7432,
+          "y": 0.4657,
+          "size": 0.09,
+          "enter": "pop",
+          "motion": "none",
+          "at": 0.04,
+          "label": "نفط",
+          "out": 3.92,
+          "move": [
+            {
+              "at": 0.55,
+              "duration": 0.55,
+              "x": 0.6264,
+              "y": 0.4337,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 1.11,
+              "duration": 0.55,
+              "x": 0.5095,
+              "y": 0.426,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 1.67,
+              "duration": 0.57,
+              "x": 0.3926,
+              "y": 0.4428,
+              "facing": "keep",
+              "ease": "linear"
+            }
+          ]
+        },
+        {
+          "name": "tractor",
+          "x": 0.2757,
+          "y": 0.549,
+          "size": 0.1,
+          "enter": "pop",
+          "motion": "none",
+          "at": 3.92,
+          "move": [
+            {
+              "at": 4.92,
+              "duration": 0.88,
+              "x": 0.3926,
+              "y": 0.5078,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 5.81,
+              "duration": 0.97,
+              "x": 0.5095,
+              "y": 0.4910000000000001,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 6.79,
+              "duration": 0.97,
+              "x": 0.6264,
+              "y": 0.49870000000000003,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 8.03,
+              "duration": 0.885,
+              "x": 0.7432,
+              "y": 0.5307000000000001,
+              "facing": "keep",
+              "ease": "linear"
+            }
+          ]
+        },
+        {
+          "name": "shield",
+          "x": 0.2757,
+          "y": 0.484,
+          "size": 0.08,
+          "enter": "pop",
+          "motion": "none",
+          "at": 5.7,
+          "move": [
+            {
+              "at": 6.45,
+              "duration": 0.33,
+              "x": 0.3926,
+              "y": 0.44279999999999997,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 6.79,
+              "duration": 0.95,
+              "x": 0.5095,
+              "y": 0.42600000000000005,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 8.01,
+              "duration": 0.905,
+              "x": 0.6264,
+              "y": 0.4337,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 8.92,
+              "duration": 0.071,
+              "x": 0.7432,
+              "y": 0.4657,
+              "facing": "keep",
+              "ease": "linear"
+            }
+          ]
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "text": "تَدَفّقَ النفط الإيراني إلى إسرائيل. وتَدفّقت الخبرات الإسرائيلية الزراعية والعسكرية إلى إيران. وفي عام ألف"
+    },
+    {
+      "id": "s12-map-cows",
+      "start": 100.99,
+      "end": 107.23,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/map-cows.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "plane",
+          "x": 0.2757,
+          "y": 0.459,
+          "size": 0.15,
+          "enter": "pop",
+          "motion": "none",
+          "at": 1.16,
+          "move": [
+            {
+              "at": 2.37,
+              "duration": 1.26,
+              "x": 0.3926,
+              "y": 0.41779999999999995,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 3.64,
+              "duration": 0.86,
+              "x": 0.5095,
+              "y": 0.401,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 4.51,
+              "duration": 0.115,
+              "x": 0.6264,
+              "y": 0.40869999999999995,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 4.63,
+              "duration": 1.58,
+              "x": 0.7432,
+              "y": 0.4407,
+              "facing": "keep",
+              "ease": "linear"
+            }
+          ]
+        },
+        {
+          "name": "cow",
+          "x": 0.2757,
+          "y": 0.41400000000000003,
+          "size": 0.1,
+          "enter": "pop",
+          "motion": "none",
+          "at": 1.26,
+          "move": [
+            {
+              "at": 2.37,
+              "duration": 1.26,
+              "x": 0.3926,
+              "y": 0.37279999999999996,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 3.64,
+              "duration": 0.86,
+              "x": 0.5095,
+              "y": 0.35600000000000004,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 4.51,
+              "duration": 0.115,
+              "x": 0.6264,
+              "y": 0.36369999999999997,
+              "facing": "keep",
+              "ease": "linear"
+            },
+            {
+              "at": 4.63,
+              "duration": 1.58,
+              "x": 0.7432,
+              "y": 0.3957,
+              "facing": "keep",
+              "ease": "linear"
+            }
+          ]
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "text": "وتسعمئة وخمسة وستين، نقلت إسرائيل إلى إيران أبقارًا … بالطائرة."
+    },
+    {
+      "id": "s13-kurds-iraq",
+      "start": 107.23,
+      "end": 113.11,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/kurds-iraq.svg"
+      },
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "facing": "right",
+          "enter": "fade",
+          "x": 0.2,
+          "y": 0.97,
+          "size": 0.34,
+          "pose": "explain",
+          "expression": "excited",
+          "at": 0.1,
+          "emote": "exclaim",
+          "emoteAt": 1.2
+        }
+      ],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "text": "ثم جاءت خطوتهما الأجرأ. فبمساعدة إيران، دعمت إسرائيل سِراً"
+    },
+    {
+      "id": "s14-kurds-rebels",
+      "start": 113.11,
+      "end": 118.09,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/kurds-rebels.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "text": "المقاتلين الأكراد الذين كانوا يحاربون الحكومة القومية العربية في"
+    },
+    {
+      "id": "s15-kurds-route",
+      "start": 118.09,
+      "end": 122.63,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/kurds-route.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "text": "العراق، وكانت الأراضي الإيرانية هي طريق العبور."
+    },
+    {
+      "id": "s16-algiers-1975",
+      "start": 122.63,
+      "end": 132.23,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/algiers-1975.svg"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "shah",
+          "x": 0.3,
+          "y": 0.97,
+          "size": 0.62,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        },
+        {
+          "who": "saddam",
+          "x": 0.7,
+          "y": 0.97,
+          "size": 0.62,
+          "pose": "idle",
+          "expression": "smug",
+          "facing": "left",
+          "enter": "fade",
+          "at": 5.58
+        }
+      ],
+      "actions": [
+        {
+          "who": "shah",
+          "at": 3.11,
+          "pose": "present",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        {
+          "name": "handshake",
+          "x": 0.5,
+          "y": 0.74,
+          "size": 0.22,
+          "enter": "pop",
+          "motion": "none",
+          "at": 6.51
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.03
+        ],
+        "drift": false
+      },
+      "text": "لكن في عام ألف وتسعمئة وخمسة وسبعين، عقد الشاه اتفاقاً مع صدام حسين، الرجل القوي في"
+    },
+    {
+      "id": "s16b-route-held",
+      "start": 132.23,
+      "end": 132.95,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/kurds-route.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "text": "العراق،"
+    },
+    {
+      "id": "s17-kurds-dropped",
+      "start": 132.95,
+      "end": 137.51,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/kurds-dropped.svg"
+      },
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "facing": "right",
+          "enter": "fade",
+          "x": 0.2,
+          "y": 0.97,
+          "size": 0.34,
+          "pose": "cross",
+          "expression": "angry",
+          "at": 0,
+          "emote": "anger",
+          "emoteAt": 3.1
+        }
+      ],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "text": "وتخلّى عن الأكراد. ورأت إسرائيل في ذلك خيانة. بعد"
+    },
+    {
+      "id": "s18-embassy-1979",
+      "start": 137.51,
+      "end": 141.03,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/embassy-1979.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [
+        {
+          "text": "١٩٧٩",
+          "style": "big",
+          "at": 0.04,
+          "x": 0.5,
+          "y": 0.42
+        }
+      ],
+      "light": "none",
+      "transition": "flash",
+      "camera": {
+        "zoom": [
+          1,
+          1.04
+        ],
+        "drift": false,
+        "shake": [
+          0.04,
+          1.44,
+          2.05
+        ]
+      },
+      "text": "أربع سنوات، أطاحت الثورة بالشاه. وقطعت الحكومة الجديدة"
+    },
+    {
+      "id": "s19-embassy-ties",
+      "start": 141.03,
+      "end": 148.9,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/embassy-ties.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "cross",
+          "x": 0.432,
+          "y": 0.567,
+          "size": 0.1,
+          "enter": "pop",
+          "motion": "none",
+          "at": 0.32
+        },
+        {
+          "name": "stamp_not_exist",
+          "x": 0.63,
+          "y": 0.735,
+          "size": 0.3,
+          "enter": "pop",
+          "motion": "none",
+          "at": 6.45
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.03
+        ],
+        "drift": false
+      },
+      "text": "علاقاتها بإسرائيل. أمّا السفارة التي لم تكن موجودة رسميًا"
+    },
+    {
+      "id": "s20-embassy-closed",
+      "start": 148.9,
+      "end": 150.17,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/embassy-closed.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "stamp_not_exist",
+          "x": 0.63,
+          "y": 0.735,
+          "size": 0.3,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        }
+      ],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.03,
+          1.03
+        ],
+        "drift": false
+      },
+      "text": "قط؟ فقد"
+    },
+    {
+      "id": "s21-embassy-palestine",
+      "start": 150.17,
+      "end": 153.17,
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/embassy-palestine.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "texts": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.03,
+          1.06
+        ],
+        "drift": false
+      },
+      "text": "أُغلقت، ثم صارت لاحقًا سفارةً لفلسطين."
+    }
+  ],
+  "captionsByFormat": {
+    "shorts": true
+  },
+  "endHold": 1.2,
+  "captions": {
+    "enabled": true,
+    "style": "box",
+    "fontSize": 54,
+    "maxChars": 19,
+    "position": 0.128
+  }
+}

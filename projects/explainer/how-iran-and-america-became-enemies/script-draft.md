@@ -143,9 +143,13 @@ Aim for about 19 minutes. At 145 spoken words per minute, the roughly 2,600-word
 
 *Picture · L.* Mark the intervening talks with a short band on the timeline, then add dated event cards at the far end of the line. No target locations or attack reenactment. Pull back to leave 1953 and 1979 legible.
 
-**Wendy** — Go back to that dinner in Tehran. Carter looked across the table and saw a reliable partner. An Iranian who remembered Mossadegh could look at the same two men and see a ruler who had come back with foreign help. Later, an American opening a letter from a hostage could look at the embassy and see what it cost when a government failed to protect the people inside. None of those people needed an ancient quarrel to explain what they saw. They had memories with dates, names and addresses. Carter’s toast tells us what the alliance looked like from the dinner table. To understand how it ended, you have to walk outside.
+**Wendy** — Look again at Carter raising his glass. To him, the shah was an ally. To Iranians who remembered the coup, that same friendship raised a question: if the shah ever lost power again, would Washington help bring him back?
 
-*Picture · A, C, E, F.* Reuse the opening dinner composition. Widen past the window to the refinery, the embassy and the house in Rita’s letters as separate illustrated panels. End on the house; hold in silence.
+When Carter let the shah into the United States for cancer treatment, some Iranian students thought they knew the answer. They seized the embassy. Khomeini backed them. And in America, Rita Ode had to write her husband a letter to tell him about the house they’d planned to share.
+
+That’s how an alliance came apart. The coup shaped what those students feared America might do. The hostage crisis shaped what Americans feared Iran might do. Decades later, diplomats spent years negotiating a nuclear agreement across that divide. When the next American president withdrew, the question in Tehran was familiar again. How long does a promise last when the person who made it leaves office?
+
+*Picture · A, C, E, F, L.* Open on Carter’s raised glass, then cut to the shah’s return. As Wendy names each decision, cut from the arrival card to the embassy gate and Khomeini. Let Rita’s letter and the house fill the screen together. For the last two sentences, return to the negotiating table. Hold the document in place as the timeline advances from the agreement in 2015 to the U.S. withdrawal in 2018. Fade out on the two dates.
 
 ## Pronunciation check for Wendy (production note)
 

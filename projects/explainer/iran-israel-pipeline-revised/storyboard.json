@@ -1,0 +1,805 @@
+{
+  "version": 1,
+  "title": "When Iran and Israel Cooperated to Build an Oil Pipeline",
+  "language": "en",
+  "fps": 30,
+  "duration": 79.29,
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    },
+    "shah": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "square",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#7d817b",
+        "skin": "#dbb091",
+        "shirt": "#3e514d",
+        "outfit": "suit",
+        "accessory": "medal"
+      }
+    }
+  },
+  "directedBy": "Wendy explainer production",
+  "scenes": [
+    {
+      "start": 0,
+      "id": "bill-open",
+      "bg": {
+        "type": "image",
+        "image": "art/bill-open.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "cut",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1.012
+        ],
+        "drift": false
+      },
+      "end": 3.84,
+      "text": "Israel was ordered to pay Iran 1.1 billion dollars."
+    },
+    {
+      "start": 3.84,
+      "id": "bill-refused",
+      "bg": {
+        "type": "image",
+        "image": "art/bill-refused.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1.012
+        ],
+        "drift": false
+      },
+      "end": 7.7,
+      "text": "Israel refused. Here's why they were ever in business together."
+    },
+    {
+      "start": 7.7,
+      "id": "suez",
+      "bg": {
+        "type": "image",
+        "image": "art/suez.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 11.05,
+      "text": "1967. After the Six-Day War, the Suez Canal"
+    },
+    {
+      "start": 11.05,
+      "id": "suez-pulse",
+      "bg": {
+        "type": "image",
+        "image": "art/suez-pulse.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 12.42,
+      "text": "shuts down."
+    },
+    {
+      "start": 12.42,
+      "id": "shortcut",
+      "bg": {
+        "type": "image",
+        "image": "art/suez.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 15.66,
+      "text": "Iran's oil loses its shortcut to Europe."
+    },
+    {
+      "start": 15.66,
+      "id": "deal-room",
+      "bg": {
+        "type": "image",
+        "image": "art/deal-room.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "shah",
+          "x": 0.35,
+          "y": 0.605,
+          "size": 0.32,
+          "pose": "present",
+          "facing": "right",
+          "expression": "neutral",
+          "enter": "fade"
+        }
+      ],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1.012
+        ],
+        "drift": false
+      },
+      "end": 19.45,
+      "text": "But the Shah of Iran has a quiet friend: Israel."
+    },
+    {
+      "start": 19.45,
+      "id": "joint-venture",
+      "bg": {
+        "type": "image",
+        "image": "art/joint-venture.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 21.19,
+      "text": "In February 1968, they"
+    },
+    {
+      "start": 21.19,
+      "id": "handshake",
+      "bg": {
+        "type": "image",
+        "image": "art/handshake.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 24.59,
+      "text": "sign a secret contract to set up a fifty-fifty company."
+    },
+    {
+      "start": 24.59,
+      "id": "companies",
+      "bg": {
+        "type": "image",
+        "image": "art/companies.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1.012
+        ],
+        "drift": false
+      },
+      "end": 30.87,
+      "text": "To hide Israel's role, the company was owned through front companies abroad, in Canada and Switzerland."
+    },
+    {
+      "start": 30.87,
+      "id": "distance",
+      "bg": {
+        "type": "image",
+        "image": "art/distance.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 35.65,
+      "text": "The plan: a pipe 254 kilometers long, from Eilat on the Red Sea"
+    },
+    {
+      "start": 35.65,
+      "id": "route",
+      "bg": {
+        "type": "image",
+        "image": "art/route.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 38.32,
+      "text": "to Ashkelon on the Mediterranean."
+    },
+    {
+      "start": 38.32,
+      "id": "eilat",
+      "bg": {
+        "type": "image",
+        "image": "art/eilat.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "cargo_drop",
+          "x": 0.65,
+          "y": 0.771,
+          "size": 0.073,
+          "at": 0.58,
+          "enter": "fade",
+          "motion": "none",
+          "move": [
+            {
+              "at": 0.63,
+              "duration": 0.92,
+              "x": 0.698,
+              "y": 0.706,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            }
+          ]
+        }
+      ],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 40.25,
+      "text": "Iranian tankers unload in Eilat."
+    },
+    {
+      "start": 40.25,
+      "id": "trace-0",
+      "bg": {
+        "type": "image",
+        "image": "art/trace-0.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 40.76,
+      "text": "The oil"
+    },
+    {
+      "start": 40.76,
+      "id": "trace-1",
+      "bg": {
+        "type": "image",
+        "image": "art/trace-1.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 41.27,
+      "text": "crosses the"
+    },
+    {
+      "start": 41.27,
+      "id": "trace-2",
+      "bg": {
+        "type": "image",
+        "image": "art/trace-2.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 41.78,
+      "text": "desert."
+    },
+    {
+      "start": 41.78,
+      "id": "trace-3",
+      "bg": {
+        "type": "image",
+        "image": "art/trace-3.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 42.52,
+      "text": ""
+    },
+    {
+      "start": 42.52,
+      "id": "north-port",
+      "bg": {
+        "type": "image",
+        "image": "art/north-port.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "cargo_tanker",
+          "x": 0.48055555555555557,
+          "y": 0.4635416666666667,
+          "size": 0.22,
+          "enter": "none",
+          "motion": "none",
+          "move": [
+            {
+              "at": 1,
+              "duration": 2.3,
+              "x": 0.30185185185185187,
+              "y": 0.42604166666666665,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            }
+          ]
+        }
+      ],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 45.83,
+      "text": "New tankers take it to Europe. No Suez needed."
+    },
+    {
+      "start": 45.83,
+      "id": "ten-years",
+      "bg": {
+        "type": "image",
+        "image": "art/joint-venture.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1.012
+        ],
+        "drift": false
+      },
+      "end": 47.86,
+      "text": "It works for ten years. Then,"
+    },
+    {
+      "start": 47.86,
+      "id": "broken",
+      "bg": {
+        "type": "image",
+        "image": "art/broken.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1.012
+        ],
+        "drift": false
+      },
+      "end": 54.34,
+      "text": "in 1979, the revolution topples the Shah, and the partners become enemies overnight."
+    },
+    {
+      "start": 54.34,
+      "id": "rupture",
+      "bg": {
+        "type": "image",
+        "image": "art/rupture.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1.012
+        ],
+        "drift": false
+      },
+      "end": 57.78,
+      "text": "Israel keeps the pipeline. Iran wants its money."
+    },
+    {
+      "start": 57.78,
+      "id": "court-open",
+      "bg": {
+        "type": "image",
+        "image": "art/court-open.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "arbitration-gavel",
+          "x": 0.5,
+          "y": 0.475,
+          "size": 0.2,
+          "at": 0.25,
+          "enter": "fade",
+          "motion": "none",
+          "move": [
+            {
+              "at": 1.13,
+              "duration": 0.37,
+              "x": 0.5,
+              "y": 0.505,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            }
+          ]
+        }
+      ],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 59.45,
+      "text": "Decades later, Switzerland's top court upheld"
+    },
+    {
+      "start": 59.45,
+      "id": "arbitration",
+      "bg": {
+        "type": "image",
+        "image": "art/arbitration.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 66.42,
+      "text": "an arbitration award: Israel must pay Iran 1.1 billion dollars for oil, plus interest."
+    },
+    {
+      "start": 66.42,
+      "id": "north-flow",
+      "bg": {
+        "type": "image",
+        "image": "art/north-flow.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "cargo_drop",
+          "x": 0.698,
+          "y": 0.706,
+          "size": 0.073,
+          "at": 0.1,
+          "enter": "fade",
+          "motion": "none",
+          "move": [
+            {
+              "at": 0.15000000000000002,
+              "duration": 1.44,
+              "x": 0.6213,
+              "y": 0.451,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            }
+          ]
+        }
+      ],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 68.25,
+      "text": "And the pipeline still runs today, now"
+    },
+    {
+      "start": 68.25,
+      "id": "south-flow",
+      "bg": {
+        "type": "image",
+        "image": "art/south-flow.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "cargo_drop",
+          "x": 0.6213,
+          "y": 0.451,
+          "size": 0.073,
+          "at": 0.12,
+          "enter": "fade",
+          "motion": "none",
+          "move": [
+            {
+              "at": 0.16999999999999998,
+              "duration": 1.54,
+              "x": 0.698,
+              "y": 0.706,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            }
+          ]
+        }
+      ],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 70.23,
+      "text": "in both directions."
+    },
+    {
+      "start": 70.23,
+      "id": "secrecy",
+      "bg": {
+        "type": "image",
+        "image": "art/secrecy.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1.045
+        ],
+        "focus": {
+          "x": 0.65,
+          "y": 0.6
+        },
+        "drift": false
+      },
+      "end": 75.56,
+      "text": "In 2016, a lawyer said that everything about it was secret, even which way the oil flowed."
+    },
+    {
+      "start": 75.56,
+      "id": "contract-open",
+      "bg": {
+        "type": "image",
+        "image": "art/contract-open.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 77.64,
+      "text": "And that 1968 contract?"
+    },
+    {
+      "start": 77.64,
+      "id": "contract",
+      "bg": {
+        "type": "image",
+        "image": "art/contract.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "end": 79.29,
+      "text": "Still classified."
+    }
+  ],
+  "inputsHash": "26ce29b55452",
+  "captionsByFormat": {
+    "youtube": false,
+    "shorts": true,
+    "square": true
+  },
+  "endHold": 0.82,
+  "captions": {
+    "enabled": true,
+    "style": "box",
+    "fontSize": 54,
+    "maxChars": 19,
+    "position": 0.162
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "takes": 1,
+  "language": "en",
+  "lines": [
+    {
+      "text": "Follow that border south toward the Persian Gulf and you’ll find Abadan. American officials feared the oil crisis could weaken the Iranian government enough for the communist Tudeh Party to gain power. The shah signed decrees dismissing Mossadegh and naming General Fazlollah Zahedi in his place. The shah concentrated power, and his security service, SAVAK, monitored and repressed opponents. Khomeini endorsed the takeover. Bazargan’s government resigned. One of the Americans inside was Robert Ode. Read the agreement alongside the Odes’ letters, and you see what its immediate success meant. On July third, 1988, the American warship Vincennes shot down Iran Air Flight six fifty-five, a civilian airliner.",
+      "who": "wendy"
+    }
+  ],
+  "voices": {
+    "wendy": {
+      "library": "wendy"
+    }
+  }
+}

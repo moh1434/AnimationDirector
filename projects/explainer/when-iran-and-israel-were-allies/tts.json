@@ -1,0 +1,32 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "In 1969, a tanker carrying Iranian oil could stop in Israel, and its cargo could still reach Europe. The trick? The oil changed ships."
+    },
+    {
+      "who": "wendy",
+      "text": "Two years earlier, the Suez Canal had closed. Find it on the map. Now move your finger east to Eilat, an Israeli port on the Red Sea. That’s where the first tanker unloaded."
+    },
+    {
+      "who": "wendy",
+      "text": "Iran, then ruled by the shah, and Israel had teamed up to build a pipeline. It carried the oil overland to Ashkelon, on the Mediterranean. There, another tanker could pick it up for the voyage to Europe."
+    },
+    {
+      "who": "wendy",
+      "text": "Iran gained another route to its customers. Israel gained a steady source of fuel. Some of that Iranian oil stayed in Israel, and the rest could travel on."
+    },
+    {
+      "who": "wendy",
+      "text": "In 1979, Iran’s revolution brought down the shah, and the oil partnership ended. But look at those two ships again. They never had to meet. For nearly a decade, the pipeline Iran and Israel built together made that handoff possible."
+    }
+  ]
+}

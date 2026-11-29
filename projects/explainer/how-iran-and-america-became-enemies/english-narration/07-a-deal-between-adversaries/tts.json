@@ -1,0 +1,27 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "After that history, what could an American official offer Iran that an Iranian official could afford to believe? And how could an American president convince a skeptical public that an Iranian commitment would be kept? In 2006, the UN Security Council imposed sanctions after Iran continued enriching uranium despite the council’s demand that it stop. Years later, negotiators tried a different approach. Pick one dispute. Spell out what each side will do. Give someone outside both governments the job of checking part of the bargain. Iranian leaders maintained their nuclear program was peaceful. American officials worried about how close Iran could come to producing material for a nuclear weapon."
+    },
+    {
+      "who": "wendy",
+      "text": "In July 2015, Iran reached an agreement with the United States, Britain, France, Germany, Russia and China, with the European Union involved in the negotiations. Iran accepted limits on its nuclear activities, including how much enriched uranium it could keep. International inspectors would monitor the commitments. In exchange, Iran would get relief from specified nuclear-related sanctions. That last detail mattered to anyone hoping to do business with Iran. You could meet a nuclear commitment and get some restrictions lifted while other American restrictions still applied. Nobody at the table had signed a peace treaty."
+    },
+    {
+      "who": "wendy",
+      "text": "Suppose you’re the person asked to certify that the agreement is working. Can you measure whether the governments have forgiven each other? Good luck finding a box for that on your clipboard. Can you check whether Iran has carried out specific nuclear steps? That was the job of the International Atomic Energy Agency. In January 2016, it verified the initial steps required for implementation. President Barack Obama had argued that inspections made a negotiated limit worth pursuing. For Iran, the arrangement preserved a civilian nuclear program and offered a way to regain access to trade."
+    },
+    {
+      "who": "wendy",
+      "text": "In May 2018, President Donald Trump withdrew the United States from the agreement. He argued that some restrictions would expire and that the deal failed to address Iran’s missiles and regional activities. His administration reimposed sanctions. For Iranian officials who had defended the bargain at home, that presented an awkward question. They could point to the inspectors’ findings. What could they point to that would make a future American president keep offering the promised relief? In July 2019, the agency verified that Iran’s stockpile had exceeded the agreed limit. The order matters here, too."
+    }
+  ]
+}

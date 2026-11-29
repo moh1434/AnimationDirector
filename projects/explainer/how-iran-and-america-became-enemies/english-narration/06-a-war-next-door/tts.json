@@ -1,0 +1,27 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "While the hostages were still being held, Iraq invaded Iran in September 1980. Saddam Hussein’s government made that decision. In a story about Washington and Tehran, it’s easy to let everyone else disappear. Here that would mean writing the country that started the war right out of the picture. The fighting went on until 1988. For someone inside Iran, the pressing security question through those years was whether the country could withstand an invasion. The question that increasingly worried American officials was what would happen in the Gulf if Iraq lost."
+    },
+    {
+      "who": "wendy",
+      "text": "Washington tilted toward Baghdad, including by sharing intelligence with Iraq. American officials knew Iraq was using chemical weapons. An internal State Department memo shows officials discussing that use while the United States continued to seek closer relations with Saddam’s government. Think about how the word security would sound on either side of that correspondence. In Washington it could mean keeping Iran from dominating the Gulf. In Iran it could mean surviving attacks by a neighbor that powerful countries were still willing to help. Those are different experiences of the same American policy."
+    },
+    {
+      "who": "wendy",
+      "text": "Even that leaves out a strange part of the story. Officials in the Reagan administration secretly arranged arms sales to Iran, in part hoping to secure the release of American hostages in Lebanon. These were different hostages from the people taken in Tehran. The transactions became part of the Iran-Contra scandal. If you’ve drawn one arrow for American support of Iraq, leave it in place. Now add the secret dealings with Iran alongside it. Governments sometimes pursue aims that sit very badly together, particularly when some of the decisions are made in secret."
+    },
+    {
+      "who": "wendy",
+      "text": "Near the end of the war, American forces were in the Gulf protecting shipping. On July third, 1988, the American warship Vincennes shot down Iran Air Flight six fifty-five, a civilian airliner. All two hundred and ninety people aboard died. The United States said its crew had mistaken the aircraft for a military threat. Iran challenged the American account and took the case to the International Court of Justice. For the families, one fact needed no court to establish it. The people who had boarded that plane would never arrive."
+    }
+  ]
+}

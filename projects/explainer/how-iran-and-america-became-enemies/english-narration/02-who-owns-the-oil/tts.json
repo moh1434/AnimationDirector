@@ -1,0 +1,27 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Find Iran on a map. Iraq is on its western side. Follow that border south toward the Persian Gulf and you’ll find Abadan. Oil from Iranian ground flowed to a huge refinery there. Now follow the money, and the map suddenly needs more paper. A British-controlled business, the Anglo-Iranian Oil Company, ran the operation. Iran received income from it. But receiving a share is a very different experience from opening the books, deciding how much to produce, or choosing what to do with the proceeds. Those decisions touched practically every argument that followed."
+    },
+    {
+      "who": "wendy",
+      "text": "In 1951, Iran’s parliament voted to nationalize the oil industry. Mohammad Mossadegh, a leading advocate, became prime minister that spring. Iran had both a parliament and a monarch. Mossadegh headed the government. Mohammad Reza Pahlavi was the shah, or king. It’s worth giving those two men separate places on our map. If someone tells you later that America put the shah on the throne, you might reasonably picture a country that had no king until then. Iran already had one. The fight was partly over how much governing a king should do."
+    },
+    {
+      "who": "wendy",
+      "text": "Nationalization meant Iran claimed control of the industry. It did not magically produce customers for the oil. Britain disputed the takeover and organized a boycott. Think of Abadan as a place where an oil worker could show up for work, the equipment could be right there, and the country could still be losing income because the usual buyers stayed away. For supporters of Mossadegh, accepting foreign control again would undo the very thing parliament had voted for. For the British, there was a valuable enterprise to defend and a dispute about what compensation Iran owed."
+    },
+    {
+      "who": "wendy",
+      "text": "At first the American government tried to broker a settlement. There’s a record of President Harry Truman and his secretary of state discussing a possible way through. America could offer financial help. Britain could buy oil already sitting in Iran. The compensation question could go to arbitration, where an outside body would hear it. Notice what’s still on the table at this point. American officials are asking what terms might let an Iranian prime minister stay in office and get oil moving again. Soon officials in Washington would be asking who might replace him."
+    }
+  ]
+}

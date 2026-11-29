@@ -1,0 +1,21 @@
+{
+  "language": "en",
+  "takes": 3,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3",
+      "seeds": [
+        98,
+        109,
+        120
+      ]
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "With Iran's help, Israel secretly backed Kurdish rebels fighting the Arab nationalist government of Iraq, and Iranian territory was the route in."
+    }
+  ]
+}
