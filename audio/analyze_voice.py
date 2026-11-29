@@ -89,6 +89,34 @@ def voiced_intervals(m: np.ndarray, fps: int, thr=0.1, merge=0.16, minlen=0.07):
     return [[round(a, 3), round(b, 3)] for a, b in merged if b - a >= minlen]
 
 
+def speech_intervals(rms: np.ndarray, fps: int, merge=0.06, minlen=0.05):
+    """Where the voice really sounds, from raw loudness with the same gate as mouth_curve but no smoothing.
+    `voiced` (from the smoothed mouth curve) lingers after each sound, which hides short pauses; caption timing
+    (pipeline/word-fit.mjs) needs the tight version."""
+    db = 20 * np.log10(rms + 1e-7)
+    floor = np.percentile(db, 10)
+    peak = np.percentile(db, 98)
+    on = db > floor + max(6.0, (peak - floor) * 0.22)
+    iv = []
+    i = 0
+    while i < len(on):
+        if on[i]:
+            j = i
+            while j < len(on) and on[j]:
+                j += 1
+            iv.append([i / fps, j / fps])
+            i = j
+        else:
+            i += 1
+    merged = []
+    for a, b in iv:
+        if merged and a - merged[-1][1] < merge:
+            merged[-1][1] = b
+        else:
+            merged.append([a, b])
+    return [[round(a, 3), round(b, 3)] for a, b in merged if b - a >= minlen]
+
+
 WORD_RE = re.compile(r"\S+")
 
 
@@ -186,6 +214,7 @@ def main():
         "fps": fps,
         "mouth": [int(round(v * 100)) for v in m],
         "voiced": voiced,
+        "speech": speech_intervals(rms, fps),
         "words": words,
         "word_timing": "estimated",
         "loudness_rms": float(np.sqrt(np.mean(x * x))),

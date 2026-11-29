@@ -37,7 +37,7 @@ import { enhanceStep, prepareUpload, takeDownload } from "./enhance.mjs";
 import { compile, sfxCues } from "./compile.mjs";
 import { writeBrief, validateProject } from "./storyboard-tools.mjs";
 import { requireWhisperConfig, whisperConfig, modelFor, bundlerName, rendererName, videoFps } from "./whisper-config.mjs";
-import { fitWordsToSegments } from "./word-fit.mjs";
+import { fitWordsToSegments, fitWordsToSpeech } from "./word-fit.mjs";
 
 const argv = process.argv.slice(2);
 const cmd = argv[0];
@@ -247,6 +247,12 @@ async function maybeWhisper(dir, settings, analysis, segments, lang) {
       // whisper often places a clip's words early or late as a block: keep each clip's words inside the clip (word-fit.mjs)
       const fitted = fitWordsToSegments(aligned.words, segments, aligned.fixed);
       if (fitted) log(`  whisper times moved into their clips for ${fitted} segment${fitted > 1 ? "s" : ""}`);
+      // and inside a clip, words that slipped across a pause go back to where the voice really speaks them
+      // `speech` is tight; older analyses only have `voiced`. A dialogue's clips are separate recordings, so their
+      // edges are exact and each clip is fitted on its own; a single take's segments are only estimated cuts
+      const exactClips = existsSync(join(dir, "dialogue.json")) || existsSync(join(dir, "dialogue-ar.json"));
+      const snapped = fitWordsToSpeech(aligned.words, analysis.speech ?? analysis.voiced, exactClips ? segments : undefined);
+      if (snapped) log(`  word times fitted to the speech around ${snapped} pause${snapped > 1 ? "s" : ""}`);
       analysis.words = aligned.words;
       analysis.word_timing = `whisper (${Math.round((100 * aligned.matched) / analysis.words.length)}% matched)`;
       log(`  ${analysis.word_timing}`);
