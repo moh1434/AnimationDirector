@@ -1274,6 +1274,8 @@ export const Character: React.FC<CharacterProps> = (p) => {
       </g>
     );
   };
+  const restingBeard = look.facial === "longbeard" && poseName === "idle" && !p.holding;
+  const arms = <>{arm(la, -1, to.handL)}{arm(ra, 1, to.hand)}</>;
 
   const gaze = p.motion ? {x:p.motion[8],y:p.motion[9]} : p.lookAt ?? { x: 0.25, y: 0 };
   // eye darts: the gaze shifts a little every couple of seconds instead of staying frozen
@@ -1362,6 +1364,7 @@ export const Character: React.FC<CharacterProps> = (p) => {
           <ExtrasFront look={look} top={top} />
           <Accessory look={look} top={top} t={t} />
         </g>
+        {restingBeard && arms}
         <g transform={`translate(0 ${headY + breath * 0.35}) rotate(${headTilt}) scale(${HEAD})`}>
           {/* the hair behind the head lags a little behind the head's tilt */}
           {!hasWrap && (
@@ -1415,8 +1418,7 @@ export const Character: React.FC<CharacterProps> = (p) => {
             </g>
           )}
         </g>
-        {arm(la, -1, to.handL)}
-        {arm(ra, 1, to.hand)}
+        {!restingBeard && arms}
         {hold && (
           <g transform={`translate(${ra.hx + 8} ${ra.hy - 52}) scale(${facing} 1)`}>
             <PropArt name={hold} size={130} />

@@ -41,3 +41,13 @@ A project name can be given without its folder (`china-history`). The pipeline l
 - Studio: compositions `ExplainerVideo` and `ExplainerVideoShorts`. The Library pages show the shared drawings.
 
 Work on a branch or worktree of its own: the family series session edits the same repository.
+
+## Captions and character layering
+
+Check the caption area against the illustrated background as well as foreground props. Where a caption would cover an important map label, name, date, or other text, set `hideCaptions: true` on that scene. Split the scene if the label appears for only part of it. Review the first and last frames around the cut and resume captions once the label clears.
+
+For a resting character with a long beard, draw the sleeves and hands behind the beard. Inspect the shoulders and jaw in a full-size frame. Check raised-hand gestures separately so an intentional gesture can pass in front.
+
+## Scene changes
+
+Default to a short eased dissolve (`transition: "fade"` on the incoming scene) when changing illustrations during continuous narration. When two shots share a map, match the camera focus and zoom at the handoff so coastlines and port markers stay still as new details appear. Keep word highlights synchronized on their own caption layer. Reserve a hard cut for an intentional break in the story. Review each handoff at playback speed, including the frames just before and after it.

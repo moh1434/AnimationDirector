@@ -149,10 +149,9 @@ export const ExplainerVideo: React.FC<RenderProps & { audit?: boolean }> = (prop
     const maxChars = sb.captions?.maxChars ?? (H > W ? 22 : 38);
     return groupWords(words, maxChars, scenes.map((s) => s.start));
   }, [words, scenes, W, H, sb.captions?.maxChars]);
-  // no captions over title cards (the words are already on screen)
-  const inTitle = scenes.some((s, i) => s.layout === "title" && time >= s.start && time < (scenes[i + 1]?.start ?? sb.duration));
+  const activeScene = scenes.find((s, i) => frame >= Math.round(s.start * fps) && (i === scenes.length - 1 || frame < Math.round(scenes[i + 1].start * fps)));
   const captionsOn = sb.captions?.enabled ?? H > W;
-  const showCaptions = captionsOn && !inTitle;
+  const showCaptions = captionsOn && activeScene?.layout !== "title" && !activeScene?.hideCaptions;
   const auditRef = useLayoutAudit(!!props.audit && fontsIn, frame, W, H);
 
   return (
@@ -164,7 +163,7 @@ export const ExplainerVideo: React.FC<RenderProps & { audit?: boolean }> = (prop
         return (
           <Sequence key={s.id ?? i} from={from} durationInFrames={d + (scenes[i+1]?.transition && scenes[i+1].transition !== "cut" ? Math.round(Math.min(MOTION.transition, ((scenes[i+1].end - scenes[i+1].start) * 0.4)) * fps) : 0)} name={`${i + 1}. ${s.layout ?? ""} ${(s.text ?? "").slice(0, 30)}`}>
             <TransitionWrap scene={s} next={scenes[i + 1]} durFrames={d} W={W} H={H}>
-              <SceneView scene={s} sb={sb} mouth={mouth} words={words} startFrame={from} index={i} W={W} H={H} captionsOn={captionsOn} />
+              <SceneView scene={s} sb={sb} mouth={mouth} words={words} startFrame={from} index={i} W={W} H={H} captionsOn={captionsOn && !s.hideCaptions} />
             </TransitionWrap>
           </Sequence>
         );

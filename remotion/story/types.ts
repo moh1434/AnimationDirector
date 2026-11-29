@@ -83,6 +83,7 @@ export type Action = {
 };
 
 export type Scene = {
+  hideCaptions?: boolean;
   id?: string;
   start: number;
   end: number;
@@ -128,7 +129,7 @@ export type Storyboard = {
   dialogue?: { who: string; start: number; end: number; clip?: number; text?: string }[];
   cast: Record<string, CastMember>;
   scenes: Scene[];
-  captions?: { enabled?: boolean; style?: "pop" | "box" | "plain"; position?: number; maxChars?: number };
+  captions?: { enabled?: boolean; style?: "pop" | "box" | "plain"; position?: number; maxChars?: number; fontSize?: number };
   watermark?: string;
   hook?: string;
   directedBy?: string;
