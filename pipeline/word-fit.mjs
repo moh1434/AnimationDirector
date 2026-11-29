@@ -49,16 +49,60 @@ const MIN_PAUSE = 0.18; // shorter gaps are quiet consonants inside speech, not 
 const MIN_WORD = 0.1; // every word stays lit at least this long
 const ONSET_LEAD = 0.05; // quiet onsets (an /f/, an /s/) sit below the voiced threshold: start a touch early
 const ENDS_PHRASE = /[.,!?;:…،؛؟]["'»”’)]*$/u;
+const HEARD_WEIGHT = 2; // per word: outweighs every other cost of a chunk
+export const SHORTEST_HEARD = 0.3; // chunks shorter than this are not transcribed on their own (cli.mjs hearChunks)
+
+/** The voice split into chunks at pauses (the same chunks fitWordsToSpeech uses): [{ start, end }]. */
+export function speechChunks(voiced) {
+  const chunks = [];
+  for (const [s, e] of [...(voiced ?? [])].sort((x, y) => x[0] - y[0])) {
+    const last = chunks[chunks.length - 1];
+    if (last && s - last.end < MIN_PAUSE) last.end = Math.max(last.end, e);
+    else chunks.push({ start: s, end: e });
+  }
+  return chunks;
+}
+
+const normWord = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "").replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي");
+
+/**
+ * Whisper on the whole voice can put a whole phrase in the wrong chunk (its times drift by a second or more),
+ * so each chunk is also heard on its own. This matches those words to the script, in order.
+ * words: the script's words [{ w }]; clips: [{ start, end, words: [{ w, s, e }] }] in order, word times absolute.
+ * Returns one entry per script word: { s, e, chunk } (the clip's start) for a word heard in a clip, else null.
+ */
+export function hintsFromClips(words, clips) {
+  // a word heard after the clip's speech has ended is whisper inventing a tail ("you", "Thank you."): not a hint
+  const heard = clips.flatMap((c) => (c.words ?? []).filter((h) => !(h.s > c.end + 0.05)).map((h) => ({ ...h, chunk: c.start, n: normWord(h.w) }))).filter((h) => h.n);
+  const A = words.map((w) => normWord(w.w)), B = heard.map((h) => h.n);
+  const dp = Array.from({ length: A.length + 1 }, () => new Int32Array(B.length + 1));
+  for (let i = A.length - 1; i >= 0; i--) for (let j = B.length - 1; j >= 0; j--) dp[i][j] = A[i] && A[i] === B[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+  const out = new Array(A.length).fill(null);
+  for (let i = 0, j = 0; i < A.length && j < B.length; ) {
+    if (A[i] && A[i] === B[j]) { out[i] = { s: heard[j].s, e: heard[j].e, chunk: heard[j].chunk }; i++; j++; }
+    else if (dp[i + 1][j] >= dp[i][j + 1]) i++;
+    else j++;
+  }
+  return out;
+}
 
 /**
  * words:  [{ w, s, e }] in spoken order (changed in place)
  * voiced: [[start, end], …] speech spans, in seconds
  * segments: optional [{ start, end }], indexed by words[i].seg: each clip is fitted on its own, so no word
  *           leaves its clip (a caption must never show during another speaker's line)
+ * hints:  optional, from hintsFromClips: which chunk each word was heard in on its own, and its time there.
+ *         They outweigh whisper's whole-voice times when choosing each chunk's words.
  * Returns the number of chunks whose words were moved. Missing or empty `voiced` changes nothing.
  */
-export function fitWordsToSpeech(words, voiced, segments) {
+export function fitWordsToSpeech(words, voiced, segments, hints) {
   if (!Array.isArray(voiced) || !voiced.length || !words.length) return 0;
+  if (Array.isArray(hints) && hints.length === words.length) words.forEach((w, i) => { if (hints[i]) Object.defineProperty(w, "_hint", { value: hints[i], enumerable: false, configurable: true }); });
+  try { return fitBySegments(words, voiced, segments); }
+  finally { for (const w of words) delete w._hint; }
+}
+
+function fitBySegments(words, voiced, segments) {
   if (!Array.isArray(segments) || !segments.length) return fitRun(words, voiced);
   const groups = new Map();
   words.forEach((w) => { const k = segments[w.seg] && Number.isFinite(segments[w.seg].start) ? w.seg : "none"; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(w); });
@@ -74,12 +118,20 @@ export function fitWordsToSpeech(words, voiced, segments) {
 
 function fitRun(words, voiced) {
   if (!Array.isArray(voiced) || !voiced.length || !words.length) return 0;
-  const chunks = [];
-  for (const [s, e] of [...voiced].sort((x, y) => x[0] - y[0])) {
-    const last = chunks[chunks.length - 1];
-    if (last && s - last.end < MIN_PAUSE) last.end = Math.max(last.end, e);
-    else chunks.push({ start: s, end: e });
-  }
+  const chunks = speechChunks(voiced);
+  // the chunk each word was heard in when that chunk was transcribed on its own (-1: not heard)
+  const heardIn = words.map((w) => {
+    const h = w._hint;
+    if (!h) return -1;
+    // a clip's first word is often heard in the silence before it: place it by its clip, not its own start
+    const t = Math.max(h.s, h.chunk ?? -Infinity) + 0.02;
+    const k = chunks.findIndex((c) => t >= c.start - 0.06 && t < c.end + 0.05);
+    // whisper puts the word in a chunk too short to be heard on its own: the clip may have invented it, so the
+    // hint can't be checked against that chunk; trust neither and let the fit decide
+    const own = chunks.findIndex((c) => w.s >= c.start - 0.1 && w.s < c.end + 0.05);
+    if (own >= 0 && own !== k && chunks[own].end - chunks[own].start < SHORTEST_HEARD) return -1;
+    return k;
+  });
   // Which chunk each word belongs to. Each chunk gets a run of consecutive words (possibly none); the runs are
   // chosen together so that, over the whole voice, each run's length matches its speech, whisper's own times stay
   // close to the chunk, and pauses fall after punctuation where they can.
@@ -96,6 +148,8 @@ function fitRun(words, voiced) {
     const nx = words[b + 1];
     const whisperPausesHere = nx && words[b].e <= c.end + 0.05 && nx.s >= c.end - 0.05 && !ENDS_PHRASE.test(nx.w);
     if (k < K - 1 && nx && !ENDS_PHRASE.test(words[b].w) && !whisperPausesHere) x += 0.4;
+    // a word heard in another chunk (that chunk on its own) is almost surely misplaced here
+    for (let i = a; i <= b; i++) if (heardIn[i] >= 0 && heardIn[i] !== k) x += HEARD_WEIGHT;
     return x;
   };
   const best = Array.from({ length: K + 1 }, () => new Float64Array(N + 1).fill(Infinity));
@@ -112,9 +166,45 @@ function fitRun(words, voiced) {
   const owner = new Array(N);
   for (let k = K, j = N; k > 0; k--) { const i = from[k][j]; for (let x = i; x < j; x++) owner[x] = k - 1; j = i; }
   let moved = 0;
+  // inside a chunk, the times heard in the chunk on its own replace whisper's whole-voice ones; words it missed
+  // are spread between their heard neighbours by length. Whisper starts a clip's first word in the silence
+  // around it, so no word starts before its chunk does.
+  const heardChunk = new Array(chunks.length).fill(false);
   for (let k = 0; k < chunks.length; k++) {
     const idx = owner.flatMap((o, i) => (o === k ? [i] : []));
-    if (!idx.length) continue;
+    const got = idx.filter((i) => heardIn[i] === k);
+    if (!idx.length || got.length < Math.max(1, idx.length / 2)) continue;
+    // a clip that gave three or more words the same instant has no timing to offer: keep whisper's own (two words are
+    // just squeezed, and the spreading below handles them)
+    if (got.length > 2 && Math.max(...got.map((i) => words[i]._hint.s)) - Math.min(...got.map((i) => words[i]._hint.s)) < 0.05) continue;
+    heardChunk[k] = true;
+    moved++;
+    const lo = Math.max(chunks[k].start - ONSET_LEAD, k ? chunks[k - 1].end : 0), hi = chunks[k].end;
+    const before = idx.map((i) => [words[i].s, words[i].e]);
+    // whisper's clip times run early at the clip's start (into the silence before it) and settle by its end, so
+    // they are stretched from the chunk's real start, keeping their end (inside the chunk)
+    const a = Math.min(...got.map((i) => words[i]._hint.s)), b = Math.max(...got.map((i) => words[i]._hint.e));
+    const A = Math.max(lo, Math.min(a, hi - MIN_WORD)), B = Math.min(hi, Math.max(b, A + MIN_WORD * got.length));
+    const map = (t) => (b - a > 0.05 ? A + ((t - a) * (B - A)) / (b - a) : A);
+    for (const i of got) {
+      const h = words[i]._hint;
+      words[i].s = Math.min(hi, Math.max(lo, map(h.s)));
+      words[i].e = Math.min(hi, Math.max(map(h.e), words[i].s + 0.05));
+    }
+    for (let q = 0; q < idx.length; ) {
+      if (heardIn[idx[q]] === k) { q++; continue; }
+      let r = q; while (r + 1 < idx.length && heardIn[idx[r + 1]] !== k) r++;
+      const t0 = q > 0 ? words[idx[q - 1]].e : lo, t1 = r + 1 < idx.length ? words[idx[r + 1]].s : hi;
+      const len = idx.slice(q, r + 1).map((i) => Math.max(1, normWord(words[i].w).length)), total = len.reduce((x, y) => x + y, 0);
+      let t = t0;
+      if (t1 - t0 > 0.02) for (let p = q; p <= r; p++) { words[idx[p]].s = t; t += ((t1 - t0) * len[p - q]) / total; words[idx[p]].e = t; }
+      else for (let p = q; p <= r; p++) [words[idx[p]].s, words[idx[p]].e] = before[p];
+      q = r + 1;
+    }
+  }
+  for (let k = 0; k < chunks.length; k++) {
+    const idx = owner.flatMap((o, i) => (o === k ? [i] : []));
+    if (!idx.length || heardChunk[k]) continue; // heard on its own: its times are already right
     const a = words[idx[0]].s, b = Math.max(...idx.map((i) => words[i].e));
     const A = Math.max(chunks[k].start - ONSET_LEAD, k ? chunks[k - 1].end : 0), B = chunks[k].end;
     if (Math.abs(A - a) < 0.05 && Math.abs(B - b) < 0.1) continue;

@@ -97,6 +97,10 @@ def speech_intervals(rms: np.ndarray, fps: int, merge=0.06, minlen=0.05):
     floor = np.percentile(db, 10)
     peak = np.percentile(db, 98)
     on = db > floor + max(6.0, (peak - floor) * 0.22)
+    # a breath between phrases can sit above that gate yet far below the speech around it: that is a pause too.
+    # Quiet consonants stay well inside 22 dB of their neighbours, and gaps shorter than a pause merge back later.
+    local = _sliding(db, max(3, int(fps) | 1), np.max)
+    on &= db > local - 22.0
     iv = []
     i = 0
     while i < len(on):

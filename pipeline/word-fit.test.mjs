@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { fitWordsToSegments } from "./word-fit.mjs";
+import { fitWordsToSegments, hintsFromClips, speechChunks } from "./word-fit.mjs";
 
 const seg = (start, end) => ({ start, end });
 const w = (word, s, e, k) => ({ w: word, s, e, seg: k });
@@ -120,4 +120,54 @@ test("words whisper bunched together share the time up to the next timed word, b
   const d = words.slice(1, 4).map((x) => x.e - x.s);
   assert.ok(d.every((x) => x > 0.2), `durations ${d.map((x) => x.toFixed(2))}`);
   assert.ok(words[4].s >= words[3].s + 0.2, "the next word keeps its place after them");
+});
+
+test("each chunk heard on its own decides which words it holds, even when whisper's times are a chunk off", () => {
+  // "… one idea: | Arab nationalism. | So Israel's first …": whisper put every word a whole chunk early
+  const words = [w("one", 14.2, 14.35), w("idea:", 14.35, 14.66), w("Arab", 14.66, 14.87), w("nationalism.", 14.87, 15.7), w("So", 16.02, 16.25), w("Israel's", 16.25, 17.17), w("first", 18.08, 18.83)];
+  const speech = [[13.3, 15.7], [16.07, 17.17], [18.2, 21.6]];
+  const clips = [
+    { start: 13.3, end: 15.7, words: [{ w: "one", s: 15.1, e: 15.3 }, { w: "idea.", s: 15.3, e: 15.65 }] },
+    { start: 16.07, end: 17.17, words: [{ w: "Arab", s: 16.0, e: 16.3 }, { w: "Nationalism", s: 16.3, e: 17.1 }] },
+    { start: 18.2, end: 21.6, words: [{ w: "So", s: 17.75, e: 18.1 }, { w: "Israel's", s: 18.15, e: 18.6 }, { w: "first", s: 18.6, e: 18.9 }] },
+  ];
+  const hints = hintsFromClips(words, clips);
+  assert.deepEqual(hints.map((h) => h && h.chunk), [13.3, 13.3, 16.07, 16.07, 18.2, 18.2, 18.2]);
+  fitWordsToSpeech(words, speech, undefined, hints);
+  assert.ok(words[2].s >= 16.0 && words[3].s > words[2].s && words[3].e <= 17.17, `Arab nationalism at ${words[2].s}-${words[3].e}`);
+  assert.ok(words[4].s >= 18.1, `So at ${words[4].s}`); // its clip heard it in the silence before the chunk
+  assert.ok(words[5].s >= words[4].s + 0.15, `Israel's at ${words[5].s}`);
+  assert.ok(words[1].e <= 15.7, "idea: ends with its chunk");
+});
+
+test("a chunk the clips did not hear falls back to whisper's own times", () => {
+  const words = [w("Hello", 0.1, 0.5), w("there.", 0.5, 0.9), w("Bye.", 2.0, 2.4)];
+  const hints = hintsFromClips(words, [{ start: 2.0, end: 2.5, words: [{ w: "Bye", s: 1.7, e: 2.4 }] }]);
+  assert.deepEqual(hints.map((h) => !!h), [false, false, true]);
+  fitWordsToSpeech(words, [[0.12, 0.92], [2.0, 2.5]], undefined, hints);
+  assert.ok(Math.abs(words[0].s - 0.07) < 0.06 && words[1].e <= 0.92, `Hello there. at ${words[0].s}-${words[1].e}`);
+  assert.ok(words[2].s >= 1.95, `Bye. at ${words[2].s}`);
+  assert.equal(Object.keys(words[0]).includes("_hint"), false, "no helper fields are left on the words");
+});
+
+test("speechChunks merges gaps shorter than a pause", () => {
+  assert.deepEqual(speechChunks([[0, 1], [1.1, 2], [2.3, 3]]), [{ start: 0, end: 2 }, { start: 2.3, end: 3 }]);
+});
+
+test("a word whisper invents after a clip's speech does not pull a script word into that chunk", () => {
+  // "… we go | you": the clip of "we go" also 'hears' a trailing "you" in its silence; the real "you" is a short chunk
+  const words = [w("we", 1.5, 1.9), w("go", 1.9, 2.4), w("you", 3.05, 3.2)];
+  const clips = [{ start: 1.5, end: 2.5, words: [{ w: "we", s: 1.5, e: 1.9 }, { w: "go", s: 1.9, e: 2.4 }, { w: "you", s: 2.6, e: 2.8 }] }];
+  const hints = hintsFromClips(words, clips);
+  assert.equal(hints[2], null);
+  fitWordsToSpeech(words, [[1.5, 2.5], [3, 3.2]], undefined, hints);
+  assert.ok(words[2].s >= 2.9, `you at ${words[2].s}`);
+});
+
+test("a hint pointing away from a chunk too short to be heard is not trusted", () => {
+  // the clip of "we go" also 'hears' "you" inside its speech; the real "you" is a 0.2 s chunk no clip heard
+  const words = [w("we", 1.5, 1.9), w("go", 1.9, 2.3), w("you", 3.02, 3.18)];
+  const clips = [{ start: 1.5, end: 2.5, words: [{ w: "we", s: 1.5, e: 1.9 }, { w: "go", s: 1.9, e: 2.3 }, { w: "you", s: 2.3, e: 2.45 }] }];
+  fitWordsToSpeech(words, [[1.5, 2.5], [3, 3.2]], undefined, hintsFromClips(words, clips));
+  assert.ok(words[2].s >= 2.9, `you at ${words[2].s}`);
 });

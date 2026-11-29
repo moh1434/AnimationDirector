@@ -71,7 +71,7 @@
     {
       "id": "s1-embassy-hook",
       "start": 0,
-      "end": 7.26,
+      "end": 7.33,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -88,7 +88,7 @@
           "size": 0.34,
           "pose": "shrug",
           "expression": "smug",
-          "at": 5.09
+          "at": 5.16
         }
       ],
       "actions": [],
@@ -100,7 +100,7 @@
           "size": 0.3,
           "enter": "pop",
           "motion": "none",
-          "at": 5.09
+          "at": 5.16
         }
       ],
       "texts": [],
@@ -117,8 +117,8 @@
     },
     {
       "id": "s2-map-1948",
-      "start": 7.26,
-      "end": 13.52,
+      "start": 7.33,
+      "end": 14.53,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -142,8 +142,8 @@
     },
     {
       "id": "s3-map-nasser",
-      "start": 13.52,
-      "end": 21.83,
+      "start": 14.53,
+      "end": 21.87,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -160,13 +160,13 @@
           "expression": "determined",
           "facing": "right",
           "enter": "fade",
-          "at": 0.38
+          "at": 0.37
         }
       ],
       "actions": [
         {
           "who": "nasser",
-          "at": 2.29,
+          "at": 1.92,
           "pose": "fist",
           "expression": "proud"
         }
@@ -176,7 +176,7 @@
         {
           "text": "القومية العربية",
           "style": "label",
-          "at": 6.16,
+          "at": 5.9,
           "x": 0.62,
           "y": 0.69
         }
@@ -194,8 +194,8 @@
     },
     {
       "id": "s4-bengurion-office",
-      "start": 21.83,
-      "end": 28.68,
+      "start": 21.87,
+      "end": 28.62,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -213,13 +213,13 @@
           "facing": "right",
           "enter": "none",
           "emote": "idea",
-          "emoteAt": 5.64
+          "emoteAt": 5.47
         }
       ],
       "actions": [
         {
           "who": "bengurion",
-          "at": 5.64,
+          "at": 5.47,
           "pose": "point_up",
           "expression": "determined"
         }
@@ -239,8 +239,8 @@
     },
     {
       "id": "s5-map-inner",
-      "start": 28.68,
-      "end": 32.38,
+      "start": 28.62,
+      "end": 32.54,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -264,8 +264,8 @@
     },
     {
       "id": "s6-map-outer",
-      "start": 32.38,
-      "end": 49.07,
+      "start": 32.54,
+      "end": 49.63,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -282,7 +282,7 @@
           "size": 0.3,
           "pose": "point",
           "expression": "happy",
-          "at": 4.22
+          "at": 5.13
         }
       ],
       "actions": [],
@@ -294,7 +294,7 @@
           "size": 0.09,
           "enter": "pop",
           "motion": "none",
-          "at": 9.48
+          "at": 9.37
         },
         {
           "name": "check",
@@ -303,7 +303,7 @@
           "size": 0.09,
           "enter": "pop",
           "motion": "none",
-          "at": 10.02
+          "at": 9.86
         },
         {
           "name": "check",
@@ -312,7 +312,7 @@
           "size": 0.13,
           "enter": "pop",
           "motion": "pulse",
-          "at": 13.25
+          "at": 13.08
         }
       ],
       "texts": [],
@@ -329,8 +329,8 @@
     },
     {
       "id": "s7-map-doctrine",
-      "start": 49.07,
-      "end": 52.35,
+      "start": 49.63,
+      "end": 52.37,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -347,7 +347,7 @@
           "size": 0.3,
           "pose": "point",
           "expression": "happy",
-          "at": 0.15
+          "at": 0.2
         }
       ],
       "actions": [],
@@ -366,8 +366,8 @@
     },
     {
       "id": "s8-shah-palace",
-      "start": 52.35,
-      "end": 60.28,
+      "start": 52.37,
+      "end": 59.03,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -385,13 +385,13 @@
           "facing": "right",
           "enter": "none",
           "emote": "exclaim",
-          "emoteAt": 6.72
+          "emoteAt": 6.75
         }
       ],
       "actions": [
         {
           "who": "shah",
-          "at": 4.32,
+          "at": 4.65,
           "expression": "worried"
         }
       ],
@@ -410,8 +410,8 @@
     },
     {
       "id": "s8b-shah-recognizes",
-      "start": 60.28,
-      "end": 65.61,
+      "start": 59.03,
+      "end": 66.93,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -433,7 +433,7 @@
       "actions": [
         {
           "who": "shah",
-          "at": 1.6,
+          "at": 3.9,
           "pose": "present",
           "expression": "smug"
         }
@@ -446,7 +446,7 @@
           "size": 0.22,
           "enter": "pop",
           "motion": "none",
-          "at": 1.6,
+          "at": 3.9,
           "label": "اعتراف صامت"
         },
         {
@@ -456,7 +456,7 @@
           "size": 0.3,
           "enter": "pop",
           "motion": "none",
-          "at": 4.62
+          "at": 6.71
         }
       ],
       "texts": [],
@@ -473,8 +473,8 @@
     },
     {
       "id": "s9-embassy-mission",
-      "start": 65.61,
-      "end": 74,
+      "start": 66.93,
+      "end": 74.07,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -491,7 +491,7 @@
           "size": 0.16,
           "enter": "pop",
           "motion": "none",
-          "at": 1.26
+          "at": 0.77
         }
       ],
       "texts": [],
@@ -508,8 +508,8 @@
     },
     {
       "id": "s10-trident-file",
-      "start": 74,
-      "end": 85.43,
+      "start": 74.07,
+      "end": 85.47,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -527,10 +527,10 @@
           "rotate": -14,
           "enter": "pop",
           "motion": "none",
-          "at": 3.94,
+          "at": 4.3,
           "move": [
             {
-              "at": 6.67,
+              "at": 7.63,
               "duration": 1.06,
               "x": 0.42,
               "y": 0.6,
@@ -546,7 +546,7 @@
           "size": 0.32,
           "enter": "pop",
           "motion": "none",
-          "at": 4.7
+          "at": 5.76
         },
         {
           "name": "dagger",
@@ -556,10 +556,10 @@
           "rotate": 14,
           "enter": "pop",
           "motion": "none",
-          "at": 4.9,
+          "at": 6.12,
           "move": [
             {
-              "at": 6.67,
+              "at": 7.63,
               "duration": 1.06,
               "x": 0.58,
               "y": 0.6,
@@ -573,7 +573,7 @@
         {
           "text": "ترايدنت",
           "style": "big",
-          "at": 7.25,
+          "at": 8.1,
           "x": 0.5,
           "y": 0.745
         }
@@ -591,7 +591,7 @@
     },
     {
       "id": "s10b-trident-shared",
-      "start": 85.43,
+      "start": 85.47,
       "end": 91.9,
       "layout": "free",
       "bg": {
@@ -610,7 +610,7 @@
           "rotate": -14,
           "enter": "none",
           "motion": "none",
-          "at": 0.07
+          "at": 0.04
         },
         {
           "name": "dagger",
@@ -619,7 +619,7 @@
           "size": 0.32,
           "enter": "none",
           "motion": "none",
-          "at": 0.07
+          "at": 0.04
         },
         {
           "name": "dagger",
@@ -629,7 +629,7 @@
           "rotate": 14,
           "enter": "none",
           "motion": "none",
-          "at": 0.07
+          "at": 0.04
         },
         {
           "name": "eye",
@@ -638,7 +638,7 @@
           "size": 0.13,
           "enter": "pop",
           "motion": "none",
-          "at": 0.88
+          "at": 0.86
         },
         {
           "name": "lock",
@@ -647,7 +647,7 @@
           "size": 0.13,
           "enter": "pop",
           "motion": "none",
-          "at": 2.52
+          "at": 2.51
         },
         {
           "name": "target",
@@ -656,7 +656,7 @@
           "size": 0.13,
           "enter": "pop",
           "motion": "none",
-          "at": 4.15
+          "at": 4.11
         }
       ],
       "texts": [],
@@ -674,7 +674,7 @@
     {
       "id": "s11-map-trade",
       "start": 91.9,
-      "end": 100.99,
+      "end": 99.6,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -693,18 +693,18 @@
           "motion": "none",
           "at": 0.04,
           "label": "نفط",
-          "out": 3.92,
+          "out": 3.93,
           "move": [
             {
-              "at": 0.55,
-              "duration": 0.55,
+              "at": 0.59,
+              "duration": 0.48,
               "x": 0.6264,
               "y": 0.4337,
               "facing": "keep",
               "ease": "linear"
             },
             {
-              "at": 1.11,
+              "at": 1.08,
               "duration": 0.55,
               "x": 0.5095,
               "y": 0.426,
@@ -712,7 +712,7 @@
               "ease": "linear"
             },
             {
-              "at": 1.67,
+              "at": 1.65,
               "duration": 0.57,
               "x": 0.3926,
               "y": 0.4428,
@@ -728,10 +728,10 @@
           "size": 0.1,
           "enter": "pop",
           "motion": "none",
-          "at": 3.92,
+          "at": 3.93,
           "move": [
             {
-              "at": 4.92,
+              "at": 4.9,
               "duration": 0.88,
               "x": 0.3926,
               "y": 0.5078,
@@ -739,15 +739,15 @@
               "ease": "linear"
             },
             {
-              "at": 5.81,
-              "duration": 0.97,
+              "at": 5.78,
+              "duration": 0.89,
               "x": 0.5095,
               "y": 0.4910000000000001,
               "facing": "keep",
               "ease": "linear"
             },
             {
-              "at": 6.79,
+              "at": 6.68,
               "duration": 0.97,
               "x": 0.6264,
               "y": 0.49870000000000003,
@@ -771,18 +771,18 @@
           "size": 0.08,
           "enter": "pop",
           "motion": "none",
-          "at": 5.7,
+          "at": 5.67,
           "move": [
             {
-              "at": 6.45,
-              "duration": 0.33,
+              "at": 6.41,
+              "duration": 0.26,
               "x": 0.3926,
               "y": 0.44279999999999997,
               "facing": "keep",
               "ease": "linear"
             },
             {
-              "at": 6.79,
+              "at": 6.68,
               "duration": 0.95,
               "x": 0.5095,
               "y": 0.42600000000000005,
@@ -822,8 +822,8 @@
     },
     {
       "id": "s12-map-cows",
-      "start": 100.99,
-      "end": 107.23,
+      "start": 99.6,
+      "end": 107.3,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -840,26 +840,26 @@
           "size": 0.15,
           "enter": "pop",
           "motion": "none",
-          "at": 1.16,
+          "at": 2.55,
           "move": [
             {
-              "at": 2.37,
-              "duration": 1.26,
+              "at": 3.87,
+              "duration": 1.17,
               "x": 0.3926,
               "y": 0.41779999999999995,
               "facing": "keep",
               "ease": "linear"
             },
             {
-              "at": 3.64,
-              "duration": 0.86,
+              "at": 5.05,
+              "duration": 0.77,
               "x": 0.5095,
               "y": 0.401,
               "facing": "keep",
               "ease": "linear"
             },
             {
-              "at": 4.51,
+              "at": 5.83,
               "duration": 0.115,
               "x": 0.6264,
               "y": 0.40869999999999995,
@@ -867,7 +867,7 @@
               "ease": "linear"
             },
             {
-              "at": 4.63,
+              "at": 5.99,
               "duration": 1.58,
               "x": 0.7432,
               "y": 0.4407,
@@ -883,26 +883,26 @@
           "size": 0.1,
           "enter": "pop",
           "motion": "none",
-          "at": 1.26,
+          "at": 2.65,
           "move": [
             {
-              "at": 2.37,
-              "duration": 1.26,
+              "at": 3.87,
+              "duration": 1.17,
               "x": 0.3926,
               "y": 0.37279999999999996,
               "facing": "keep",
               "ease": "linear"
             },
             {
-              "at": 3.64,
-              "duration": 0.86,
+              "at": 5.05,
+              "duration": 0.77,
               "x": 0.5095,
               "y": 0.35600000000000004,
               "facing": "keep",
               "ease": "linear"
             },
             {
-              "at": 4.51,
+              "at": 5.83,
               "duration": 0.115,
               "x": 0.6264,
               "y": 0.36369999999999997,
@@ -910,7 +910,7 @@
               "ease": "linear"
             },
             {
-              "at": 4.63,
+              "at": 5.99,
               "duration": 1.58,
               "x": 0.7432,
               "y": 0.3957,
@@ -934,8 +934,8 @@
     },
     {
       "id": "s13-kurds-iraq",
-      "start": 107.23,
-      "end": 113.11,
+      "start": 107.3,
+      "end": 113.32,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -954,7 +954,7 @@
           "expression": "excited",
           "at": 0.1,
           "emote": "exclaim",
-          "emoteAt": 1.2
+          "emoteAt": 1.05
         }
       ],
       "actions": [],
@@ -973,8 +973,8 @@
     },
     {
       "id": "s14-kurds-rebels",
-      "start": 113.11,
-      "end": 118.09,
+      "start": 113.32,
+      "end": 118.01,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -998,8 +998,8 @@
     },
     {
       "id": "s15-kurds-route",
-      "start": 118.09,
-      "end": 122.63,
+      "start": 118.01,
+      "end": 122.67,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -1023,8 +1023,8 @@
     },
     {
       "id": "s16-algiers-1975",
-      "start": 122.63,
-      "end": 132.23,
+      "start": 122.67,
+      "end": 132.27,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -1051,13 +1051,13 @@
           "expression": "smug",
           "facing": "left",
           "enter": "fade",
-          "at": 5.58
+          "at": 5.94
         }
       ],
       "actions": [
         {
           "who": "shah",
-          "at": 3.11,
+          "at": 4.2,
           "pose": "present",
           "expression": "happy"
         }
@@ -1070,7 +1070,7 @@
           "size": 0.22,
           "enter": "pop",
           "motion": "none",
-          "at": 6.51
+          "at": 7.4
         }
       ],
       "texts": [],
@@ -1087,8 +1087,8 @@
     },
     {
       "id": "s16b-route-held",
-      "start": 132.23,
-      "end": 132.95,
+      "start": 132.27,
+      "end": 133.02,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -1112,8 +1112,8 @@
     },
     {
       "id": "s17-kurds-dropped",
-      "start": 132.95,
-      "end": 137.51,
+      "start": 133.02,
+      "end": 137.57,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -1132,7 +1132,7 @@
           "expression": "angry",
           "at": 0,
           "emote": "anger",
-          "emoteAt": 3.1
+          "emoteAt": 3.02
         }
       ],
       "actions": [],
@@ -1151,8 +1151,8 @@
     },
     {
       "id": "s18-embassy-1979",
-      "start": 137.51,
-      "end": 141.03,
+      "start": 137.57,
+      "end": 141.07,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -1166,7 +1166,7 @@
         {
           "text": "١٩٧٩",
           "style": "big",
-          "at": 0.04,
+          "at": 0.05,
           "x": 0.5,
           "y": 0.42
         }
@@ -1180,17 +1180,17 @@
         ],
         "drift": false,
         "shake": [
-          0.04,
-          1.44,
-          2.05
+          0.05,
+          1.29,
+          1.97
         ]
       },
       "text": "أربع سنوات، أطاحت الثورة بالشاه. وقطعت الحكومة الجديدة"
     },
     {
       "id": "s19-embassy-ties",
-      "start": 141.03,
-      "end": 148.9,
+      "start": 141.07,
+      "end": 148.93,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -1207,7 +1207,7 @@
           "size": 0.1,
           "enter": "pop",
           "motion": "none",
-          "at": 0.32
+          "at": 0.26
         },
         {
           "name": "stamp_not_exist",
@@ -1216,7 +1216,7 @@
           "size": 0.3,
           "enter": "pop",
           "motion": "none",
-          "at": 6.45
+          "at": 6.18
         }
       ],
       "texts": [],
@@ -1233,8 +1233,8 @@
     },
     {
       "id": "s20-embassy-closed",
-      "start": 148.9,
-      "end": 150.17,
+      "start": 148.93,
+      "end": 150.23,
       "layout": "free",
       "bg": {
         "type": "image",
@@ -1268,7 +1268,7 @@
     },
     {
       "id": "s21-embassy-palestine",
-      "start": 150.17,
+      "start": 150.23,
       "end": 153.17,
       "layout": "free",
       "bg": {
@@ -1300,7 +1300,7 @@
     "enabled": true,
     "style": "box",
     "fontSize": 54,
-    "maxChars": 19,
+    "maxChars": 26,
     "position": 0.128
   }
 }

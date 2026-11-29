@@ -26,6 +26,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, cpSync
 import { join, resolve, basename, dirname, extname } from "node:path";
 import { spawnSync, spawn } from "node:child_process";
 import { createHash } from "node:crypto";
+import { availableParallelism } from "node:os";
 import { ROOT, IS_WIN, findPython, findFfmpeg, findChrome, binOf } from "./env.mjs";
 import { parseScript, detectLanguage } from "./parse.mjs";
 import { MODES, modeOf, compositionFor } from "./modes.mjs";
@@ -37,7 +38,7 @@ import { enhanceStep, prepareUpload, takeDownload } from "./enhance.mjs";
 import { compile, sfxCues } from "./compile.mjs";
 import { writeBrief, validateProject } from "./storyboard-tools.mjs";
 import { requireWhisperConfig, whisperConfig, modelFor, bundlerName, rendererName, videoFps } from "./whisper-config.mjs";
-import { fitWordsToSegments, fitWordsToSpeech } from "./word-fit.mjs";
+import { fitWordsToSegments, fitWordsToSpeech, hintsFromClips, speechChunks, SHORTEST_HEARD } from "./word-fit.mjs";
 
 const argv = process.argv.slice(2);
 const cmd = argv[0];
@@ -224,6 +225,8 @@ function storyboardMd(sb) {
 }
 
 /* optional: whisper.cpp word timestamps for exact caption timing */
+// whisper.cpp uses 4 threads unless told; on the CPU most of the cores make it about twice as fast
+const WHISPER_THREADS = String(Math.max(4, availableParallelism() - 4));
 async function maybeWhisper(dir, settings, analysis, segments, lang) {
   if (settings.whisper === false) return; // a project can opt out in video.json
   const cfg = requireWhisperConfig(); // WHISPER_PATH / WHISPER_EN_MODEL / WHISPER_AR_MODEL from .env
@@ -236,7 +239,7 @@ async function maybeWhisper(dir, settings, analysis, segments, lang) {
   const wav16 = join(build, "voice16k.wav");
   spawnSync(ff, ["-y", "-v", "error", "-i", join(build, "voice.wav"), "-ar", "16000", "-ac", "1", wav16]);
   log(`  whisper.cpp word timing (${basename(model)})…`);
-  const r = spawnSync(bin, ["-m", model, "-f", wav16, "-l", lang, "-ml", "1", "-sow", "-oj", "-of", join(build, "whisper"), "-np"], { encoding: "utf8", maxBuffer: 1 << 26 });
+  const r = spawnSync(bin, ["-m", model, "-f", wav16, "-l", lang, "-ml", "1", "-sow", "-oj", "-of", join(build, "whisper"), "-np", "-t", WHISPER_THREADS], { encoding: "utf8", maxBuffer: 1 << 26 });
   const jf = join(build, "whisper.json");
   if (r.status !== 0 || !existsSync(jf)) { warn("whisper.cpp failed; keeping estimated word times."); return; }
   try {
@@ -251,13 +254,49 @@ async function maybeWhisper(dir, settings, analysis, segments, lang) {
       // `speech` is tight; older analyses only have `voiced`. A dialogue's clips are separate recordings, so their
       // edges are exact and each clip is fitted on its own; a single take's segments are only estimated cuts
       const exactClips = existsSync(join(dir, "dialogue.json")) || existsSync(join(dir, "dialogue-ar.json"));
-      const snapped = fitWordsToSpeech(aligned.words, analysis.speech ?? analysis.voiced, exactClips ? segments : undefined);
+      // whisper's whole-voice times can drift a phrase into the wrong chunk: hear each chunk on its own too
+      const speech = analysis.speech ?? analysis.voiced;
+      const clips = hearChunks(bin, model, lang, ff, wav16, speechChunks(speech), build);
+      const hints = clips.length ? hintsFromClips(aligned.words, clips) : undefined;
+      if (hints) log(`  ${clips.length} speech chunks heard on their own (${hints.filter(Boolean).length} of ${hints.length} words placed)`);
+      const snapped = fitWordsToSpeech(aligned.words, speech, exactClips ? segments : undefined, hints);
       if (snapped) log(`  word times fitted to the speech around ${snapped} pause${snapped > 1 ? "s" : ""}`);
       analysis.words = aligned.words;
       analysis.word_timing = `whisper (${Math.round((100 * aligned.matched) / analysis.words.length)}% matched)`;
       log(`  ${analysis.word_timing}`);
     } else warn("whisper transcript did not match the script well; keeping estimated word times.");
   } catch (e) { warn("Could not read whisper output: " + e.message); }
+}
+
+/**
+ * Transcribe each speech chunk on its own, in one whisper.cpp run (the model loads once). Each clip gets a little
+ * silence around it (whisper misses words at the very edge of a file). Chunks too short to hear reliably are left
+ * out. Returns [{ start, end, words: [{ w, s, e }] }] with absolute times; [] when whisper fails.
+ */
+function hearChunks(bin, model, lang, ff, wav16, chunks, build) {
+  // a word-final /s/ lies mostly above the band the speech gate listens to: each clip runs on a little past its chunk
+  const PAD = 0.4, EDGE = 0.05, TAIL = 0.12;
+  const tmp = join(build, "chunks");
+  rmSync(tmp, { recursive: true, force: true });
+  mkdirSync(tmp, { recursive: true });
+  const todo = chunks.filter((c) => c.end - c.start >= SHORTEST_HEARD).map((c, i) => ({ ...c, from: Math.max(0, c.start - EDGE), file: join(tmp, `c${String(i).padStart(4, "0")}.wav`) }));
+  try {
+    for (const c of todo) spawnSync(ff, ["-y", "-v", "error", "-ss", c.from.toFixed(3), "-to", (c.end + TAIL).toFixed(3), "-i", wav16, "-af", `adelay=${PAD * 1000}:all=1,apad=pad_dur=${PAD}`, "-ar", "16000", "-ac", "1", c.file]);
+    const ready = todo.filter((c) => existsSync(c.file));
+    if (!ready.length) return [];
+    const r = spawnSync(bin, ["-m", model, "-l", lang, "-ml", "1", "-sow", "-oj", "-np", "-t", WHISPER_THREADS, ...ready.flatMap((c) => ["-f", c.file])], { encoding: "utf8", maxBuffer: 1 << 26 });
+    if (r.status !== 0) return [];
+    const heard = ready.flatMap((c) => {
+      const jf = c.file + ".json";
+      if (!existsSync(jf)) return [];
+      const j = JSON.parse(readFileSync(jf, "utf8"));
+      const at = (ms) => c.from + ms / 1000 - PAD;
+      const words = (j.transcription ?? []).map((x) => ({ w: x.text.trim(), s: at(x.offsets.from), e: at(x.offsets.to) })).filter((x) => x.w && !/^\[.*\]$/.test(x.w));
+      return [{ start: c.start, end: c.end, words }];
+    });
+    writeFileSync(join(build, "chunks.json"), JSON.stringify(heard, null, 1)); // kept for checking what each chunk said
+    return heard;
+  } finally { rmSync(tmp, { recursive: true, force: true }); }
 }
 
 function alignWords(script, heard) {

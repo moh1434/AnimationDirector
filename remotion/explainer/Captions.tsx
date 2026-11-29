@@ -58,8 +58,8 @@ export const Captions: React.FC<{ sb: Storyboard; words: Word[]; time: number; W
   const next = groups[gi + 1];
   const hideAt = Math.min(g.e + 0.6, next ? next.s - 0.05 : Infinity);
   if (time > hideAt) return null;
-  const size = portrait ? 74 : 58;
-  const textScale = (cfg.fontSize ?? size) / size;
+  // fontSize is the real size, so the box, its padding and the line breaks all follow the text
+  const size = cfg.fontSize ?? (portrait ? 74 : 58);
   const band = frameSpec(W, H, true).captionBand!;
   const y = cfg.position !== undefined ? cfg.position * H : rcy(band);
   const enter = prog(time, g.s - 0.05, 0.22, "sine.out");
@@ -83,7 +83,6 @@ export const Captions: React.FC<{ sb: Storyboard; words: Word[]; time: number; W
           borderRadius: size * 0.35,
         }}
       >
-        <div style={{ transform: `scale(${textScale})` }}>
         {latinRuns(g.words, dir).map((run, ri) => {
           const spans = run.idx.map((i) => {
           const w = g.words[i];
@@ -111,7 +110,6 @@ export const Captions: React.FC<{ sb: Storyboard; words: Word[]; time: number; W
           // in right-to-left captions a run of Latin words ("Google Play") keeps its own left-to-right order
           return run.ltr ? <span key={`r${ri}`} dir="ltr" style={{ display: "inline-block", unicodeBidi: "isolate" }}>{spans}</span> : spans;
         })}
-        </div>
       </div>
     </div>
   );
