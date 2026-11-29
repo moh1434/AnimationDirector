@@ -44,7 +44,7 @@ Work on a branch or worktree of its own: the family series session edits the sam
 
 ## Captions and character layering
 
-Check the caption area against the illustrated background as well as foreground props. Where a caption would cover an important map label, name, date, or other text, set `hideCaptions: true` on that scene. Split the scene if the label appears for only part of it. Review the first and last frames around the cut and resume captions once the label clears.
+Word times, caption size and words per caption follow [Caption timing](CAPTION_TIMING.md). Check the caption area against the illustrated background as well as foreground props. Where a caption would cover an important map label, name, date, or other text, set `hideCaptions: true` on that scene. Split the scene if the label appears for only part of it. Review the first and last frames around the cut and resume captions once the label clears.
 
 For a resting character with a long beard, draw the sleeves and hands behind the beard. Inspect the shoulders and jaw in a full-size frame. Check raised-hand gestures separately so an intentional gesture can pass in front.
 
