@@ -1,71 +1,225 @@
-# Playlist: Wendy explains logical fallacies
+# Think Like Wendy · فكر مثل ويندي: episode list
 
-Status: **draft order for the user's review** (2026-11-29). 38 videos. No scripts yet.
+Status: **the user's plan of 2026-12-04, with their decisions.** It replaces the 38-video draft of 2026-11-29. 23 episodes. Write the scripts one or two at a time in `scripts/`, following [SCRIPT_GUIDE.md](SCRIPT_GUIDE.md).
 
-## The format
+**Before choosing a fallacy or an example, check [Made so far](#made-so-far)** at the end of this file, so nothing is done twice.
 
-- One explainer per video, made like *When Iran and Israel Cooperated to Counter Arab Nationalism*: Wendy narrates, with illustrated scenes, a Short of about 60–100 s, and an Arabic version.
-- Each fallacy video follows the same shape: a hook that shows the bad argument working → the name → why it's tempting → the flaw in one picture → one or two examples (one everyday, one from history or the news where a well-documented case exists) → a one-line test the viewer can use.
-- Each video must work alone (Shorts are watched out of order), and it can say "part of Wendy's fallacy series".
-- This is separate from the family sitcom in `../logical-fallacies/`. There, the characters make the mistakes and nobody names them. Here, Wendy names and explains them. An episode of the sitcom and the matching explainer can point to each other.
+## The format in short
 
-## Order
+How to write an episode is in SCRIPT_GUIDE.md.
 
-Two intro videos come first. Then come the fallacies people meet most in arguments, in five parts, so that each video builds on the one before it. A quiz closes each group of parts, and five "big picture" videos close the playlist.
+- **Channel:** Think Like Wendy (English) · فكر مثل ويندي (Arabic).
+- **Audience:** ages 15–25 (older teens and university students), written so a parent or grandparent can follow it too.
+  - This group watches the most short video (Reels, Shorts, TikTok), and they are forming their beliefs under daily pressure from friends, influencers, ads and "life coaches".
+  - **They are the bridge to the family.** Older relatives often pass on misleading news over WhatsApp but rarely watch critical-thinking content. A young viewer is the one who sends an episode to the family group, and that sharing is the strongest free growth channel.
+- **Platform:** Instagram Reels first, 9:16. Length 60–90 s (the user's choice, 2026-12-04).
+- **Two versions of every episode:**
+  - Arabic, for the Arab world.
+  - English, for the US.
+  - The US version is an **adaptation, not a translation**: same fallacy, structure, situation and artwork, with American details (money, apps, the look of messages and school, one-off names). The recurring names stay the same.
+- **Voice:** Wendy says everything. The other characters appear only in the examples and never speak.
+- **The six stages:** hook → short scene (a character falls into the trap) → naming (Arabic and English name, a one-sentence definition) → explanation (why it works on us, why it's wrong) → shield question → quiz ("Where's the fallacy? Write it in the comments").
+- **Cast:** Wendy is the main character. Ryan and Noah, and Layla, Sara and Lina, are the recurring friends.
+- **Life stages:** each episode's main scene comes from one life stage and its quiz from the other:
+  - school, ages 15–18;
+  - work and money, ages 19–25.
+  - Seasons 2–3 lean toward school for the main scene. Seasons 4–6 lean toward work and money.
+- **Examples:** everyday situations the viewer has really met, at home, at school, with friends, at a first job or with money. Posts, ads, headlines and charts are invented, never real ones.
+  - No politics, religion or specific groups.
+  - The goal is protecting yourself, not winning arguments, especially with parents.
 
-| # | Video | Fallacy · Arabic name | What the viewer learns | Example ideas |
-|---|---|---|---|---|
-| | **Start here** | | | |
-| 1 | What is a logical fallacy? | — · ما هي المغالطة المنطقية؟ | An argument can sound convincing and still not support its conclusion. A fallacy is a broken step in reasoning, not a false fact | A true conclusion reached by a bad reason; a false one reached by a convincing-sounding one |
-| 2 | Fallacy or bias? | — · مغالطة أم انحياز؟ | A fallacy is a broken argument; a bias is a tilt in how we see and decide. The playlist covers both kinds of reasoning mistake, and each video says which it is | The same wrong conclusion reached two ways: through a bad argument, and through a bias nobody said out loud |
-| | **Part 1: Attack the person, dodge the point** | | | |
-| 3 | Ad hominem | Attacking the person · الشخصنة | Who says it doesn't decide whether it's true | "Why listen to his diet advice? He's overweight." |
-| 4 | Tu quoque / whataboutism | "You too" · مغالطة «وأنت أيضًا» | Pointing at someone else's fault doesn't answer the criticism | A smoking parent telling a child not to smoke |
-| 5 | Straw man | · رجل القش | Answering a weaker version of what someone said | "We should have fewer sweets in school" → "So you want to ban birthdays?" |
-| 6 | Red herring | Changing the subject · الرنجة الحمراء (التشتيت) | A side topic that steals the argument | Asked about late homework, the student talks about how unfair the timetable is |
-| | **Part 2: "Because they say so"** | | | |
-| 7 | Appeal to authority | False authority · الاحتكام إلى السلطة | An expert outside their field, or "an expert said" with no reason given | A famous actor selling medical advice |
-| 8 | Bandwagon | Appeal to popularity · الاحتكام إلى الجموع | Many people believing something isn't evidence | "Millions bought it, so it must be good" |
-| 9 | Appeal to tradition | · الاحتكام إلى التقاليد | Old isn't the same as right | "We've always done it this way" |
-| 10 | Appeal to nature | · الاحتكام إلى الطبيعة | Natural isn't the same as good or safe | Poisonous mushrooms are natural too |
-| 11 | Appeal to emotion | · الاحتكام إلى العاطفة | A strong feeling replaces a reason | An advert that uses fear to sell a lock |
-| 12 | **Spot the fallacy, quiz 1** (parts 1–2) | · اكتشف المغالطة ١ | Practice: three or four quick arguments, the viewer guesses, then Wendy reveals the name | New examples, not the ones from videos 3–11 |
-| | **Part 3: Rigged questions and moving targets** | | | |
-| 13 | False dilemma | Black-and-white thinking · المعضلة الزائفة | Only two options are offered when more exist | "Either you're with us or against us" |
-| 14 | Loaded question | · السؤال المشحون | The question already contains the accusation | "Have you stopped cheating at games?" |
-| 15 | Begging the question | Circular reasoning · المصادرة على المطلوب | The conclusion is hidden in the reason | "He's trustworthy because he says he never lies" |
-| 16 | Equivocation | One word, two meanings · الاشتراك اللفظي | An argument that slides between two meanings of a word | "A feather is light; what is light can't be dark; so…" (the Arabic version needs its own word pair) |
-| 17 | Moving the goalposts | · تحريك المرمى | The proof demanded changes every time it's met | "Show me one study." → "Studies can be wrong." |
-| 18 | No true Scotsman | · مغالطة «لا أسكتلندي حقيقي» | Redefining a group to dodge a counterexample | "No real fan would ever leave early." |
-| 19 | Special pleading | Double standards · الاستثناء الخاص | A rule for everyone, except me | "Phones off at dinner, except mine, it's work" |
-| 20 | Appeal to ignorance | Shifting the burden of proof · الاحتكام إلى الجهل | "You can't prove it's false" isn't proof it's true | "Nobody has proved ghosts don't exist" |
-| 21 | Middle ground | · الحل الوسط | The halfway point between two claims isn't automatically right | One says 2 + 2 = 4, the other says 6, so is it 5? |
-| 22 | **Spot the fallacy, quiz 2** (part 3) | · اكتشف المغالطة ٢ | Practice on part 3 | New examples |
-| | **Part 4: Cause, effect and too little evidence** | | | |
-| 23 | False cause (post hoc) | · «حدث بعده إذن بسببه» | After isn't the same as because | The lucky socks before every win |
-| 24 | Correlation isn't causation | · الارتباط لا يعني السببية | Two things rising together may share a third cause | Ice cream sales and drownings both rise in summer |
-| 25 | Slippery slope | · المنحدر الزلق | A chain of "and then…" with no reason for each step | "If we let him stay up late once, he'll fail school" |
-| 26 | Hasty generalization | · التعميم المتسرع | A conclusion about all from a few | One rude taxi driver, so "all taxi drivers are rude" |
-| 27 | Anecdotal evidence | · الدليل القصصي | One vivid story outweighing the numbers | "My grandfather smoked and lived to 95" |
-| 28 | Composition and division | · مغالطة التركيب والتقسيم | What's true of the parts isn't always true of the whole, and back | A team of star players that loses |
-| 29 | **Spot the fallacy, quiz 3** (part 4) | · اكتشف المغالطة ٣ | Practice on part 4 | New examples |
-| | **Part 5: Chance and money** | | | |
-| 30 | Gambler's fallacy | · مغالطة المقامر | Past random results don't change the next one (a bias, see video 2) | Monte Carlo Casino, 1913: black came up 26 times in a row and gamblers lost heavily betting on red |
-| 31 | Texas sharpshooter | Finding the pattern after the fact · مغالطة رامي تكساس | Drawing the target around the bullet holes | Picking only the predictions that came true |
-| 32 | Sunk cost | · مغالطة التكلفة الغارقة | Money already spent shouldn't decide what to do next (a bias, see video 2) | Watching a bad film to the end because the ticket was paid; the Concorde project, often given as the textbook case |
-| 33 | **Spot the fallacy, quiz 4** (part 5, plus a few from earlier parts) | · اكتشف المغالطة ٤ | Practice, mixing in earlier fallacies so the viewer has to tell them apart | New examples |
-| | **Closing the playlist** | | | |
-| 34 | The fallacy fallacy | · مغالطة المغالطة | A bad argument doesn't make its conclusion false. Spotting a fallacy wins nothing about the facts | Someone defends a true claim badly, and the other person thinks that proves it false |
-| 35 | How to point out a fallacy without being a jerk | · كيف تنبّه إلى مغالطة بلطف؟ | Ask a question instead of naming the fallacy, restate their point fairly, and aim at the argument, not the person | The same reply said two ways: "That's a straw man!" vs "Did you mean all sweets, or just at lunch?" |
-| 36 | Steelmanning | · رجل الفولاذ | The opposite of the straw man: answer the strongest version of the other side. It's the habit the whole playlist builds | Video 5's sweets argument again, made as strong as possible before replying |
-| 37 | When is it OK? | · متى لا تكون مغالطة؟ | Many "fallacies" are reasonable shortcuts in the right setting. Trusting your doctor is an appeal to authority done right, a slope can really be slippery when each step is likely, and one story is fine as an illustration but not as proof | The same argument shape used correctly and incorrectly, side by side |
-| 38 | The whole playlist in 90 seconds | · السلسلة كاملة في ٩٠ ثانية | A recap card for every fallacy. It also works as the playlist trailer, pinned at the top | One frame and one line per video |
+## Episodes
 
-## Notes on the list
+Episodes are ordered by how often viewers run into each fallacy in real life, in small themed seasons. The stage in brackets is the life stage: **S** for school, **W** for work and money. Each episode lists its main scene, its quiz, the shield question it ends on, and the limit Wendy states so viewers don't learn blind skepticism. **Family-group friendly** marks episodes made to be sent to the family WhatsApp group.
 
-- **Quizzes:** there are four, one after each group. Part 1 is short (four videos), so quiz 1 covers parts 1 and 2 together. Quiz 4 also mixes in earlier fallacies, because telling similar ones apart is the hard skill.
-- **Biases are covered on purpose.** Sunk cost and the gambler's fallacy are usually listed among fallacies but are really thinking biases. Video 2 explains the difference, and those videos point back to it.
-- **The recap (38) is made last** but can be published early as the trailer and pinned.
-- **Fallacies left out**, to keep the list from repeating itself: the genetic fallacy (close to ad hominem), cherry picking (close to the Texas sharpshooter), appeal to pity (covered by appeal to emotion) and formal fallacies like affirming the consequent (too abstract for a Short). Any of them can be added later.
-- **Examples need checking before scripting**, especially the historical ones: the Monte Carlo streak and Concorde are widely cited, but each script still needs a source, as the Iran explainers had.
-- **Not added yet:** "Fallacies that changed history" (one well-sourced event where a fallacy shaped a decision) fits Wendy's history channel and could become its own later series.
+### Introduction
+
+**1. Your brain gets tricked every day** · دماغك يُخدع كل يوم
+- **Scene [S]:** Lina sees an invented ad: "Two million girls use this cream. Your skin will glow in three days!" She buys it, and nothing happens. The reveal: two million buyers is a reason that sounds convincing, but it says nothing about whether the cream works.
+- **Name:** "This is called a fallacy, and in this series we'll learn to catch them."
+- **Quiz [W]:** "This course costs 500, so it must be better than the free one." Where's the fallacy?
+- **Shield:** "Is this reason really enough to believe it?"
+
+**2. What is an argument, anyway?** · ما هي الحجة أصلًا؟
+- **Scene [S]:** Noah asks his dad for a new laptop, twice.
+  - First: "Mine takes ten minutes to open my homework." A claim plus a real reason.
+  - Then: "Everyone has a new one." A reason that sounds convincing but isn't.
+- **Name:** argument = claim + reason. A fallacy is a reason that sounds convincing but isn't. Every later episode uses this tool.
+- **Quiz [W]:** "Buy my course, it changed my life." What's the claim, and what's the reason?
+- **Shield:** "What's the reason, and does it really support the claim?"
+
+### Season 1: Attacking the person instead of the idea
+
+**3. Ad hominem** · الشخصنة
+- **Scene [S]:** Sara finds a mistake in the group project. Ryan says: "You failed math last year. What do you know?" The group laughs, keeps the mistake, and loses marks for it.
+- **Quiz [W]:** At a first job, the new hire suggests a fix. Someone says: "You've been here two weeks."
+- **Shield:** "If someone I like said this, would I accept it?"
+- **Limit:** a person's record matters when we have to trust their word, not when the point can be checked.
+
+**4. "You do it too" (tu quoque)** · مغالطة «وأنت أيضًا»
+- **Scene [S]:** Mom asks Layla to put her phone down at dinner. Layla says: "You're on yours all day!" The talk turns to Mom's phone, and Layla's phone stays on the table. Layla is the one who slips here, and the episode ends with her answering calmly.
+- **Quiz [W]:** A coworker is told he was late. "You were late last week."
+- **Shield:** "Even if they do it too, is what they said true?"
+- **Limit:** hypocrisy tells us something about the adviser, but nothing about whether the advice is right.
+
+**5. Straw man** · رجل القش
+- **Scene [S]:** Lina says: "Maybe we study first and go out after?" Noah replies: "So you think we should never have fun?" Lina backs down, and nobody studies.
+- **Quiz [W]:** "Let's order delivery less this month." "So you want us to starve?"
+- **Shield:** "Is this what they actually said?"
+
+### Season 2: The crowd and authority
+
+**6. Bandwagon (appeal to the majority)** · الاحتكام إلى الجموع
+- **Scene [S]:** "Everyone's skipping tomorrow's review lesson. Don't be the only one who goes." Ryan skips it, and the test is on that lesson.
+- **Quiz [W]:** At work: "Everyone here bought this phone on installments. Don't be left behind." (from the user's example script, which was only an illustration)
+- **Shield:** "If nobody else were doing it, would I still be convinced by the same reason?"
+- **Limit:** popularity can be a weak clue, but it is never proof.
+
+**7. False authority** · السلطة الزائفة · family-group friendly
+- **Scene [S]:** Before exams, a "doctor" on TikTok, a dentist, sells a focus supplement. Sara orders it.
+- **Quiz [W]:** A famous footballer advertises a trading app.
+- **Shield:** "Is this their field, and do they give a reason?"
+- **Limit:** a doctor speaking within their specialty is not a fallacy. Trusting real expertise is reasonable.
+
+**8. Appeal to tradition** · الاحتكام إلى التقاليد
+- **Scene [S]:** Layla wants to study with practice tests. Her brother says: "We always just reread the book. That's how everyone in this family passed."
+- **Quiz [W]:** At the new job: "We've always done the reports by hand."
+- **Shield:** "Apart from 'it's old', what's the reason?"
+- **Limit:** some old habits survived because they work. The fallacy is when tradition is the *only* evidence.
+
+### Season 3: Playing on emotions
+
+**9. Fear tactics** · الاحتكام إلى الخوف · family-group friendly
+- **Scene [S]:** The class group gets a message: "Send this to ten people or something bad will happen tonight."
+- **Quiz [W]:** "Your bank account will be closed in 24 hours. Click here."
+- **Shield:** "What happens if I wait and check first?"
+- **Limit:** some warnings are real. Check the source, don't obey the panic.
+
+**10. Appeal to pity and guilt-tripping** · الاحتكام إلى الشفقة والإشعار بالذنب
+- **Scene [S]:** A classmate wants to copy Noah's homework: "Please. After I helped you last term? My dad will be so angry."
+- **Quiz [W]:** A manager: "After everything I've done for you, you won't stay late?" (unpaid)
+- **Shield:** "Take away the guilt: is there still a reason?"
+- **Limit:** feelings deserve kindness, and the reply stays calm and respectful. A feeling just isn't a reason on its own. This is the caution about parents and friends (SCRIPT_GUIDE.md, Examples). The guilt here comes from a classmate and a manager, not a parent, on purpose.
+
+**11. Flattery as bait** · الاحتكام إلى التملّق
+- **Scene [S]:** An older student sells an "exclusive" course: "Someone as smart as you will get it right away."
+- **Quiz [W]:** "A clever investor like you won't miss this opportunity."
+- **Shield:** "Remove the compliment: is a reason left?"
+
+### Season 4: Errors of cause and effect
+
+**12. False dilemma** · المعضلة الزائفة
+- **Scene [W]:** At Ryan's first job: "Either you stay late every day, or you're not serious about this job."
+- **Quiz [S]:** "Either you study medicine, or you'll end up with nothing."
+- **Shield:** "Are these really the only two choices?"
+
+**13. Slippery slope** · المنحدر الزلق
+- **Scene [W]:** Sara wants to leave a job she hates. "If you quit now, you'll quit everything, you'll never keep a job, and you'll end up with nothing."
+- **Quiz [S]:** "If we let one person bring snacks to class, soon the classroom will be a restaurant."
+- **Shield:** "What's the reason for each step?"
+- **Limit:** a slope is real when each step is likely. Then the warning is fair.
+
+**14. "It happened after, so it's the cause" (post hoc)** · «حدث بعده إذن بسببه»
+- **Scene [W]:** Noah listens to a "wealth affirmations" audio every morning, gets a raise two weeks later, and says: "It works!"
+- **Quiz [S]:** "Every time I wear these socks, our team wins."
+- **Shield:** "What else changed at the same time?"
+
+**15. Hasty generalization and the single story** · التعميم المتسرع والقصة الواحدة
+- **Scene [W]:** "My cousin made 5,000 in a month with this trading app." Ryan wants to put his savings in.
+- **Quiz [S]:** "One teacher from that school was strict, so they're all strict."
+- **Shield:** "How many cases is this based on?"
+
+### Season 5: Internet and news tricks
+
+**16. Cherry picking** · انتقاء الأدلة
+- **Scene [W]:** Lina is buying her first laptop for work. The store page shows five glowing reviews; the hundreds of complaints are on another tab.
+- **Quiz [S]:** A student shows his parents only his two good grades.
+- **Shield:** "What am I not being shown?"
+
+**17. Misleading statistics and charts** · الإحصاءات والرسوم البيانية المضللة · family-group friendly
+- **Scene [W]:** A savings app shows a line shooting up like a rocket. The axis starts at 99: the real change is from 100 to 103.
+- **Quiz [S]:** "9 out of 10 students prefer this pen." The survey asked 10 friends.
+- **Shield:** "Out of how many, and compared with what?"
+
+**18. Quotes taken out of context** · الاقتباس خارج السياق · family-group friendly
+- **Scene [W]:** A cropped screenshot of Sara's message is shared at work: "I hate this job." The full message: "I hate this job's coffee, everything else is great."
+- **Quiz [S]:** The teacher wrote: "Great effort, but most answers are wrong." A student reads his parents only "Great effort."
+- **Shield:** "What came right before and after?"
+
+**19. Clickbait headlines and the loaded question** · العناوين المضللة والسؤال المشحون
+- **Scene [W]:** A headline at lunch break: "Why is your breakfast secretly making you tired?" The question assumes what it never shows.
+- **Quiz [S]:** "Have you stopped copying homework?"
+- **Shield:** "What does this question assume before I answer?"
+
+### Season 6: Your own brain (biases, not fallacies in the strict sense)
+
+**20. Confirmation bias** · الانحياز التأكيدي
+- **Scene [W]:** Noah is sure a job offer is great, and he reads only the good reviews of the company.
+- **Quiz [S]:** "My teacher hates me." Lina remembers only the criticism.
+- **Shield:** "What would I notice if I wanted the opposite to be true?"
+
+**21. Sunk cost** · مغالطة التكلفة الغارقة
+- **Scene [W]:** "I've paid so much, I can't stop now." Ryan keeps paying to repair a car that keeps breaking down.
+- **Quiz [S]:** Staying in an after-school course you hate, because the whole term is already paid for.
+- **Shield:** "If I were starting today, would I choose this?"
+
+### Finale
+
+**22. The fallacy fallacy** · مغالطة المغالطة
+- **Scene [S]:** Layla says: "Smoking is bad, everyone at school says so." Ryan answers: "That's bandwagon, so smoking's fine." He feels he has won.
+- **Quiz [W]:** "Your only reason is 'the boss said so', so the deadline must be wrong." (the deadline is actually right)
+- **Shield:** "Is the conclusion still true for other reasons?"
+- **Purpose:** keeps viewers from turning smug and answering everything with "That's an ad hominem!"
+
+**23. How do you respond kindly?** · كيف ترد بلطف؟
+- **Scene:** The same reply said two ways: "That's a straw man!" versus "Did you mean never, or just tonight?"
+- **Content:** every shield question from episodes 1–22, as a list.
+- **Quiz:** which of two replies is kinder, and why? Write it in the comments. This is a deliberate exception to "Where's the fallacy?", and the episode has no life-stage split.
+
+## Notes
+
+- **US adaptation:**
+  - Change currency, apps, and the look of messages and school in the US version.
+  - Keep these as variables in the project (`translations.json` for on-screen text) so the second version is cheap.
+  - For example, episode 15's "5,000" is dollars in the US version and local money in the Arabic one.
+- **Shield questions** are collected in episode 23. They can also go on an optional carousel summary card after each season, saved as a reference.
+- **Old scripts:** `scripts/superseded/` holds two scripts written for the old intros. **They are superseded**, and new episodes 1 and 2 need new scripts.
+
+## Future ideas log
+
+The channel can support more than 150 episodes, because it combines four fields, not philosophy alone:
+
+- **Logic** (a branch of philosophy): the fallacies themselves.
+- **Psychology:** cognitive biases, which explain why the trick works on us.
+- **Statistics:** misleading numbers and charts.
+- **Media and marketing:** headlines, ads and persuasion techniques.
+
+### Episode areas
+
+| Area | Approximate number of episodes |
+| --- | --- |
+| Common logical fallacies | 25–40 |
+| Cognitive biases useful in daily life | 30–50 |
+| Persuasion and manipulation techniques (scarcity, reciprocity, time pressure…) | 15–25 |
+| Number and statistics tricks | 15–20 |
+| Common scams (prize messages, "guaranteed" projects, fake accounts) | 20+, constantly renewing |
+| Evaluating sources, news, edited images and AI-generated video | 15–25, constantly renewing |
+
+**Fallacies not in the 23 yet** (carried over from the earlier draft): red herring, appeal to nature, begging the question, equivocation, moving the goalposts, no true Scotsman, special pleading, appeal to ignorance, middle ground, correlation vs causation, composition and division, gambler's fallacy, Texas sharpshooter, steelmanning, and "when is it not a fallacy?".
+
+### Reusable formats
+
+Varying the format every few episodes prevents repetition, which is the real risk, not running out of ideas.
+
+- **"Spot the fallacy" challenge:** one example, with the answer in the next episode.
+- **Case dissection:** an invented ad or post, with every trick in it taken apart.
+- **Comparison:** two similar fallacies, and what separates them.
+- **Questions from the comments.**
+
+## Made so far
+
+Check this table before choosing a fallacy or an example. Add a row as soon as a script draft starts (status "draft"), replacing the "(none yet)" row the first time, and fill in the rest as the episode moves on. Fallacies and techniques made outside the 23 above go here too, so nothing is done twice.
+
+| # | Fallacy or topic | Main scene and quiz examples used | Script (status) | Arabic project | US project | Published |
+|---|---|---|---|---|---|---|
+| | *(none yet)* | | | | | |
