@@ -1,0 +1,21 @@
+{
+  "language": "ar",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "audar",
+      "chunkPerLine": true
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "لكن شاهٌ إيران كان يتعاون سرًّا مع إسرائيل."
+    },
+    {
+      "who": "wendy",
+      "text": "فما زال أمرا سريا."
+    }
+  ]
+}

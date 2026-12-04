@@ -1,0 +1,16 @@
+{
+  "language": "ar",
+  "takes": 2,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "audar"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "لَكِنْ مَلِكُ إِيرانَ كانَ يَتَعاونُ سِرًّا مَعَ إِسرائيل."
+    }
+  ]
+}

@@ -11,5 +11,6 @@ Cut to Wendy's recorded words. The five-second opening target applies to the fir
 | In 1979 | Introduce the year and a crack across the agreement. Keep the physical pipeline intact on the map. |
 | Upheld an arbitration award | Return to the opening paper and add the gavel; time its downward motion to “upheld.” Show the award amount separately from interest. |
 | Now in both directions | Show the two possible routes consecutively, using opposite arrows. Date the lawyer’s remark on screen. On the last question, ease from the route to the original contract, then hold on CLASSIFIED. |
+| Put part of their story on the public record | Return to the paper and dollar figure from the opening. Dissolve into the court record card and hold it through the end of Wendy’s last sentence. |
 
 Use short eased dissolves across continuous narration. Keep the caption overlay independent and both port names outside its band.

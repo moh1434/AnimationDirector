@@ -3,7 +3,7 @@
   "title": "When Iran and Israel Cooperated to Build an Oil Pipeline",
   "language": "en",
   "fps": 30,
-  "duration": 79.29,
+  "duration": 84.09,
   "cast": {
     "host": {
       "preset": "wendy"
@@ -46,11 +46,11 @@
         ],
         "drift": false
       },
-      "end": 3.84,
+      "end": 3.983,
       "text": "Israel was ordered to pay Iran 1.1 billion dollars."
     },
     {
-      "start": 3.84,
+      "start": 3.983,
       "id": "bill-refused",
       "bg": {
         "type": "image",
@@ -70,11 +70,11 @@
         ],
         "drift": false
       },
-      "end": 7.7,
+      "end": 7.58,
       "text": "Israel refused. Here's why they were ever in business together."
     },
     {
-      "start": 7.7,
+      "start": 7.58,
       "id": "suez",
       "bg": {
         "type": "image",
@@ -94,11 +94,11 @@
         ],
         "drift": false
       },
-      "end": 11.05,
+      "end": 11.232,
       "text": "1967. After the Six-Day War, the Suez Canal"
     },
     {
-      "start": 11.05,
+      "start": 11.232,
       "id": "suez-pulse",
       "bg": {
         "type": "image",
@@ -118,11 +118,11 @@
         ],
         "drift": false
       },
-      "end": 12.42,
+      "end": 12.367,
       "text": "shuts down."
     },
     {
-      "start": 12.42,
+      "start": 12.367,
       "id": "shortcut",
       "bg": {
         "type": "image",
@@ -142,11 +142,11 @@
         ],
         "drift": false
       },
-      "end": 15.66,
+      "end": 15.8,
       "text": "Iran's oil loses its shortcut to Europe."
     },
     {
-      "start": 15.66,
+      "start": 15.8,
       "id": "deal-room",
       "bg": {
         "type": "image",
@@ -177,11 +177,11 @@
         ],
         "drift": false
       },
-      "end": 19.45,
+      "end": 19.033,
       "text": "But the Shah of Iran has a quiet friend: Israel."
     },
     {
-      "start": 19.45,
+      "start": 19.033,
       "id": "joint-venture",
       "bg": {
         "type": "image",
@@ -201,11 +201,11 @@
         ],
         "drift": false
       },
-      "end": 21.19,
+      "end": 21.527,
       "text": "In February 1968, they"
     },
     {
-      "start": 21.19,
+      "start": 21.527,
       "id": "handshake",
       "bg": {
         "type": "image",
@@ -225,11 +225,11 @@
         ],
         "drift": false
       },
-      "end": 24.59,
+      "end": 24.7,
       "text": "sign a secret contract to set up a fifty-fifty company."
     },
     {
-      "start": 24.59,
+      "start": 24.7,
       "id": "companies",
       "bg": {
         "type": "image",
@@ -249,11 +249,11 @@
         ],
         "drift": false
       },
-      "end": 30.87,
+      "end": 30.927,
       "text": "To hide Israel's role, the company was owned through front companies abroad, in Canada and Switzerland."
     },
     {
-      "start": 30.87,
+      "start": 30.927,
       "id": "distance",
       "bg": {
         "type": "image",
@@ -273,11 +273,11 @@
         ],
         "drift": false
       },
-      "end": 35.65,
+      "end": 36.151,
       "text": "The plan: a pipe 254 kilometers long, from Eilat on the Red Sea"
     },
     {
-      "start": 35.65,
+      "start": 36.151,
       "id": "route",
       "bg": {
         "type": "image",
@@ -297,11 +297,11 @@
         ],
         "drift": false
       },
-      "end": 38.32,
+      "end": 38.393,
       "text": "to Ashkelon on the Mediterranean."
     },
     {
-      "start": 38.32,
+      "start": 38.393,
       "id": "eilat",
       "bg": {
         "type": "image",
@@ -317,13 +317,13 @@
           "x": 0.65,
           "y": 0.771,
           "size": 0.073,
-          "at": 0.58,
+          "at": 0.82,
           "enter": "fade",
           "motion": "none",
           "move": [
             {
-              "at": 0.63,
-              "duration": 0.92,
+              "at": 0.867,
+              "duration": 0.95,
               "x": 0.698,
               "y": 0.706,
               "facing": "keep",
@@ -341,11 +341,11 @@
         ],
         "drift": false
       },
-      "end": 40.25,
+      "end": 40.7,
       "text": "Iranian tankers unload in Eilat."
     },
     {
-      "start": 40.25,
+      "start": 40.7,
       "id": "trace-0",
       "bg": {
         "type": "image",
@@ -365,11 +365,11 @@
         ],
         "drift": false
       },
-      "end": 40.76,
+      "end": 41.114,
       "text": "The oil"
     },
     {
-      "start": 40.76,
+      "start": 41.114,
       "id": "trace-1",
       "bg": {
         "type": "image",
@@ -389,11 +389,11 @@
         ],
         "drift": false
       },
-      "end": 41.27,
-      "text": "crosses the"
+      "end": 41.37,
+      "text": "crosses"
     },
     {
-      "start": 41.27,
+      "start": 41.37,
       "id": "trace-2",
       "bg": {
         "type": "image",
@@ -413,11 +413,11 @@
         ],
         "drift": false
       },
-      "end": 41.78,
-      "text": "desert."
+      "end": 41.574,
+      "text": "the"
     },
     {
-      "start": 41.78,
+      "start": 41.574,
       "id": "trace-3",
       "bg": {
         "type": "image",
@@ -437,11 +437,11 @@
         ],
         "drift": false
       },
-      "end": 42.52,
-      "text": ""
+      "end": 42.467,
+      "text": "desert."
     },
     {
-      "start": 42.52,
+      "start": 42.467,
       "id": "north-port",
       "bg": {
         "type": "image",
@@ -461,8 +461,8 @@
           "motion": "none",
           "move": [
             {
-              "at": 1,
-              "duration": 2.3,
+              "at": 1.377,
+              "duration": 1.956,
               "x": 0.30185185185185187,
               "y": 0.42604166666666665,
               "facing": "keep",
@@ -480,11 +480,11 @@
         ],
         "drift": false
       },
-      "end": 45.83,
+      "end": 45.8,
       "text": "New tankers take it to Europe. No Suez needed."
     },
     {
-      "start": 45.83,
+      "start": 45.8,
       "id": "ten-years",
       "bg": {
         "type": "image",
@@ -504,11 +504,11 @@
         ],
         "drift": false
       },
-      "end": 47.86,
-      "text": "It works for ten years. Then,"
+      "end": 47.597,
+      "text": "It works for ten years."
     },
     {
-      "start": 47.86,
+      "start": 47.597,
       "id": "broken",
       "bg": {
         "type": "image",
@@ -528,11 +528,11 @@
         ],
         "drift": false
       },
-      "end": 54.34,
-      "text": "in 1979, the revolution topples the Shah, and the partners become enemies overnight."
+      "end": 53.767,
+      "text": "Then, in 1979, the revolution topples the Shah, and the partners become enemies overnight."
     },
     {
-      "start": 54.34,
+      "start": 53.767,
       "id": "rupture",
       "bg": {
         "type": "image",
@@ -552,11 +552,11 @@
         ],
         "drift": false
       },
-      "end": 57.78,
+      "end": 57.8,
       "text": "Israel keeps the pipeline. Iran wants its money."
     },
     {
-      "start": 57.78,
+      "start": 57.8,
       "id": "court-open",
       "bg": {
         "type": "image",
@@ -572,13 +572,13 @@
           "x": 0.5,
           "y": 0.475,
           "size": 0.2,
-          "at": 0.25,
+          "at": 0.832,
           "enter": "fade",
           "motion": "none",
           "move": [
             {
-              "at": 1.13,
-              "duration": 0.37,
+              "at": 1.631,
+              "duration": 0.315,
               "x": 0.5,
               "y": 0.505,
               "facing": "keep",
@@ -596,11 +596,11 @@
         ],
         "drift": false
       },
-      "end": 59.45,
-      "text": "Decades later, Switzerland's top court upheld"
+      "end": 59.784,
+      "text": "Decades later, Switzerland's top court"
     },
     {
-      "start": 59.45,
+      "start": 59.784,
       "id": "arbitration",
       "bg": {
         "type": "image",
@@ -620,11 +620,11 @@
         ],
         "drift": false
       },
-      "end": 66.42,
-      "text": "an arbitration award: Israel must pay Iran 1.1 billion dollars for oil, plus interest."
+      "end": 66.5,
+      "text": "upheld an arbitration award: Israel must pay Iran 1.1 billion dollars for oil, plus interest."
     },
     {
-      "start": 66.42,
+      "start": 66.5,
       "id": "north-flow",
       "bg": {
         "type": "image",
@@ -640,13 +640,13 @@
           "x": 0.698,
           "y": 0.706,
           "size": 0.073,
-          "at": 0.1,
+          "at": 0.411,
           "enter": "fade",
           "motion": "none",
           "move": [
             {
-              "at": 0.15000000000000002,
-              "duration": 1.44,
+              "at": 0.435,
+              "duration": 1.516,
               "x": 0.6213,
               "y": 0.451,
               "facing": "keep",
@@ -664,11 +664,11 @@
         ],
         "drift": false
       },
-      "end": 68.25,
+      "end": 68.625,
       "text": "And the pipeline still runs today, now"
     },
     {
-      "start": 68.25,
+      "start": 68.625,
       "id": "south-flow",
       "bg": {
         "type": "image",
@@ -684,13 +684,13 @@
           "x": 0.6213,
           "y": 0.451,
           "size": 0.073,
-          "at": 0.12,
+          "at": 0.139,
           "enter": "fade",
           "motion": "none",
           "move": [
             {
-              "at": 0.16999999999999998,
-              "duration": 1.54,
+              "at": 0.19,
+              "duration": 1.211,
               "x": 0.698,
               "y": 0.706,
               "facing": "keep",
@@ -708,11 +708,11 @@
         ],
         "drift": false
       },
-      "end": 70.23,
+      "end": 70.233,
       "text": "in both directions."
     },
     {
-      "start": 70.23,
+      "start": 70.233,
       "id": "secrecy",
       "bg": {
         "type": "image",
@@ -736,11 +736,11 @@
         },
         "drift": false
       },
-      "end": 75.56,
+      "end": 75.967,
       "text": "In 2016, a lawyer said that everything about it was secret, even which way the oil flowed."
     },
     {
-      "start": 75.56,
+      "start": 75.967,
       "id": "contract-open",
       "bg": {
         "type": "image",
@@ -760,11 +760,11 @@
         ],
         "drift": false
       },
-      "end": 77.64,
+      "end": 78.233,
       "text": "And that 1968 contract?"
     },
     {
-      "start": 77.64,
+      "start": 78.233,
       "id": "contract",
       "bg": {
         "type": "image",
@@ -784,11 +784,39 @@
         ],
         "drift": false
       },
-      "end": 79.29,
+      "end": 79.533,
       "text": "Still classified."
+    },
+    {
+      "start": 79.533,
+      "id": "public-record",
+      "bg": {
+        "type": "image",
+        "image": "art/public-record.svg"
+      },
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "transition": "fade",
+      "light": "none",
+      "camera": {
+        "zoom": [
+          1,
+          1.032
+        ],
+        "focus": {
+          "x": 0.5,
+          "y": 0.525
+        },
+        "drift": false
+      },
+      "end": 84.09,
+      "text": "But the fight over that billion-dollar oil bill put part of their story on the public record."
     }
   ],
-  "inputsHash": "26ce29b55452",
+  "inputsHash": "6b2759db653b",
   "captionsByFormat": {
     "youtube": false,
     "shorts": true,
@@ -799,7 +827,7 @@
     "enabled": true,
     "style": "box",
     "fontSize": 54,
-    "maxChars": 19,
-    "position": 0.162
+    "maxChars": 28,
+    "position": 0.128
   }
 }

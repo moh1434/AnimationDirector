@@ -1,0 +1,12 @@
+{
+  "sampleRate": 24000,
+  "duration": 124.72,
+  "edit": {
+    "start": 121.355,
+    "end": 121.734,
+    "place": 121.401,
+    "from": 0.065,
+    "to": 0.394,
+    "source": "voice-takes/ar/wendy/take-1.wav"
+  }
+}

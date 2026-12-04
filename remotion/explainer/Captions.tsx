@@ -47,17 +47,15 @@ export const Captions: React.FC<{ sb: Storyboard; words: Word[]; time: number; W
   if (cfg.enabled === false || !groups.length) return null;
   const portrait = H > W;
   const dir = dirOf(sb.language);
-  // active group: the last one that has started and has not yet been replaced
+  // Keep the last spoken group visible until the next group starts.
   let gi = -1;
   for (let i = 0; i < groups.length; i++) {
-    if (groups[i].s - 0.05 <= time) gi = i;
+    if (groups[i].s <= time) gi = i;
     else break;
   }
   if (gi < 0) return null;
   const g = groups[gi];
-  const next = groups[gi + 1];
-  const hideAt = Math.min(g.e + 0.6, next ? next.s - 0.05 : Infinity);
-  if (time > hideAt) return null;
+  if (gi === groups.length - 1 && time > g.e + 0.6) return null;
   // fontSize is the real size, so the box, its padding and the line breaks all follow the text
   const size = cfg.fontSize ?? (portrait ? 74 : 58);
   const band = frameSpec(W, H, true).captionBand!;
@@ -86,10 +84,10 @@ export const Captions: React.FC<{ sb: Storyboard; words: Word[]; time: number; W
         {latinRuns(g.words, dir).map((run, ri) => {
           const spans = run.idx.map((i) => {
           const w = g.words[i];
-          const active = time >= w.s - 0.03 && time < (g.words[i + 1]?.s ?? w.e + 0.3);
           const spoken = time >= w.s;
-          const end = g.words[i + 1]?.s ?? w.e + 0.3;
-          const k = prog(time, w.s - 0.03, 0.12, "sine.inOut") * (1 - prog(time, end - 0.06, 0.14, "sine.inOut"));
+          const end = g.words[i + 1]?.s ?? groups[gi + 1]?.s ?? (g.e + 0.6);
+          const active = spoken && time < end;
+          const k = active ? prog(time, w.s, 0.12, "sine.inOut") : 0;
           return (
             <span
               key={i}

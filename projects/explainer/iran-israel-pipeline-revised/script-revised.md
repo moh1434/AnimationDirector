@@ -33,4 +33,4 @@ Decades later, Switzerland's top court upheld an arbitration award: Israel must 
 ## The loop ending
 *Zoom in on the pipeline.*
 
-And the pipeline still runs today, now in both directions. In 2016, a lawyer said that everything about it was secret, even which way the oil flowed. And that 1968 contract? Still classified.
+And the pipeline still runs today, now in both directions. In 2016, a lawyer said that everything about it was secret, even which way the oil flowed. And that 1968 contract? Still classified. But the fight over that billion-dollar oil bill put part of their story on the public record.
