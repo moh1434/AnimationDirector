@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "title": "Your Brain Gets Tricked Every Day",
+  "language": "en",
+  "fps": 30,
+  "duration": 84.68,
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    },
+    "lina": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "bean",
+        "eyes": "flick",
+        "hair": "wavy",
+        "hairColor": "#3b2a24",
+        "skin": "#ffffff",
+        "outfit": "hoodieskirt",
+        "shirt": "#5bc0be",
+        "pants": "#3b4a6b",
+        "shoes": "#f4f1ea",
+        "sneakers": true,
+        "blush": true
+      }
+    }
+  },
+  "directedBy": "claude",
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 4.42,
+      "layout": "host_talk",
+      "bg": "lilac",
+      "speaker": "host",
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "host",
+          "pose": "explain",
+          "expression": "smug"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Your brain gets tricked every day.",
+          "style": "title",
+          "at": 0,
+          "y": 0.26
+        }
+      ],
+      "actions": [
+        {
+          "at": "@notice",
+          "who": "host",
+          "pose": "point",
+          "expression": "smug"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.06
+        ]
+      },
+      "text": "Your brain gets tricked every day. And most of the time, you don't even notice."
+    },
+    {
+      "id": "lina-night",
+      "start": 4.42,
+      "end": 7.86,
+      "layout": "story",
+      "bg": {
+        "type": "room",
+        "color": "#2c2f55",
+        "color2": "#3a3566"
+      },
+      "light": "night",
+      "speaker": "none",
+      "transition": "fade",
+      "characters": [
+        {
+          "who": "lina",
+          "pose": "phone",
+          "expression": "sleepy",
+          "holding": "phone",
+          "x": 0.5,
+          "y": 0.9,
+          "size": 0.5
+        }
+      ],
+      "actions": [
+        {
+          "at": "@pops",
+          "who": "lina",
+          "expression": "surprised"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1.3,
+          1.4
+        ],
+        "on": "lina"
+      },
+      "text": "Meet Lina. Late at night, an ad pops up on her phone:"
+    },
+    {
+      "id": "ad",
+      "start": 7.86,
+      "end": 11.86,
+      "layout": "hero",
+      "bg": "night",
+      "speaker": "none",
+      "props": [
+        {
+          "name": "cream-jar",
+          "at": 0,
+          "face": "excited",
+          "motion": "pulse"
+        }
+      ],
+      "texts": [
+        {
+          "text": "2,000,000",
+          "style": "title",
+          "at": "@Two",
+          "y": 0.64
+        },
+        {
+          "text": "Glow in 3 days!",
+          "style": "quote",
+          "at": "@cream",
+          "y": 0.74
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.08
+        ]
+      },
+      "text": "\"Two million girls use this cream. Your skin will glow in three days!\""
+    },
+    {
+      "id": "two-million",
+      "start": 11.86,
+      "end": 14.82,
+      "layout": "number",
+      "bg": "peach",
+      "speaker": "none",
+      "number": {
+        "value": 2,
+        "from": 0,
+        "suffix": " million",
+        "label": "girls use it"
+      },
+      "camera": {
+        "zoom": [
+          1,
+          1
+        ],
+        "drift": false
+      },
+      "text": "Two million girls. That has to mean something, right?"
+    },
+    {
+      "id": "orders",
+      "start": 14.82,
+      "end": 16.22,
+      "layout": "story",
+      "bg": {
+        "type": "room",
+        "color": "#2c2f55",
+        "color2": "#3a3566"
+      },
+      "light": "night",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "lina",
+          "pose": "phone",
+          "expression": "excited",
+          "holding": "phone",
+          "x": 0.5,
+          "y": 0.9,
+          "size": 0.5
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1.4,
+          1.4
+        ],
+        "on": "lina"
+      },
+      "text": "So Lina orders it."
+    },
+    {
+      "id": "nothing",
+      "start": 16.22,
+      "end": 22.46,
+      "layout": "host_talk",
+      "bg": {
+        "type": "room"
+      },
+      "speaker": "none",
+      "transition": "fade",
+      "characters": [
+        {
+          "who": "lina",
+          "pose": "hold",
+          "holding": "cream-jar",
+          "expression": "neutral"
+        }
+      ],
+      "props": [
+        {
+          "name": "calendar",
+          "at": 0,
+          "out": "@A",
+          "enter": "pop",
+          "label": "Day 3"
+        },
+        {
+          "name": "calendar",
+          "at": "@A",
+          "out": "@Same",
+          "enter": "none",
+          "label": "Day 7"
+        },
+        {
+          "name": "wallet",
+          "at": "@less",
+          "motion": "shake"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@nothing",
+          "who": "lina",
+          "expression": "confused"
+        },
+        {
+          "at": "@Same",
+          "who": "lina",
+          "expression": "sad"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.05
+        ]
+      },
+      "text": "Three days later, nothing. A week later, still nothing. Same skin, less money."
+    },
+    {
+      "id": "reveal",
+      "start": 22.46,
+      "end": 28.02,
+      "layout": "hero",
+      "bg": "lilac",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "think",
+          "expression": "thinking"
+        }
+      ],
+      "props": [
+        {
+          "name": "magnifier",
+          "at": 0,
+          "out": "@Evidence"
+        },
+        {
+          "name": "question",
+          "at": "@Evidence",
+          "enter": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Proof it works?",
+          "style": "label",
+          "at": "@Evidence",
+          "x": 0.62,
+          "y": 0.6
+        }
+      ],
+      "actions": [
+        {
+          "at": "@Evidence",
+          "who": "host",
+          "pose": "point",
+          "expression": "determined"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.08
+        ],
+        "punch": [
+          "@Evidence"
+        ]
+      },
+      "text": "But did you notice what the ad never showed Lina? Evidence that the cream actually works."
+    },
+    {
+      "id": "logic",
+      "start": 28.02,
+      "end": 32.02,
+      "layout": "hero",
+      "bg": "lilac",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "shrug",
+          "expression": "neutral",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "check",
+          "at": "@number",
+          "out": "@logic",
+          "enter": "pop"
+        },
+        {
+          "name": "cross",
+          "at": "@logic",
+          "enter": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "The number: maybe real",
+          "style": "label",
+          "at": "@number",
+          "out": "@logic",
+          "x": 0.66,
+          "y": 0.6
+        },
+        {
+          "text": "The logic: not so much",
+          "style": "label",
+          "at": "@logic",
+          "x": 0.66,
+          "y": 0.6
+        }
+      ],
+      "actions": [
+        {
+          "at": "@Not",
+          "who": "host",
+          "expression": "smug"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.04
+        ],
+        "punch": [
+          "@Not"
+        ]
+      },
+      "text": "The number might be real. The logic? Not so much."
+    },
+    {
+      "id": "name",
+      "start": 32.02,
+      "end": 38.62,
+      "layout": "title",
+      "bg": {
+        "type": "burst"
+      },
+      "speaker": "none",
+      "transition": "zoom",
+      "title": "Logical fallacy",
+      "subtitle": "A mistake in reasoning that makes an argument seem stronger than it is",
+      "text": "This is called a logical fallacy: a mistake in reasoning that makes an argument seem more convincing than it really is."
+    },
+    {
+      "id": "series",
+      "start": 38.62,
+      "end": 41.39,
+      "layout": "hero",
+      "bg": "lilac",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "fist",
+          "expression": "determined",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "target",
+          "at": 0
+        }
+      ],
+      "texts": [
+        {
+          "text": "Think Like Wendy",
+          "style": "label",
+          "at": 0,
+          "x": 0.74,
+          "y": 0.66
+        },
+        {
+          "text": "Catch them",
+          "style": "label",
+          "at": "@catch",
+          "x": 0.74,
+          "y": 0.72
+        }
+      ],
+      "text": "And in this series, we'll learn to catch them."
+    },
+    {
+      "id": "busy",
+      "start": 41.39,
+      "end": 45.02,
+      "layout": "thought",
+      "bg": "sky",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "think",
+          "expression": "thinking"
+        }
+      ],
+      "bubble": {
+        "kind": "thought",
+        "prop": "brain"
+      },
+      "actions": [
+        {
+          "at": "@busy",
+          "who": "host",
+          "emote": "sweat"
+        }
+      ],
+      "text": "Why does it work on us? Because our brains are busy."
+    },
+    {
+      "id": "shortcuts",
+      "start": 45.02,
+      "end": 48.87,
+      "layout": "steps",
+      "bg": "sky",
+      "speaker": "none",
+      "items": [
+        {
+          "prop": "chart",
+          "label": "Big number",
+          "at": "@number"
+        },
+        {
+          "prop": "megaphone",
+          "label": "Confident voice",
+          "at": "@confident"
+        },
+        {
+          "prop": "star",
+          "label": "Famous face",
+          "at": "@famous"
+        }
+      ],
+      "text": "We see a big number, a confident voice, or a famous face,"
+    },
+    {
+      "id": "ok-stamp",
+      "start": 48.87,
+      "end": 52.76,
+      "layout": "hero",
+      "bg": "sky",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "shrug",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        {
+          "name": "brain",
+          "at": 0,
+          "face": "happy"
+        }
+      ],
+      "texts": [
+        {
+          "text": "OK!",
+          "style": "big",
+          "at": "@Okay",
+          "x": 0.6,
+          "y": 0.67,
+          "rotate": -8,
+          "color": "#3ddc97"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.05
+        ],
+        "punch": [
+          "@Okay"
+        ]
+      },
+      "text": "and we take a shortcut: \"Okay, that's enough. I believe it.\""
+    },
+    {
+      "id": "hook-bait",
+      "start": 52.76,
+      "end": 59.76,
+      "layout": "hero",
+      "bg": {
+        "type": "dark"
+      },
+      "speaker": "host",
+      "light": "spot",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "explain",
+          "expression": "neutral"
+        }
+      ],
+      "props": [
+        {
+          "name": "clock",
+          "at": 0,
+          "out": "@But"
+        },
+        {
+          "name": "fishing-hook",
+          "at": "@advertisers",
+          "motion": "float",
+          "enter": "slide-down"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Saves time",
+          "style": "label",
+          "at": 0,
+          "out": "@But",
+          "x": 0.66,
+          "y": 0.56
+        },
+        {
+          "text": "Bait: 2,000,000",
+          "style": "label",
+          "at": "@advertisers",
+          "x": 0.66,
+          "y": 0.56
+        }
+      ],
+      "actions": [
+        {
+          "at": "@advertisers",
+          "who": "host",
+          "expression": "worried"
+        }
+      ],
+      "text": "Most days, shortcuts save us time. But advertisers and scammers know exactly which shortcuts we take."
+    },
+    {
+      "id": "fair",
+      "start": 59.76,
+      "end": 65.76,
+      "layout": "hero",
+      "bg": "mint",
+      "speaker": "host",
+      "transition": "fade",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "present",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        {
+          "name": "cream-jar",
+          "at": 0,
+          "out": "@tests",
+          "enter": "pop"
+        },
+        {
+          "name": "clipboard",
+          "at": "@tests",
+          "enter": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Fair tests",
+          "style": "label",
+          "at": "@tests",
+          "x": 0.66,
+          "y": 0.56
+        },
+        {
+          "text": "Real evidence",
+          "style": "label",
+          "at": "@evidence",
+          "x": 0.66,
+          "y": 0.62,
+          "color": "#3ddc97"
+        }
+      ],
+      "text": "To be fair, not every reason in an ad is a trick. If fair tests show the cream works, that's real evidence."
+    },
+    {
+      "id": "popular-vs-works",
+      "start": 65.76,
+      "end": 68.32,
+      "layout": "compare",
+      "bg": "mint",
+      "speaker": "none",
+      "symbol": "≠",
+      "items": [
+        {
+          "prop": "person_icon",
+          "label": "Popular",
+          "at": "@popular"
+        },
+        {
+          "prop": "check",
+          "label": "Works",
+          "at": "@working"
+        }
+      ],
+      "text": "But being popular isn't the same as working."
+    },
+    {
+      "id": "shield",
+      "start": 68.32,
+      "end": 75.59,
+      "layout": "hero",
+      "bg": "teal",
+      "speaker": "none",
+      "transition": "flash",
+      "props": [
+        {
+          "name": "shield",
+          "at": 0,
+          "color": "#3b8df0"
+        }
+      ],
+      "characters": [
+        {
+          "who": "lina",
+          "pose": "hold",
+          "holding": "cream-jar",
+          "expression": "thinking",
+          "x": 0.84,
+          "size": 0.4
+        }
+      ],
+      "texts": [
+        {
+          "text": "Is this reason",
+          "style": "label",
+          "at": "@ask",
+          "x": 0.42,
+          "y": 0.7
+        },
+        {
+          "text": "really enough to believe it?",
+          "style": "label",
+          "at": "@ask",
+          "x": 0.42,
+          "y": 0.75
+        }
+      ],
+      "actions": [
+        {
+          "at": "w:22",
+          "who": "lina",
+          "expression": "happy"
+        }
+      ],
+      "text": "So here's your first shield question. When someone wants you to believe something, ask yourself: is this reason really enough to believe it?"
+    },
+    {
+      "id": "your-turn",
+      "start": 75.59,
+      "end": 77.36,
+      "layout": "host_talk",
+      "bg": "yellow",
+      "speaker": "host",
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "host",
+          "pose": "point",
+          "expression": "excited"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Your turn!",
+          "style": "big",
+          "at": 0,
+          "y": 0.3
+        }
+      ],
+      "text": "Now it's your turn."
+    },
+    {
+      "id": "quiz",
+      "start": 77.36,
+      "end": 84.68,
+      "layout": "compare",
+      "bg": "yellow",
+      "speaker": "none",
+      "symbol": "VS",
+      "items": [
+        {
+          "prop": "laptop",
+          "label": "$500",
+          "at": "@costs"
+        },
+        {
+          "prop": "laptop",
+          "label": "Free",
+          "at": "@free"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Where's the fallacy?",
+          "style": "title",
+          "at": "@Where",
+          "y": 0.66
+        },
+        {
+          "text": "Write it in the comments",
+          "style": "label",
+          "at": "@Write",
+          "y": 0.76
+        }
+      ],
+      "text": "\"This course costs five hundred dollars, so it must be better than the free one.\" Where's the fallacy? Write it in the comments."
+    }
+  ],
+  "inputsHash": "99afd40649ed",
+  "captionsByFormat": {
+    "youtube": false,
+    "shorts": true,
+    "square": true
+  }
+}

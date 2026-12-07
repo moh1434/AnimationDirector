@@ -165,6 +165,22 @@ function fitRun(words, voiced) {
   if (best[K][N] === Infinity) return 0;
   const owner = new Array(N);
   for (let k = K, j = N; k > 0; k--) { const i = from[k][j]; for (let x = i; x < j; x++) owner[x] = k - 1; j = i; }
+  // a one-syllable answer after a pause ("Yes.") can sit alone in a chunk too short to be heard on its own (and too
+  // short to cost anything empty), so the fit hands it to the next chunk. Give it back: only an unheard word that
+  // opens its chunk, after a word that ends a phrase, with an empty voiced chunk right before that whisper's own
+  // time for the word overlaps (or whisper gave it no length at all)
+  for (let x = 1; x < N; x++) {
+    const k = owner[x];
+    if (k < 1 || owner[x - 1] === k || owner[x - 1] === k - 1) continue;
+    if (heardIn[x] !== -1 || !ENDS_PHRASE.test(words[x - 1].w)) continue;
+    const c = chunks[k - 1];
+    if (c.end - c.start < 0.15) continue;
+    const untimed = words[x].e - words[x].s < 0.02, overlaps = words[x].s < c.end && words[x].e > c.start;
+    if (!untimed && !overlaps) continue;
+    owner[x] = k - 1;
+    words[x].s = c.start;
+    words[x].e = c.end;
+  }
   let moved = 0;
   // inside a chunk, the times heard in the chunk on its own replace whisper's whole-voice ones; words it missed
   // are spread between their heard neighbours by length. Whisper starts a clip's first word in the silence

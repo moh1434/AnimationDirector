@@ -171,3 +171,29 @@ test("a hint pointing away from a chunk too short to be heard is not trusted", (
   fitWordsToSpeech(words, [[1.5, 2.5], [3, 3.2]], undefined, hintsFromClips(words, clips));
   assert.ok(words[2].s >= 2.9, `you at ${words[2].s}`);
 });
+
+test("a one-word answer alone in a chunk too short to hear goes back to it, not to the next chunk", () => {
+  // episode 2: "A slow laptop? Yes. That's about the laptop." "Yes." is spoken 57.47-57.70, but whisper gave it no
+  // length at 58.28, the start of the next chunk
+  const words = [w("slow", 56.15, 56.36, 0), w("laptop?", 56.36, 56.66, 0), w("Yes.", 58.28, 58.28, 0), w("That's", 58.28, 58.61, 0), w("about", 58.61, 58.76, 0), w("the", 58.76, 58.94, 0), w("laptop.", 58.94, 59.3, 0)];
+  const voiced = [[55.933, 56.033], [56.133, 56.5], [56.6, 56.767], [57.467, 57.7], [58.333, 59.033], [59.133, 59.3]];
+  fitWordsToSpeech(words, voiced, [seg(55.9, 59.4)]);
+  assert.ok(words[2].s >= 57.4 && words[2].s < 57.7 && words[2].e <= 57.71, `Yes. at ${words[2].s}-${words[2].e}`);
+  assert.ok(words[3].s >= 58.28 && words[3].s < 58.45, `That's at ${words[3].s}`);
+});
+
+test("a zero-length word in the middle of a phrase is not pulled into an earlier chunk", () => {
+  const words = [w("one", 1.0, 1.3, 0), w("two", 2.0, 2.0, 0), w("three", 2.0, 2.4, 0)];
+  const voiced = [[0.95, 1.3], [1.5, 1.7], [1.95, 2.45]];
+  fitWordsToSpeech(words, voiced, [seg(0.9, 2.5)]);
+  assert.ok(words[1].s >= 1.9, `two at ${words[1].s}`);
+});
+
+test("the same answer goes back when whisper's own time for it overlaps the short chunk", () => {
+  // the real run: whisper heard "Yes." at 56.80-57.76, across the short chunk, and the fit still gave it to the next one
+  const words = [w("slow", 56.15, 56.36, 0), w("laptop?", 56.36, 56.66, 0), w("Yes.", 56.8, 57.76, 0), w("That's", 58.28, 58.61, 0), w("about", 58.61, 58.76, 0), w("the", 58.76, 58.94, 0), w("laptop.", 58.94, 59.3, 0)];
+  const voiced = [[55.933, 56.033], [56.133, 56.5], [56.6, 56.767], [57.467, 57.7], [58.333, 59.033], [59.133, 59.3]];
+  fitWordsToSpeech(words, voiced, [seg(55.9, 59.4)]);
+  assert.ok(words[2].s < 58 && words[2].e <= 57.71, `Yes. at ${words[2].s}-${words[2].e}`);
+  assert.ok(words[3].s >= 58.28, `That's at ${words[3].s}`);
+});

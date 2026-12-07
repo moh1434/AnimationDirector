@@ -1,4 +1,6 @@
 # Think Like Wendy · فكر مثل ويندي: episode list
+> **TEMPORARY: English only (the user, 2026-12-04).** For now, write the script, make the voice and make the video in **English only**: leave out `# TITLE AR`, `# SHIELD AR` and the `## العربية` section, and make no `-ar` project. The Arabic version is made later from a finished English episode, and **only when the user asks for it**. Until the user lifts this note, it overrides "Two versions, one episode" and the Arabic parts of the file format below. Episode 1 already has an Arabic script and an Arabic voice take; leave them unused until the user asks.
+
 
 Status: **the user's plan of 2026-12-04, with their decisions.** It replaces the 38-video draft of 2026-11-29. 23 episodes. Write the scripts one or two at a time in `scripts/`, following [SCRIPT_GUIDE.md](SCRIPT_GUIDE.md).
 
@@ -12,7 +14,7 @@ How to write an episode is in SCRIPT_GUIDE.md.
 - **Audience:** ages 15–25 (older teens and university students), written so a parent or grandparent can follow it too.
   - This group watches the most short video (Reels, Shorts, TikTok), and they are forming their beliefs under daily pressure from friends, influencers, ads and "life coaches".
   - **They are the bridge to the family.** Older relatives often pass on misleading news over WhatsApp but rarely watch critical-thinking content. A young viewer is the one who sends an episode to the family group, and that sharing is the strongest free growth channel.
-- **Platform:** Instagram Reels first, 9:16. Length 60–90 s (the user's choice, 2026-12-04).
+- **Platform:** Instagram Reels first, 9:16. Length: aim for 60–90 s; the hard limit is under 3 minutes (the user's choice, 2026-12-04).
 - **Two versions of every episode:**
   - Arabic, for the Arab world.
   - English, for the US.
@@ -222,4 +224,5 @@ Check this table before choosing a fallacy or an example. Add a row as soon as a
 
 | # | Fallacy or topic | Main scene and quiz examples used | Script (status) | Arabic project | US project | Published |
 |---|---|---|---|---|---|---|
-| | *(none yet)* | | | | | |
+| 1 | Intro: what a fallacy is | Scene: a cream ad, "two million girls use it, glow in three days" (Lina). Quiz: "This course costs $500 (AR: is expensive), so it must be better than the free one." Limit: fair tests would be real evidence; popular is not the same as working. | [approved](scripts/01-your-brain-gets-tricked-every-day.md) | on hold (script and take exist, wait for the user) | projects/explainer/01-your-brain-gets-tricked-every-day (voiced, 84.7 s) | |
+| 2 | Intro: argument = claim + reason | Scene: Noah asks Dad for a new laptop ("takes ten minutes to open my homework" works; "everyone in my class has one" loses Dad). Callback: Lina's cream as claim + reason. Quiz: "Buy my course. It changed my life." Claim and reason? Limit: a good reason starts the conversation (try fixing it first); reasons that don't support the claim don't add up to one that does. | [draft](scripts/02-what-is-an-argument-anyway.md) | not started (English only for now) | | |

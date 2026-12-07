@@ -22,6 +22,7 @@ For shot selection, continuity, and portrait examples use [Portrait direction](R
   "fps": 30,                       // follows video.json, else VIDEO_FPS in .env (default 30)
   "duration": 31.2,                // the voice's length; the video is never shorter, and may be longer
   "endHold": 0,                    // optional: seconds the picture runs on after the voice ends
+  "transitionDuration": 0.6,       // optional: seconds every transition of this video lasts (default 0.32)
   "cast": {
     "host": { "preset": "host" },
     "doc":  { "preset": "scientist", "look": { "shirt": "#ff6b8b" } }
@@ -322,6 +323,7 @@ ticks for counting numbers, a ding for ideas…). Only the important ones are ke
 not clatter; `"sfxDensity": "sparse" | "normal" | "full"` (top level of the storyboard) changes how
 many. Add your own (always kept) with
 `sfx: [{at:"@boom", name:"thud"}]` — names: pop tick boop ding sparkle whoosh swoosh swish boing hit thud iris.
+A text with `"sfx": false` gets no automatic swoosh or tick (for example a hook title on the first frame).
 Music is composed per video (pretty_midi → Tone.js) and scored to the picture: the tempo is fitted
 so transitions and title cards land on beats, the melody plays only in the voice's pauses, and the
 ending lands after the last word (see `build/spotting.json`). Set `"music"` in video.json to a mood

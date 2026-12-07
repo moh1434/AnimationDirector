@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Your brain gets tricked every day. And most of the time, you don't even notice."
+    },
+    {
+      "who": "wendy",
+      "text": "Meet Lina. Late at night, an ad pops up on her phone: \"Two million girls use this cream. Your skin will glow in three days!\""
+    },
+    {
+      "who": "wendy",
+      "text": "Two million girls. That has to mean something, right? So Lina orders it."
+    },
+    {
+      "who": "wendy",
+      "text": "Three days later, nothing. A week later, still nothing. Same skin, less money."
+    },
+    {
+      "who": "wendy",
+      "text": "But did you notice what the ad never showed Lina? Evidence that the cream actually works."
+    },
+    {
+      "who": "wendy",
+      "text": "The number might be real. The logic? Not so much."
+    },
+    {
+      "who": "wendy",
+      "text": "This is called a logical fallacy: a mistake in reasoning that makes an argument seem more convincing than it really is. And in this series, we'll learn to catch them."
+    },
+    {
+      "who": "wendy",
+      "text": "Why does it work on us? Because our brains are busy. We see a big number, a confident voice, or a famous face, and we take a shortcut: \"Okay, that's enough. I believe it.\""
+    },
+    {
+      "who": "wendy",
+      "text": "Most days, shortcuts save us time. But advertisers and scammers know exactly which shortcuts we take."
+    },
+    {
+      "who": "wendy",
+      "text": "To be fair, not every reason in an ad is a trick. If fair tests show the cream works, that's real evidence. But being popular isn't the same as working."
+    },
+    {
+      "who": "wendy",
+      "text": "So here's your first shield question. When someone wants you to believe something, ask yourself: is this reason really enough to believe it?"
+    },
+    {
+      "who": "wendy",
+      "text": "Now it's your turn. \"This course costs five hundred dollars, so it must be better than the free one.\" Where's the fallacy? Write it in the comments."
+    }
+  ]
+}

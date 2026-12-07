@@ -1,4 +1,6 @@
 # Writing an episode of Think Like Wendy · فكر مثل ويندي
+> **TEMPORARY: English only (the user, 2026-12-04).** For now, write the script, make the voice and make the video in **English only**: leave out `# TITLE AR`, `# SHIELD AR` and the `## العربية` section, and make no `-ar` project. The Arabic version is made later from a finished English episode, and **only when the user asks for it**. Until the user lifts this note, it overrides "Two versions, one episode" and the Arabic parts of the file format below. Episode 1 already has an Arabic script and an Arabic voice take; leave them unused until the user asks.
+
 
 The episode list, example ideas, future ideas and the list of episodes already made are in [PLAYLIST.md](PLAYLIST.md). The user's decisions are at the end of this guide.
 
@@ -10,7 +12,9 @@ Each episode is one file in `scripts/`, named by its number and English title, f
 
 ## The six stages
 
-The length is **60–90 s** (the user's choice, 2026-12-04). The times below are for an episode of about 85 s. Keep the scene tight: completion rate still matters.
+The target length is **60–90 s** (the user's choice, 2026-12-04). The times below are for an episode of about 85 s. Keep the scene tight: completion rate still matters.
+
+**Length is a target, not a limit.** The only hard limit is **under 3 minutes** (the user, 2026-12-04). Word counts and the times in `# WORDS` are estimates; the real length comes from the voice. Never cut a beat or make the voice faster only to reach 90 s.
 
 | Time | Stage | What it does |
 |---|---|---|
@@ -34,7 +38,7 @@ That way every viewer sees themselves in every episode. PLAYLIST.md marks which 
 | English | About 3 words a second (the Iran–Israel explainer: 297 words in 97 s) | 180–270 words |
 | Arabic | About 1.7 words a second, measured on the Iran–Israel Arabic voice (257 words in 153 s) | 100–150 words |
 
-Measure the first Arabic episode and correct the Arabic range.
+These budgets are guides for the first draft. Measure the first Arabic episode and correct the Arabic range.
 
 ## Characters
 
@@ -55,7 +59,7 @@ Measure the first Arabic episode and correct the Arabic range.
 
 - **The US version is an adaptation, not a translation.** It keeps the same fallacy, structure, situation and artwork. Only the details are American, and the Arabic version's details are from the Arab world.
 - Because the artwork is shared, both versions keep the **same situation**. They localize the words, currency, the look of messages and apps, the kind of school and one-off names. A situation that does not exist in one country is replaced in both versions.
-- Write both versions from the same beat sheet, at the same time.
+- Write both versions from the same beat sheet, at the same time. (Paused for now: see the English-only note at the top.)
 - Mark everything that differs between the versions in the beat sheet, such as currency, the look of a message or the kind of school. These become variables in the project: `translations.json` for on-screen text, and a scene element for each one that changes. That way the second version costs little.
 - **Language: clear and easy.** What matters is that the idea comes across simply. Arabic is plain Modern Standard Arabic, as in the Iran explainers, with short sentences and common words. Simple and friendly in English.
 - In English use American spelling and words (Mom, apartment, line), so the voice and the captions agree.
@@ -68,6 +72,7 @@ Measure the first Arabic episode and correct the Arabic range.
 - **Safe zone:** keep important text away from the bottom and the right edge, where the like and comment buttons and the account name sit. Check every card and caption in the stills from `pnpm video check`.
 - **Captions are always burned in.** The pipeline's captions start with Wendy's voice, so the hook also needs its own text card at frame 0.
 - **The cover is the same design on every episode:** number, fallacy name and icon, so the profile grid reads as a set of cards.
+- **The shield card looks and sounds the same in every episode** (same shape, animation and sound effect); only the question changes, so viewers learn to expect it.
 - **Optional:** a carousel summary card per season, with each fallacy and its shield question.
 
 ## File format
@@ -128,7 +133,7 @@ The style suits simple characters and kinetic typography: the quoted lines and t
 
 ## Decided by the user (2026-12-04)
 
-- Length 60–90 s.
+- Length: aim for 60–90 s; the hard limit is under 3 minutes, and script timings are only estimates.
 - Both versions keep the same situation and artwork, and localize the details.
 - Arabic is clear, easy Modern Standard Arabic.
 - Wendy is the only voice; the other characters never speak.

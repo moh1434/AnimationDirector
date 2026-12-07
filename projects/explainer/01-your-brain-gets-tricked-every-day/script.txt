@@ -1,0 +1,13 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.18 | 4.21 | Your brain gets tricked every day. And most of the time, you don't even notice.
+4.50 | 11.73 | Meet Lina. Late at night, an ad pops up on her phone: "Two million girls use this cream. Your skin will glow in three days!"
+11.91 | 15.98 | Two million girls. That has to mean something, right? So Lina orders it.
+16.22 | 21.82 | Three days later, nothing. A week later, still nothing. Same skin, less money.
+22.51 | 27.66 | But did you notice what the ad never showed Lina? Evidence that the cream actually works.
+28.10 | 31.79 | The number might be real. The logic? Not so much.
+32.09 | 40.60 | This is called a logical fallacy: a mistake in reasoning that makes an argument seem more convincing than it really is. And in this series, we'll learn to catch them.
+41.43 | 52.47 | Why does it work on us? Because our brains are busy. We see a big number, a confident voice, or a famous face, and we take a shortcut: "Okay, that's enough. I believe it."
+52.84 | 58.91 | Most days, shortcuts save us time. But advertisers and scammers know exactly which shortcuts we take.
+59.76 | 67.83 | To be fair, not every reason in an ad is a trick. If fair tests show the cream works, that's real evidence. But being popular isn't the same as working.
+68.32 | 74.84 | So here's your first shield question. When someone wants you to believe something, ask yourself: is this reason really enough to believe it?
+75.67 | 84.68 | Now it's your turn. "This course costs five hundred dollars, so it must be better than the free one." Where's the fallacy? Write it in the comments.

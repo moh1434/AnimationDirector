@@ -1,0 +1,16 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.14 | 4.31 | Same question. Two different reasons. Only one of them actually works.
+4.68 | 8.25 | Meet Noah. He wants a new laptop, so he asks his dad.
+8.43 | 13.17 | First try. Noah says: "Dad, my laptop takes ten minutes just to open my homework."
+13.17 | 16.65 | Dad looks up. That's a real problem. He's listening.
+17.06 | 21.19 | Then Noah adds one more thing: "Plus, everyone in my class has a new one!"
+21.38 | 24.64 | And just like that, Dad stops listening. So what happened?
+25.23 | 32.94 | Every argument has two parts. A claim: what someone wants you to believe or do. And a reason: why you should.
+33.31 | 36.90 | Noah's claim: he needs a new laptop. And he gave two reasons.
+36.95 | 47.99 | Remember Lina's cream? The claim: this cream works. The reason: lots of girls bought it. But buying it doesn't show that it works. That's a fallacy: a reason that sounds convincing, but doesn't really support the claim.
+48.56 | 55.50 | So don't just ask: does this sound good? Ask: if this reason is true, does it make the claim more likely?
+55.90 | 64.47 | A slow laptop? Yes. That's about the laptop. Everyone in class has one? That's about the class, not about Noah's laptop.
+64.89 | 75.54 | Noah thought two reasons would beat one. We all do it: we pile up reasons, because a pile feels strong. But ten reasons that don't support the claim don't add up to one that does.
+75.74 | 84.60 | And a good reason doesn't end the conversation. It starts it. Dad might still say, "Let's try fixing it first." That's fair. He's checking the reason.
+85.38 | 92.11 | So here's a shield question that works on every trick in this series: what's the reason, and does it really support the claim?
+93.72 | 101.18 | Your turn. A video says: "Buy my course. It changed my life." What's the claim, and what's the reason? Write it in the comments.
