@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Would you pay for it again?"
+    },
+    {
+      "who": "wendy",
+      "text": "Ryan's car is back at the shop. The mechanic gives him a new estimate. Sara asks if he's thought about taking the bus to work."
+    },
+    {
+      "who": "wendy",
+      "text": "Ryan pulls a stack of receipts out of the glove box. \"Look how much I've already spent. I can't stop now.\""
+    },
+    {
+      "who": "wendy",
+      "text": "He pays for another repair. A week later, the car won't start. This time he has one more receipt to show Sara."
+    },
+    {
+      "who": "wendy",
+      "text": "That's the sunk cost trap. Money you can't get back starts making decisions about money you still have."
+    },
+    {
+      "who": "wendy",
+      "text": "It feels like walking away would waste all those repairs. But put the receipts in a drawer for a second. Will any of that money come back if Ryan pays again?"
+    },
+    {
+      "who": "wendy",
+      "text": "Now he can compare the next repair with a bus pass. How long will the fix last? Can he get to his early shift on time?"
+    },
+    {
+      "who": "wendy",
+      "text": "Maybe fixing the car really is his best option. The old breakdowns tell him something about reliability. The amount he's already spent can't settle today's decision."
+    },
+    {
+      "who": "wendy",
+      "text": "Here's your shield question. If I were starting today, would I choose this?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. You hate an after-school course. You can leave, but there's no refund. \"I paid for the whole term, so I have to stay.\" Where's the trap? Write it in the comments."
+    }
+  ]
+}

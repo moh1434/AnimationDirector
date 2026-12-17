@@ -1,0 +1,11 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.27 | 2.38 | Five thousand dollars. One month.
+2.62 | 8.50 | At lunch, Noah shows Ryan a screenshot. "My cousin made five thousand dollars in a month with this trading app."
+8.88 | 15.54 | Ryan looks at his savings. It took him a year to put that much away. He opens the app and starts typing in the whole amount.
+15.77 | 22.90 | Then he pauses. He knows exactly how much one person made. How much did everybody else make? He hasn't got a clue.
+23.47 | 29.39 | That's a hasty generalization. You take a tiny sample and use it to make a much bigger claim than it can support.
+29.80 | 35.56 | A story about somebody's cousin is easy to picture. Especially when you can already picture what you'd do with that money.
+36.04 | 45.84 | Imagine two rooms. In one, nearly everybody made money. In the other, one person made money and everybody else lost it. The very same screenshot could come from either room.
+46.17 | 52.80 | One story can show what's possible. To figure out what's typical, Ryan needs a wider view, including people who lost money.
+53.16 | 56.44 | Here's your shield question. How many cases is this based on?
+57.23 | 66.41 | Your turn. A student meets one strict teacher from another school. "Wow, all the teachers there must be strict." Where's the fallacy? Write it in the comments.

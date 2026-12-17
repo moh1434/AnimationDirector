@@ -1,0 +1,978 @@
+{
+  "version": 1,
+  "title": "Slippery Slope",
+  "language": "en",
+  "fps": 30,
+  "duration": 65.74,
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    },
+    "lina": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "bean",
+        "eyes": "flick",
+        "hair": "wavy",
+        "hairColor": "#3b2a24",
+        "skin": "#ffffff",
+        "outfit": "hoodieskirt",
+        "shirt": "#5bc0be",
+        "pants": "#3b4a6b",
+        "shoes": "#f4f1ea",
+        "sneakers": true,
+        "blush": true
+      }
+    },
+    "noah": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "square",
+        "eyes": "big",
+        "hair": "shaggy",
+        "hairColor": "#2b2630",
+        "skin": "#ffffff",
+        "outfit": "hoodie",
+        "shirt": "#f08a4b",
+        "pants": "#41557a",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "sara": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "egg",
+        "eyes": "iris",
+        "irisColor": "#6b4a2b",
+        "hair": "highponytail",
+        "hairColor": "#1f1a1c",
+        "skin": "#ffffff",
+        "outfit": "cardiganskirt",
+        "shirt": "#6fb07f",
+        "pants": "#3d3f5c",
+        "shoes": "#4a3b33",
+        "blush": true
+      }
+    },
+    "ryan": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "round",
+        "eyes": "flick",
+        "hair": "quiff",
+        "hairColor": "#8a5a2b",
+        "skin": "#ffffff",
+        "outfit": "ziphoodie",
+        "shirt": "#d95f4f",
+        "pants": "#2f3b52",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "prankster": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "wide",
+        "eyes": "big",
+        "hair": "spiky",
+        "hairColor": "#d9a441",
+        "hat": "cap",
+        "skin": "#ffffff",
+        "outfit": "striped",
+        "shirt": "#7bc96f",
+        "pants": "#3d4a5c",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "newhire": {
+      "preset": "student",
+      "look": {
+        "build": "adult",
+        "head": "egg",
+        "eyes": "big",
+        "hair": "side",
+        "hairColor": "#3a2a20",
+        "skin": "#ffffff",
+        "outfit": "shirt",
+        "shirt": "#9fd3c7",
+        "pants": "#3d4a5c",
+        "accessory": "tie",
+        "shoes": "#4a3b33"
+      }
+    },
+    "coworker": {
+      "preset": "boss"
+    },
+    "mom": {
+      "preset": "woman"
+    },
+    "layla": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "round",
+        "eyes": "flick",
+        "hair": "sideponytail",
+        "hairColor": "#3b2a24",
+        "skin": "#ffffff",
+        "outfit": "hoodieskirt",
+        "shirt": "#bc79dd",
+        "pants": "#3b4a6b",
+        "shoes": "#f4f1ea",
+        "sneakers": true,
+        "blush": true
+      }
+    },
+    "brother": {
+      "preset": "student",
+      "look": {
+        "hair": "curly",
+        "shirt": "#5685cf"
+      }
+    },
+    "seller": {
+      "preset": "student",
+      "look": {
+        "hair": "spiky",
+        "shirt": "#6a65cc"
+      }
+    },
+    "boss": {
+      "preset": "boss"
+    }
+  },
+  "directedBy": "Codex",
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 2.433,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "burst"
+      },
+      "transition": "cut",
+      "camera": {
+        "zoom": [
+          1,
+          1.04
+        ]
+      },
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "point_up",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "texts": [
+        {
+          "text": "THINK LIKE WENDY   #13",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.115,
+          "size": 49,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "One decision ruins",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.2653125,
+          "size": 63,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "everything?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.32468749999999996,
+          "size": 63,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Slippery Slope",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.464,
+          "size": 51,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "text": "One decision ruins everything?"
+    },
+    {
+      "id": "beat-2",
+      "start": 2.433,
+      "end": 8.171,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "sara",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "hold_up",
+          "expression": "happy",
+          "facing": "right",
+          "holding": "calendar"
+        },
+        {
+          "who": "lina",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "calendar",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Ready to quit",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.707,
+          "who": "sara",
+          "pose": "point_up",
+          "expression": "surprised"
+        },
+        {
+          "at": 3.419,
+          "who": "lina",
+          "pose": "think",
+          "expression": "confused",
+          "emote": "question"
+        }
+      ],
+      "text": "Sara hates her job. Every week her shifts change at the last minute. She finally decides to leave."
+    },
+    {
+      "id": "beat-3",
+      "start": 8.171,
+      "end": 14.267,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.02,
+          1.075
+        ],
+        "focus": {
+          "x": 0.5,
+          "y": 0.61
+        }
+      },
+      "characters": [
+        {
+          "who": "sara",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "think",
+          "expression": "worried",
+          "facing": "right"
+        },
+        {
+          "who": "lina",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "point",
+          "expression": "smug",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "stairs",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "One job",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.555,
+          "who": "lina",
+          "pose": "explain",
+          "expression": "determined"
+        },
+        {
+          "at": 5.049,
+          "who": "sara",
+          "pose": "scared",
+          "expression": "shocked",
+          "emote": "sweat"
+        }
+      ],
+      "text": "A friend says, \"If you quit now, you'll quit everything. You'll never keep a job. You'll end up with nothing.\"",
+      "sfx": [
+        {
+          "name": "thud",
+          "at": 5.049
+        }
+      ]
+    },
+    {
+      "id": "beat-4",
+      "start": 14.267,
+      "end": 21.8,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "living_room"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.06,
+          1.015
+        ],
+        "focus": {
+          "x": 0.5,
+          "y": 0.61
+        }
+      },
+      "characters": [
+        {
+          "who": "sara",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "think",
+          "expression": "worried",
+          "facing": "right"
+        },
+        {
+          "who": "lina",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "laptop",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Every job?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 4.486,
+          "who": "lina",
+          "pose": "think",
+          "expression": "confused",
+          "emote": "question"
+        },
+        {
+          "at": 6.039,
+          "who": "sara",
+          "pose": "cross",
+          "expression": "worried",
+          "emote": "question"
+        }
+      ],
+      "text": "That night Sara opens her resignation email. She can practically see herself packing up her apartment. She closes the laptop."
+    },
+    {
+      "id": "name",
+      "start": 21.8,
+      "end": 28.5,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "burst"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "texts": [
+        {
+          "text": "Slippery Slope",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.335,
+          "size": 69,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.5,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "explain",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "actions": [
+        {
+          "at": 2.886,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "determined"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        }
+      ],
+      "text": "That's a slippery slope. Someone walks you through a chain of consequences as if the first step makes the whole trip inevitable."
+    },
+    {
+      "id": "beat-6",
+      "start": 28.5,
+      "end": 36.4,
+      "layout": "story",
+      "speaker": "host",
+      "bg": "indigo",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "house",
+          "x": 0.48,
+          "y": 0.416,
+          "size": 0.27,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "A scary ending",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.281,
+          "size": 54,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.948,
+          "who": "host",
+          "pose": "shrug",
+          "expression": "confused"
+        },
+        {
+          "at": 5.222,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "The ending is so vivid you forget to check how you got there. Let's walk it backward. Why would Sara quit every job she ever gets?"
+    },
+    {
+      "id": "beat-7",
+      "start": 36.4,
+      "end": 43.867,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "question",
+          "x": 0.48,
+          "y": 0.416,
+          "size": 0.27,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Missing steps",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.281,
+          "size": 54,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 2.15,
+          "who": "host",
+          "pose": "shrug",
+          "expression": "confused"
+        },
+        {
+          "at": 4.517,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "She stayed at her last one for two years. And here's the part her friend never asked about. Sara already has an offer with regular hours."
+    },
+    {
+      "id": "beat-8",
+      "start": 43.867,
+      "end": 53.067,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "sara",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "hold_up",
+          "expression": "happy",
+          "facing": "right",
+          "holding": "letter"
+        },
+        {
+          "who": "lina",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "letter",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "A signed offer",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 2.783,
+          "who": "sara",
+          "pose": "wave",
+          "expression": "happy"
+        },
+        {
+          "at": 5.848,
+          "who": "lina",
+          "pose": "celebrate",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "Some chains make sense. If she leaves before payday with no savings and rent due tomorrow, a shortfall is a real concern. You can explain that link."
+    },
+    {
+      "id": "shield",
+      "start": 53.067,
+      "end": 56.667,
+      "layout": "story",
+      "speaker": "none",
+      "bg": "teal",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "sara",
+          "x": 0.5,
+          "y": 0.881,
+          "size": 0.41,
+          "pose": "think",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "shield",
+          "x": 0.48,
+          "y": 0.232,
+          "size": 0.275,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "YOUR SHIELD",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.106,
+          "size": 50,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "What's the reason for",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.42339583333333336,
+          "size": 55,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "each step?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.47860416666666666,
+          "size": 55,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "ding"
+        }
+      ],
+      "text": "Here's your shield question. What's the reason for each step?"
+    },
+    {
+      "id": "quiz-0",
+      "start": 56.667,
+      "end": 63.3,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "classroom"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "lina",
+          "x": 0.27,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "explain",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "who": "noah",
+          "x": 0.72,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "think",
+          "expression": "confused",
+          "facing": "left"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Your turn!",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.285,
+          "size": 56,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "sandwich",
+          "x": 0.48,
+          "y": 0.413,
+          "size": 0.25,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": 3.578,
+          "who": "noah",
+          "pose": "shrug",
+          "expression": "surprised",
+          "emote": "question"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "ding",
+          "at": 0
+        }
+      ],
+      "text": "Your turn. A teacher says, \"If we let one student bring snacks to class, pretty soon this room will be a restaurant.\""
+    },
+    {
+      "id": "answer",
+      "start": 63.3,
+      "end": 65.74,
+      "layout": "story",
+      "speaker": "host",
+      "bg": "yellow",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.48,
+          "y": 0.881,
+          "size": 0.5,
+          "pose": "point_down",
+          "expression": "excited",
+          "facing": "right"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Where’s the fallacy?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.283,
+          "size": 59,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Write it in the comments",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.35,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "arrow_down",
+          "x": 0.48,
+          "y": 0.435,
+          "size": 0.17,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "pop"
+        }
+      ],
+      "text": "Where's the fallacy? Write it in the comments."
+    }
+  ],
+  "inputsHash": "94b194fa0824",
+  "captionsByFormat": {
+    "youtube": false,
+    "shorts": true,
+    "square": true
+  },
+  "endHold": 2,
+  "transitionDuration": 0.21
+}

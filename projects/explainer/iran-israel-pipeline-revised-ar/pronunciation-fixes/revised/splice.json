@@ -1,0 +1,30 @@
+{
+  "sampleRate": 24000,
+  "duration": 124.72,
+  "edits": [
+    {
+      "file": "king-pronunciation\\voice-takes\\ar\\wendy\\take-1.wav",
+      "start": 20.75,
+      "end": 24.6,
+      "lead": 0.04,
+      "from": 0,
+      "gainDb": 1.5,
+      "retainWindow": true,
+      "newStart": 20.75,
+      "newEnd": 24.6,
+      "followingShift": 0
+    },
+    {
+      "file": "voice-takes/ar/wendy/take-1.wav",
+      "start": 102.35,
+      "end": 118.2,
+      "lead": 0.09,
+      "from": 3.71,
+      "gainDb": -1.5,
+      "retainWindow": false,
+      "newStart": 102.35,
+      "newEnd": 115.33999999999999,
+      "followingShift": -2.86
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "She was right. They laughed anyway. Because of an old grade."
+    },
+    {
+      "who": "wendy",
+      "text": "Meet Sara. Her group project is due tomorrow, and the group is checking the last slide."
+    },
+    {
+      "who": "wendy",
+      "text": "Sara spots something. \"Wait, this total is wrong. Twelve times three is thirty-six, not thirty-two.\""
+    },
+    {
+      "who": "wendy",
+      "text": "Ryan laughs. \"You failed math last year. What do you know?\""
+    },
+    {
+      "who": "wendy",
+      "text": "The group laughs too. Sara goes quiet. And the thirty-two stays on the slide."
+    },
+    {
+      "who": "wendy",
+      "text": "A week later, the project comes back. Points off. For that total."
+    },
+    {
+      "who": "wendy",
+      "text": "This is called ad hominem. It's Latin for \"to the person.\" It means attacking the person who makes a point, instead of the point itself."
+    },
+    {
+      "who": "wendy",
+      "text": "Remember the test from last time? Does this reason make the claim more likely? Sara's old grade is about Sara. The claim was about the slide."
+    },
+    {
+      "who": "wendy",
+      "text": "So why does it work on us? Because judging a person is faster than checking an idea. And when the group laughs, nobody wants to be on the losing side."
+    },
+    {
+      "who": "wendy",
+      "text": "But a bad grade last year doesn't make twelve times three equal thirty-two. Anyone could check it in two seconds."
+    },
+    {
+      "who": "wendy",
+      "text": "Now, sometimes a person's record does matter: when you have to take their word for it. If someone who's pranked the group before says, \"The teacher moved the deadline,\" it's fair to double-check. But when the point can be checked, check the point, not the person."
+    },
+    {
+      "who": "wendy",
+      "text": "So here's your shield question: if someone I like said this, would I accept it?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. At a new job, the new hire suggests a faster way to do the reports. A coworker says: \"You've been here two weeks.\" Where's the fallacy? Write it in the comments."
+    }
+  ]
+}

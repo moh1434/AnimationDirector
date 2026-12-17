@@ -1,0 +1,16 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "But the fight over that billion-dollar oil bill put part of their story on the public record."
+    }
+  ]
+}

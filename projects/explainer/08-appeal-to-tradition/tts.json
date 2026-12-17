@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "We always do it this way."
+    },
+    {
+      "who": "wendy",
+      "text": "Layla prints a practice test. Her brother spots it and says, \"Why bother? We always just reread the book. Everybody in this family passed.\""
+    },
+    {
+      "who": "wendy",
+      "text": "Well, he passed. So did their cousins. Layla slides the practice test under her notebook and starts chapter one again."
+    },
+    {
+      "who": "wendy",
+      "text": "By bedtime every page looks familiar. She closes the book, pulls out that practice test, and gets stuck on the very first question."
+    },
+    {
+      "who": "wendy",
+      "text": "That's an appeal to tradition. The whole case for doing something is that we've always done it that way."
+    },
+    {
+      "who": "wendy",
+      "text": "Family stories can feel like a guarantee. These are people Layla trusts. And some habits stick around for a very good reason. They work."
+    },
+    {
+      "who": "wendy",
+      "text": "But did her brother pass because he reread the book? He also spent every bus ride quizzing his friends. Funny how that part got left out."
+    },
+    {
+      "who": "wendy",
+      "text": "Layla tries a chapter each way. Tomorrow she'll see which questions she can answer with the book closed. Now she's got something to compare."
+    },
+    {
+      "who": "wendy",
+      "text": "Here's your shield question. Apart from 'it's old', what's the reason?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. At your first job, you ask why the team copies every report by hand. \"Because we've always done it by hand.\" Where's the fallacy? Write it in the comments."
+    }
+  ]
+}

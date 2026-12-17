@@ -1,0 +1,16 @@
+{
+  "language": "ar",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "audar"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "كُشِفَ للعلن جزءًا من قصة تلك الشراكة."
+    }
+  ]
+}

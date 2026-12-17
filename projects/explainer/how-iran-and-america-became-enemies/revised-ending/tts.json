@@ -1,0 +1,63 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy"
+    }
+  },
+  "lines": [
+    {
+      "text": "Look again at Carter raising his glass.",
+      "who": "wendy"
+    },
+    {
+      "text": "To him, the shah was an ally.",
+      "who": "wendy"
+    },
+    {
+      "text": "To Iranians who remembered the coup, that same friendship raised a question: if the shah ever lost power again, would Washington help bring him back?",
+      "who": "wendy"
+    },
+    {
+      "text": "When Carter let the shah into the United States for cancer treatment, some Iranian students thought they knew the answer.",
+      "who": "wendy"
+    },
+    {
+      "text": "They seized the embassy.",
+      "who": "wendy"
+    },
+    {
+      "text": "Khomeini backed them.",
+      "who": "wendy"
+    },
+    {
+      "text": "And in America, Rita Ode had to write her husband a letter to tell him about the house they’d planned to share.",
+      "who": "wendy"
+    },
+    {
+      "text": "That’s how an alliance came apart.",
+      "who": "wendy"
+    },
+    {
+      "text": "The coup shaped what those students feared America might do.",
+      "who": "wendy"
+    },
+    {
+      "text": "The hostage crisis shaped what Americans feared Iran might do.",
+      "who": "wendy"
+    },
+    {
+      "text": "Decades later, diplomats spent years negotiating a nuclear agreement across that divide.",
+      "who": "wendy"
+    },
+    {
+      "text": "When the next American president withdrew, the question in Tehran was familiar again.",
+      "who": "wendy"
+    },
+    {
+      "text": "How long does a promise last when the person who made it leaves office?",
+      "who": "wendy"
+    }
+  ]
+}

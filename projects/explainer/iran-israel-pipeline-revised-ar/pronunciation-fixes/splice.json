@@ -1,0 +1,22 @@
+{
+  "sampleRate": 24000,
+  "duration": 127.58,
+  "repairs": [
+    {
+      "start": 20.75,
+      "end": 24.55,
+      "place": 20.82,
+      "from": 0,
+      "to": 3.5,
+      "gainDb": 1.5
+    },
+    {
+      "start": 116.1,
+      "end": 118.1,
+      "place": 116.15,
+      "from": 3.85,
+      "to": 5.63,
+      "gainDb": -1
+    }
+  ]
+}

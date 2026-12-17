@@ -1,0 +1,42 @@
+{
+  "n": 6,
+  "name": "06-bandwagon",
+  "title": "Bandwagon",
+  "lead": "ryan",
+  "friend": "noah",
+  "labels": [
+    "Review tomorrow",
+    "Everyone’s out",
+    "On the test",
+    "One empty seat",
+    "Who checked?",
+    "Ask the teacher",
+    "Monthly payments"
+  ],
+  "shield": "If nobody else were doing it, would I still be convinced by the same reason?",
+  "school": true,
+  "stages": [
+    "Hook",
+    "Scene",
+    "Scene",
+    "Scene",
+    "Naming",
+    "Explanation",
+    "Explanation",
+    "Explanation",
+    "Shield",
+    "Quiz"
+  ],
+  "lines": [
+    "Nobody's going. Are you?",
+    "Ryan's packing for tomorrow's review session when his class chat starts buzzing. One friend drops out. Then another. Then five more.",
+    "Noah texts, \"Everyone's skipping. Don't be the only one who shows up.\" Ryan pictures himself sitting in that big empty room.",
+    "He turns off his alarm. Next morning, the teacher works through three practice problems. On Friday, Ryan opens his test. Those problems look familiar to everyone who went.",
+    "That's the bandwagon fallacy. You decide something must be a good idea just because lots of other people are doing it.",
+    "Here's the funny part. Ryan thought everyone else knew something he didn't. What if every single one of them was waiting to see who else would go?",
+    "A crowd can give you a clue. If everyone says the session was canceled, sure, check the announcement.",
+    "But Ryan wanted to know if the review would help. One look at the teacher's practice sheet could tell him more than thirty votes in a chat.",
+    "Here's your shield question. If nobody else were doing it, would I still be convinced by the same reason?",
+    "Your turn. At work, somebody says, \"Everyone here bought this phone on monthly payments. Don't be left behind.\" Where's the fallacy? Write it in the comments."
+  ]
+}

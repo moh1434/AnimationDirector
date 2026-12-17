@@ -1,0 +1,31 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "That autumn the shah was ill with cancer. In October, Carter allowed him into the United States for treatment. From Carter’s perspective this was a humanitarian decision about a sick former ally. In Tehran the sequence had a familiar shape. Once before, the shah had fled and American help had figured in his return. Some students believed the United States might again intervene. His admission was real. The fear of another coup was real. The admission itself is no evidence that Carter had a plan to put him back in power."
+    },
+    {
+      "who": "wendy",
+      "text": "On November fourth, 1979, Iranian students seized the American embassy in Tehran and took its occupants hostage. They wanted the shah sent back to face trial. Khomeini endorsed the takeover. Bazargan’s government resigned. That order matters. If the picture starts with a single figure labeled Iran ordering an attack, we lose sight of a struggle inside the revolution. If it ends with some students climbing a gate, we miss the decision by people with authority to let the detention continue. The International Court of Justice later held Iran responsible for violating its duties to the diplomats."
+    },
+    {
+      "who": "wendy",
+      "text": "One of the Americans inside was Robert Ode. He’d already retired from diplomatic service and had agreed to a temporary assignment in Tehran. His wife, Rita, was getting a home ready for their retirement. In captivity he sometimes received her letters about the house. Sometimes he could send advice back. Their letters arrived late, when they arrived at all. Think about what it takes to carry on a conversation that way. You can answer a question about the house. You can’t tell the person making it ready when you’ll be coming home."
+    },
+    {
+      "who": "wendy",
+      "text": "The United States froze Iranian assets, and in April 1980 it broke diplomatic relations. A U.S. rescue attempt failed. Fifty-two Americans remained captive until January twentieth, 1981. They had been held for four hundred and forty-four days. Other captives had been released earlier, which is why an account of the first day can give you a different number. For families waiting at home, the question at the end of every day was painfully simple. Would tomorrow be the day that someone picked up a phone and said they were free?"
+    },
+    {
+      "who": "wendy",
+      "text": "How did they get out? Algerian intermediaries helped the two governments reach an agreement. It dealt with Iranian assets frozen in the United States and set up a tribunal for financial claims. The United States also pledged to stay out of Iran’s internal affairs. It’s striking to find that promise alongside provisions about bank accounts. Read it with 1953 in mind, and its place makes sense. Read the agreement alongside the Odes’ letters, and you see what its immediate success meant. People could finally go home. Formal diplomatic relations remained broken."
+    }
+  ]
+}

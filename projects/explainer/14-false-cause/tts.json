@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Did this audio get him a raise?"
+    },
+    {
+      "who": "wendy",
+      "text": "Every morning on the bus, Noah puts in his earbuds. A voice repeats, \"Money is coming my way.\" He says it right along with the recording."
+    },
+    {
+      "who": "wendy",
+      "text": "Two weeks later, his manager calls. He's getting a raise. Before he even gets off the bus, he's sent the audio to seven friends."
+    },
+    {
+      "who": "wendy",
+      "text": "\"It works!\" he tells Ryan. Ryan asks one tiny question. \"When did your manager approve the raise?\""
+    },
+    {
+      "who": "wendy",
+      "text": "That's the false cause trap. Something happens after something else, so we decide the first thing caused the second."
+    },
+    {
+      "who": "wendy",
+      "text": "Noah has a great story. There's a beginning, there's a happy ending, and every morning he did something that felt like progress."
+    },
+    {
+      "who": "wendy",
+      "text": "Then he opens the letter. The raise took effect today. But it was approved last month, before he ever pressed play."
+    },
+    {
+      "who": "wendy",
+      "text": "Maybe the recording puts him in a good mood. That's a different question. For this raise, one date on a letter changes the whole story."
+    },
+    {
+      "who": "wendy",
+      "text": "Here's your shield question. What else changed at the same time?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. A student wears the same socks to three games. \"Every time I wear these, our team wins. They're lucky!\" Where's the fallacy? Write it in the comments."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Same question. Two different reasons. Only one of them actually works."
+    },
+    {
+      "who": "wendy",
+      "text": "Meet Noah. He wants a new laptop, so he asks his dad."
+    },
+    {
+      "who": "wendy",
+      "text": "First try. Noah says: \"Dad, my laptop takes ten minutes just to open my homework.\""
+    },
+    {
+      "who": "wendy",
+      "text": "Dad looks up. That's a real problem. He's listening."
+    },
+    {
+      "who": "wendy",
+      "text": "Then Noah adds one more thing: \"Plus, everyone in my class has a new one!\""
+    },
+    {
+      "who": "wendy",
+      "text": "And just like that, Dad stops listening. So what happened?"
+    },
+    {
+      "who": "wendy",
+      "text": "Every argument has two parts. A claim: what someone wants you to believe or do. And a reason: why you should."
+    },
+    {
+      "who": "wendy",
+      "text": "Noah's claim: he needs a new laptop. And he gave two reasons."
+    },
+    {
+      "who": "wendy",
+      "text": "Remember Lina's cream? The claim: this cream works. The reason: lots of girls bought it. But buying it doesn't show that it works. That's a fallacy: a reason that sounds convincing, but doesn't really support the claim."
+    },
+    {
+      "who": "wendy",
+      "text": "So don't just ask: does this sound good? Ask: if this reason is true, does it make the claim more likely?"
+    },
+    {
+      "who": "wendy",
+      "text": "A slow laptop? Yes. That's about the laptop. Everyone in class has one? That's about the class, not about Noah's laptop."
+    },
+    {
+      "who": "wendy",
+      "text": "Noah thought two reasons would beat one. We all do it: we pile up reasons, because a pile feels strong. But ten reasons that don't support the claim don't add up to one that does."
+    },
+    {
+      "who": "wendy",
+      "text": "And a good reason doesn't end the conversation. It starts it. Dad might still say, \"Let's try fixing it first.\" That's fair. He's checking the reason."
+    },
+    {
+      "who": "wendy",
+      "text": "So here's a shield question that works on every trick in this series: what's the reason, and does it really support the claim?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. A video says: \"Buy my course. It changed my life.\" What's the claim, and what's the reason? Write it in the comments."
+    }
+  ]
+}

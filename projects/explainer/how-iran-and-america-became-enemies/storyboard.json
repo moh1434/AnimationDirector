@@ -1,0 +1,3498 @@
+{
+  "version": 1,
+  "title": "How Iran and America Became Enemies",
+  "language": "en",
+  "fps": 30,
+  "duration": 887.26,
+  "endHold": 1.5,
+  "directedBy": "Wendy explainer production",
+  "inputsHash": "01c4eb1fa3d1",
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    },
+    "carter": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#b4a38a",
+        "skin": "#efc8ac",
+        "shirt": "#3d5467",
+        "outfit": "suit",
+        "accessory": "tie"
+      }
+    },
+    "shah": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "square",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#7d817b",
+        "skin": "#dbb091",
+        "shirt": "#3e514d",
+        "outfit": "suit",
+        "accessory": "medal"
+      }
+    },
+    "mossadegh": {
+      "preset": "grandpa",
+      "look": {
+        "build": "adult",
+        "head": "egg",
+        "eyes": "halfshut",
+        "hair": "bald",
+        "hairColor": "#d5cec2",
+        "skin": "#dcbda1",
+        "outfit": "suit",
+        "shirt": "#65716c"
+      }
+    },
+    "truman": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#a8a09a",
+        "outfit": "suit",
+        "shirt": "#645769",
+        "accessory": "tie"
+      }
+    },
+    "khomeini": {
+      "preset": "sage",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "halfshut",
+        "hat": "turban",
+        "hatColor": "#312f32",
+        "hair": "none",
+        "facial": "longbeard",
+        "hairColor": "#ddd7cb",
+        "outfit": "robe",
+        "shirt": "#585351"
+      }
+    },
+    "bazargan": {
+      "preset": "grandpa",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#aaa49c",
+        "facial": "goatee",
+        "outfit": "suit",
+        "shirt": "#53636f",
+        "accessory": "tie"
+      }
+    },
+    "official": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "outfit": "suit",
+        "shirt": "#4e6263",
+        "accessory": "tie"
+      }
+    },
+    "worker": {
+      "preset": "worker",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "outfit": "overalls",
+        "shirt": "#cdac79",
+        "pants": "#596b68",
+        "hat": "cap",
+        "hatColor": "#83624d"
+      }
+    },
+    "citizen": {
+      "preset": "woman",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "outfit": "coat",
+        "shirt": "#a76d62",
+        "hair": "bun"
+      }
+    },
+    "voter": {
+      "preset": "woman",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "outfit": "blouseskirt",
+        "shirt": "#95b7ad",
+        "skirt": "midi",
+        "pants": "#5d6467",
+        "hair": "bun"
+      }
+    },
+    "merchant": {
+      "preset": "worker",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "outfit": "vest",
+        "shirt": "#b49869",
+        "hair": "side"
+      }
+    },
+    "studentA": {
+      "preset": "student",
+      "look": {
+        "shirt": "#598387"
+      }
+    },
+    "studentB": {
+      "preset": "schoolgirl",
+      "look": {
+        "shirt": "#a27569"
+      }
+    }
+  },
+  "captionsByFormat": {
+    "youtube": false
+  },
+  "scenes": [
+    {
+      "id": "p01-1-toast",
+      "start": 0,
+      "end": 6.46,
+      "text": "On New Year’s Eve, 1977, the American president raised a glass to the shah of Iran.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p01-1-toast.svg"
+      }
+    },
+    {
+      "id": "p01-2-dinner",
+      "start": 6.46,
+      "end": 10.08,
+      "text": "Jimmy Carter praised the stability of the country his host governed.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "carter",
+          "x": 0.36,
+          "y": 0.9,
+          "size": 0.54,
+          "pose": "hold_up",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none",
+          "holding": "goblet"
+        },
+        {
+          "who": "shah",
+          "x": 0.64,
+          "y": 0.9,
+          "size": 0.54,
+          "pose": "hold_up",
+          "expression": "neutral",
+          "facing": "left",
+          "enter": "none",
+          "holding": "goblet"
+        }
+      ],
+      "props": [
+        {
+          "name": "table",
+          "x": 0.5,
+          "y": 0.82,
+          "size": 0.44,
+          "enter": "none",
+          "motion": "none",
+          "zIndex": 6
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p01-2-dinner.svg"
+      }
+    },
+    {
+      "id": "p01-3-gate",
+      "start": 10.08,
+      "end": 15.44,
+      "text": "Less than two years later, Americans were being held hostage in their own embassy in that same city.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p01-3-gate.svg"
+      }
+    },
+    {
+      "id": "p01-4-desk",
+      "start": 15.44,
+      "end": 27.72,
+      "text": "What happened between the dinner and the embassy gate? Part of the answer was already sitting at that table. To see it, we need to know why the shah once fled Iran, who helped him return, and who in Iran remembered the price.",
+      "layout": "free",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.268,
+          "y": 0.9,
+          "size": 0.65,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "toast_pair",
+          "x": 0.58,
+          "y": 0.49,
+          "size": 0.26,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "embassy_window",
+          "x": 0.79,
+          "y": 0.49,
+          "size": 0.26,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.55
+        }
+      ],
+      "actions": [
+        {
+          "who": "host",
+          "at": 3,
+          "pose": "present",
+          "expression": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p01-4-desk.svg"
+      }
+    },
+    {
+      "id": "p02-1-map",
+      "start": 27.72,
+      "end": 35.72,
+      "text": "Find Iran on a map. Iraq is on its western side. Follow that border south toward the Persian Gulf and you’ll find Abadan.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p02-1-map.svg"
+      }
+    },
+    {
+      "id": "p02-2-refinery",
+      "start": 35.72,
+      "end": 42.62,
+      "text": "Oil from Iranian ground flowed to a huge refinery there. Now follow the money, and the map suddenly needs more paper.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "worker",
+          "x": 0.2,
+          "y": 0.9,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p02-2-refinery.svg"
+      }
+    },
+    {
+      "id": "p02-3-pair",
+      "start": 42.62,
+      "end": 59.74,
+      "text": "A British-controlled business, the Anglo-Iranian Oil Company, ran the operation. Iran received income from it. But receiving a share is a very different experience from opening the books, deciding how much to produce, or choosing what to do with the proceeds. Those decisions touched practically every argument that followed.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "factory",
+          "x": 0.29375,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "coins",
+          "x": 0.70625,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.42
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p02-3-pair.svg"
+      }
+    },
+    {
+      "id": "p03-1-chamber",
+      "start": 59.74,
+      "end": 68.66,
+      "text": "In 1951, Iran’s parliament voted to nationalize the oil industry. Mohammad Mossadegh, a leading advocate, became prime minister that spring.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "mossadegh",
+          "x": 0.48,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "parliament_seat",
+          "x": 0.75,
+          "y": 0.67,
+          "size": 0.36,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p03-1-chamber.svg"
+      }
+    },
+    {
+      "id": "p03-2-cast",
+      "start": 68.66,
+      "end": 87.36,
+      "text": "Iran had both a parliament and a monarch. Mossadegh headed the government. Mohammad Reza Pahlavi was the shah, or king. It’s worth giving those two men separate places on our map. If someone tells you later that America put the shah on the throne, you might reasonably picture a country that had no king until then. Iran already had one.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "mossadegh",
+          "x": 0.36,
+          "y": 0.79,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        },
+        {
+          "who": "shah",
+          "x": 0.64,
+          "y": 0.79,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p03-2-cast.svg"
+      }
+    },
+    {
+      "id": "p03-3-desk",
+      "start": 87.36,
+      "end": 92.2,
+      "text": "The fight was partly over how much governing a king should do.",
+      "layout": "free",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.268,
+          "y": 0.9,
+          "size": 0.65,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "crown",
+          "x": 0.58,
+          "y": 0.49,
+          "size": 0.26,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "parliament_seat",
+          "x": 0.79,
+          "y": 0.49,
+          "size": 0.26,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.55
+        }
+      ],
+      "actions": [
+        {
+          "who": "host",
+          "at": 2.4200000000000017,
+          "pose": "present",
+          "expression": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p03-3-desk.svg"
+      }
+    },
+    {
+      "id": "p04-1-refinery",
+      "start": 92.2,
+      "end": 98.95531210191083,
+      "text": "Nationalization meant Iran claimed control of the industry. It did not magically produce customers for the oil.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "worker",
+          "x": 0.2,
+          "y": 0.9,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p04-1-refinery.svg"
+      }
+    },
+    {
+      "id": "p04-2-desk",
+      "start": 98.95531210191083,
+      "end": 110.40499363057326,
+      "text": "Britain disputed the takeover and organized a boycott. Think of Abadan as a place where an oil worker could show up for work, the equipment could be right there, and the country could still be losing income because the usual buyers stayed away.",
+      "layout": "free",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.268,
+          "y": 0.9,
+          "size": 0.65,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "order_book",
+          "x": 0.58,
+          "y": 0.49,
+          "size": 0.26,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "tanker",
+          "x": 0.79,
+          "y": 0.49,
+          "size": 0.26,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.55
+        }
+      ],
+      "actions": [
+        {
+          "who": "host",
+          "at": 3,
+          "pose": "present",
+          "expression": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p04-2-desk.svg"
+      }
+    },
+    {
+      "id": "p04-3-pair",
+      "start": 110.40499363057326,
+      "end": 122.96,
+      "text": "For supporters of Mossadegh, accepting foreign control again would undo the very thing parliament had voted for. For the British, there was a valuable enterprise to defend and a dispute about what compensation Iran owed.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "oil",
+          "x": 0.29375,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "coins",
+          "x": 0.70625,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.42
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p04-3-pair.svg"
+      }
+    },
+    {
+      "id": "p05-1-office",
+      "start": 122.96,
+      "end": 131.76,
+      "text": "At first the American government tried to broker a settlement. There’s a record of President Harry Truman and his secretary of state discussing a possible way through.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "truman",
+          "x": 0.48,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "write",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "table",
+          "x": 0.62,
+          "y": 0.8,
+          "size": 0.4,
+          "enter": "none",
+          "motion": "none",
+          "zIndex": 6
+        },
+        {
+          "name": "decree",
+          "x": 0.62,
+          "y": 0.68,
+          "size": 0.13,
+          "enter": "none",
+          "motion": "none",
+          "zIndex": 7
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p05-1-office.svg"
+      }
+    },
+    {
+      "id": "p05-2-trio",
+      "start": 131.76,
+      "end": 149.6,
+      "text": "America could offer financial help. Britain could buy oil already sitting in Iran. The compensation question could go to arbitration, where an outside body would hear it. Notice what’s still on the table at this point. American officials are asking what terms might let an Iranian prime minister stay in office and get oil moving again.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "cash_stack",
+          "x": 0.198125,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "oil",
+          "x": 0.5,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.42
+        },
+        {
+          "name": "decree",
+          "x": 0.801875,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.84
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p05-2-trio.svg"
+      }
+    },
+    {
+      "id": "p05-3-chair",
+      "start": 149.6,
+      "end": 153.52,
+      "text": "Soon officials in Washington would be asking who might replace him.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "parliament_seat",
+          "x": 0.5,
+          "y": 0.63,
+          "size": 0.51,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p05-3-chair.svg"
+      }
+    },
+    {
+      "id": "p06-1-map",
+      "start": 153.52,
+      "end": 158.24,
+      "text": "Now widen the map to the north. Iran shared a border with the Soviet Union.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p06-1-map.svg"
+      }
+    },
+    {
+      "id": "p06-2-office",
+      "start": 158.24,
+      "end": 174.88,
+      "text": "American officials feared the oil crisis could weaken the Iranian government enough for the communist Tudeh Party to gain power. Mossadegh himself was a nationalist. You can see how the distinction got lost in a Cold War calculation. The question worrying Washington was what might come after him if the crisis dragged on.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "official",
+          "x": 0.48,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "write",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "table",
+          "x": 0.62,
+          "y": 0.8,
+          "size": 0.4,
+          "enter": "none",
+          "motion": "none",
+          "zIndex": 6
+        },
+        {
+          "name": "decree",
+          "x": 0.62,
+          "y": 0.68,
+          "size": 0.13,
+          "enter": "none",
+          "motion": "none",
+          "zIndex": 7
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p06-2-office.svg"
+      }
+    },
+    {
+      "id": "p06-3-desk",
+      "start": 174.88,
+      "end": 182.56,
+      "text": "That was a prediction. Nobody has the film reel from the future in which he stayed. What we do have is a record of the choice his opponents made.",
+      "layout": "free",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.268,
+          "y": 0.9,
+          "size": 0.65,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "decree",
+          "x": 0.69,
+          "y": 0.49,
+          "size": 0.36,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        }
+      ],
+      "actions": [
+        {
+          "who": "host",
+          "at": 3,
+          "pose": "present",
+          "expression": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p06-3-desk.svg"
+      }
+    },
+    {
+      "id": "p07-1-cast",
+      "start": 182.56,
+      "end": 196,
+      "text": "Under President Dwight Eisenhower, the American CIA and British intelligence helped organize the overthrow of Mossadegh. They had Iranian partners, including military officers and supporters of the shah. And things went badly wrong for them at first.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "mossadegh",
+          "x": 0.36,
+          "y": 0.79,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        },
+        {
+          "who": "shah",
+          "x": 0.64,
+          "y": 0.79,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p07-1-cast.svg"
+      }
+    },
+    {
+      "id": "p07-2-pair",
+      "start": 196,
+      "end": 204.48,
+      "text": "The shah signed decrees dismissing Mossadegh and naming General Fazlollah Zahedi in his place. The officer sent to deliver the dismissal was arrested.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "decree",
+          "x": 0.29375,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "decree",
+          "x": 0.70625,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.42
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p07-2-pair.svg"
+      }
+    },
+    {
+      "id": "p07-3-chair",
+      "start": 204.48,
+      "end": 212.72,
+      "text": "The shah fled Iran. Stop the story right there, and a person reading the news would have had every reason to wonder whether the monarchy itself was about to end.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "parliament_seat",
+          "x": 0.5,
+          "y": 0.63,
+          "size": 0.51,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p07-3-chair.svg"
+      }
+    },
+    {
+      "id": "p08-1-timeline",
+      "start": 212.72,
+      "end": 222.35,
+      "text": "On August nineteenth, 1953, forces backing the shah prevailed in Tehran. Mossadegh lost office, Zahedi took over, and the shah returned.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p08-1-timeline.svg"
+      }
+    },
+    {
+      "id": "p08-2-street",
+      "start": 222.35,
+      "end": 237.28,
+      "text": "Historians still argue about the crowds in the streets that day. Who came because someone organized or paid them? Who came of their own accord? The records give better answers about the foreign operation than they do about the motives of everyone who turned up.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "citizen",
+          "x": 0.28,
+          "y": 0.9,
+          "size": 0.52,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        },
+        {
+          "who": "voter",
+          "x": 0.5,
+          "y": 0.9,
+          "size": 0.52,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        },
+        {
+          "who": "worker",
+          "x": 0.72,
+          "y": 0.9,
+          "size": 0.52,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p08-2-street.svg"
+      }
+    },
+    {
+      "id": "p08-3-desk",
+      "start": 237.28,
+      "end": 247.5,
+      "text": "Iranians made consequential choices throughout this struggle. American and British officials also intervened to help decide who would run another country. Both belong in the account.",
+      "layout": "free",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.268,
+          "y": 0.9,
+          "size": 0.65,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "decree",
+          "x": 0.69,
+          "y": 0.49,
+          "size": 0.36,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        }
+      ],
+      "actions": [
+        {
+          "who": "host",
+          "at": 3,
+          "pose": "present",
+          "expression": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p08-3-desk.svg"
+      }
+    },
+    {
+      "id": "p09-1-refinery",
+      "start": 247.5,
+      "end": 255.52,
+      "text": "Remember the refinery? A new oil agreement in 1954 recognized Iranian ownership while giving an international group of companies a major operating role.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "worker",
+          "x": 0.2,
+          "y": 0.9,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p09-1-refinery.svg"
+      }
+    },
+    {
+      "id": "p09-2-pair",
+      "start": 255.52,
+      "end": 267.28,
+      "text": "American companies were among them. So you could read the ownership papers and say Iran had kept nationalization. You could stand back and ask who could actually produce the oil and sell it, and give a much more complicated answer. The same goes for the shah’s return.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "oil",
+          "x": 0.29375,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "factory",
+          "x": 0.70625,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.42
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p09-2-pair.svg"
+      }
+    },
+    {
+      "id": "p09-3-cast",
+      "start": 267.28,
+      "end": 274.64,
+      "text": "In a palace portrait, he was an Iranian king coming home. To an opponent of the coup, the important people were just outside the frame.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "shah",
+          "x": 0.48,
+          "y": 0.79,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p09-3-cast.svg"
+      }
+    },
+    {
+      "id": "p10-1-map",
+      "start": 274.64,
+      "end": 285.92,
+      "text": "Over the following decades, the shah became a close American partner. He wanted a powerful military and bought American arms. Washington saw an ally near the Soviet Union and the Gulf’s oil routes.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p10-1-map.svg"
+      }
+    },
+    {
+      "id": "p10-2-cast",
+      "start": 285.92,
+      "end": 295.2,
+      "text": "The shah also pursued changes at home. His program called the White Revolution included land reform, and Iranian women gained the vote in 1963.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "shah",
+          "x": 0.48,
+          "y": 0.79,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p10-2-cast.svg"
+      }
+    },
+    {
+      "id": "p10-3-vote",
+      "start": 295.2,
+      "end": 307.82,
+      "text": "Women’s organizations had worked for political rights before the palace claimed the achievement. A woman casting a ballot and an official announcing reform are two ways to illustrate that moment. Only one of them lets you see the voter.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "voter",
+          "x": 0.39,
+          "y": 0.9,
+          "size": 0.62,
+          "pose": "hold_up",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none",
+          "holding": "decree"
+        }
+      ],
+      "props": [
+        {
+          "name": "ballot_box",
+          "x": 0.62,
+          "y": 0.66,
+          "size": 0.39,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p10-3-vote.svg"
+      }
+    },
+    {
+      "id": "p11-1-street",
+      "start": 307.82,
+      "end": 320.7,
+      "text": "A ballot also leaves something out. The shah concentrated power, and his security service, SAVAK, monitored and repressed opponents. Someone could welcome a reform and still fear what happened to people who criticized the ruler.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "citizen",
+          "x": 0.48,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p11-1-street.svg"
+      }
+    },
+    {
+      "id": "p11-2-dinner",
+      "start": 320.7,
+      "end": 329.78999999999996,
+      "text": "At the dinner in Tehran, Carter praised the shah’s leadership and the affection he believed the Iranian people felt for him. We know Carter said that because the toast survives.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "carter",
+          "x": 0.36,
+          "y": 0.9,
+          "size": 0.54,
+          "pose": "hold_up",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none",
+          "holding": "goblet"
+        },
+        {
+          "who": "shah",
+          "x": 0.64,
+          "y": 0.9,
+          "size": 0.54,
+          "pose": "hold_up",
+          "expression": "neutral",
+          "facing": "left",
+          "enter": "none",
+          "holding": "goblet"
+        }
+      ],
+      "props": [
+        {
+          "name": "table",
+          "x": 0.5,
+          "y": 0.82,
+          "size": 0.44,
+          "enter": "none",
+          "motion": "none",
+          "zIndex": 6
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p11-2-dinner.svg"
+      }
+    },
+    {
+      "id": "p11-3-street",
+      "start": 329.78999999999996,
+      "end": 336.88,
+      "text": "A toast tells you how a president chose to greet his host. It’s a pretty unusual way to find out what the guests who weren’t invited thought.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "voter",
+          "x": 0.36,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        },
+        {
+          "who": "worker",
+          "x": 0.64,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p11-3-street.svg"
+      }
+    },
+    {
+      "id": "p12-1-refinery",
+      "start": 336.88,
+      "end": 346.16,
+      "text": "In 1978, demonstrations and strikes made opposition visible on a scale the palace could hardly miss. Oil workers could interrupt the income on which the state depended.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "worker",
+          "x": 0.2,
+          "y": 0.9,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p12-1-refinery.svg"
+      }
+    },
+    {
+      "id": "p12-2-street",
+      "start": 346.16,
+      "end": 357.36,
+      "text": "Merchants could close their shops. Religious networks could bring people together. Secular nationalists, leftists and religious activists could agree that the shah should go while wanting quite different countries to come after him.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "merchant",
+          "x": 0.36,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        },
+        {
+          "who": "citizen",
+          "x": 0.64,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p12-2-street.svg"
+      }
+    },
+    {
+      "id": "p12-3-cast",
+      "start": 357.36,
+      "end": 368.01,
+      "text": "One of his most influential opponents was Ayatollah Ruhollah Khomeini, a Shiite cleric in exile. For him, the shah’s close ties to America were themselves an argument against the monarchy.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "khomeini",
+          "x": 0.48,
+          "y": 0.79,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p12-3-cast.svg"
+      }
+    },
+    {
+      "id": "p13-1-timeline",
+      "start": 368.01,
+      "end": 378.40999999999997,
+      "text": "The shah left in January 1979. Khomeini returned in February, the monarchy collapsed, and Iran became an Islamic republic. This time the shah would never return.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p13-1-timeline.svg"
+      }
+    },
+    {
+      "id": "p13-2-office",
+      "start": 378.40999999999997,
+      "end": 389.93,
+      "text": "But the American embassy remained open, and Iran had a provisional prime minister, Mehdi Bazargan, who maintained contacts with Americans. Imagine having to decide what to do with that embassy now.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "bazargan",
+          "x": 0.48,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "write",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "table",
+          "x": 0.62,
+          "y": 0.8,
+          "size": 0.4,
+          "enter": "none",
+          "motion": "none",
+          "zIndex": 6
+        },
+        {
+          "name": "decree",
+          "x": 0.62,
+          "y": 0.68,
+          "size": 0.13,
+          "enter": "none",
+          "motion": "none",
+          "zIndex": 7
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p13-2-office.svg"
+      }
+    },
+    {
+      "id": "p13-3-inside",
+      "start": 389.93,
+      "end": 394.27,
+      "text": "To diplomats, it was a place where people who disagreed could still speak to each other.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "official",
+          "x": 0.48,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "write",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "table",
+          "x": 0.62,
+          "y": 0.8,
+          "size": 0.4,
+          "enter": "none",
+          "motion": "none",
+          "zIndex": 6
+        },
+        {
+          "name": "decree",
+          "x": 0.62,
+          "y": 0.68,
+          "size": 0.13,
+          "enter": "none",
+          "motion": "none",
+          "zIndex": 7
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p13-3-inside.svg"
+      }
+    },
+    {
+      "id": "p13-4-gate",
+      "start": 394.27,
+      "end": 401.04,
+      "text": "To revolutionaries who remembered 1953, the building could look like the place from which the revolution might be undone.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p13-4-gate.svg"
+      }
+    },
+    {
+      "id": "p14-1-pair",
+      "start": 401.04,
+      "end": 412.32,
+      "text": "That autumn the shah was ill with cancer. In October, Carter allowed him into the United States for treatment. From Carter’s perspective this was a humanitarian decision about a sick former ally.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "passport",
+          "x": 0.29375,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "medicine_bottle",
+          "x": 0.70625,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.42
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p14-1-pair.svg"
+      }
+    },
+    {
+      "id": "p14-2-timeline",
+      "start": 412.32,
+      "end": 421.87,
+      "text": "In Tehran the sequence had a familiar shape. Once before, the shah had fled and American help had figured in his return. Some students believed the United States might again intervene.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p14-2-timeline.svg"
+      }
+    },
+    {
+      "id": "p14-3-desk",
+      "start": 421.87,
+      "end": 430,
+      "text": "His admission was real. The fear of another coup was real. The admission itself is no evidence that Carter had a plan to put him back in power.",
+      "layout": "free",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.268,
+          "y": 0.9,
+          "size": 0.65,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "passport",
+          "x": 0.69,
+          "y": 0.49,
+          "size": 0.36,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        }
+      ],
+      "actions": [
+        {
+          "who": "host",
+          "at": 3,
+          "pose": "present",
+          "expression": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p14-3-desk.svg"
+      }
+    },
+    {
+      "id": "p15-1-gate",
+      "start": 430,
+      "end": 439.95,
+      "text": "On November fourth, 1979, Iranian students seized the American embassy in Tehran and took its occupants hostage. They wanted the shah sent back to face trial.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "studentA",
+          "x": 0.36,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        },
+        {
+          "who": "studentB",
+          "x": 0.64,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p15-1-gate.svg"
+      }
+    },
+    {
+      "id": "p15-2-trio",
+      "start": 439.95,
+      "end": 458.48,
+      "text": "Khomeini endorsed the takeover. Bazargan’s government resigned. That order matters. If the picture starts with a single figure labeled Iran ordering an attack, we lose sight of a struggle inside the revolution. If it ends with some students climbing a gate, we miss the decision by people with authority to let the detention continue.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "embassy_window",
+          "x": 0.198125,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "decree",
+          "x": 0.5,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.42
+        },
+        {
+          "name": "parliament_seat",
+          "x": 0.801875,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.84
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p15-2-trio.svg"
+      }
+    },
+    {
+      "id": "p15-3-document",
+      "start": 458.48,
+      "end": 464.93,
+      "text": "The International Court of Justice later held Iran responsible for violating its duties to the diplomats.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p15-3-document.svg"
+      }
+    },
+    {
+      "id": "p16-1-home",
+      "start": 464.93,
+      "end": 476.69,
+      "text": "One of the Americans inside was Robert Ode. He’d already retired from diplomatic service and had agreed to a temporary assignment in Tehran. His wife, Rita, was getting a home ready for their retirement.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p16-1-home.svg"
+      }
+    },
+    {
+      "id": "p16-2-letters",
+      "start": 476.69,
+      "end": 487.82,
+      "text": "In captivity he sometimes received her letters about the house. Sometimes he could send advice back. Their letters arrived late, when they arrived at all. Think about what it takes to carry on a conversation that way.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p16-2-letters.svg"
+      }
+    },
+    {
+      "id": "p16-3-house",
+      "start": 487.82,
+      "end": 493.84,
+      "text": "You can answer a question about the house. You can’t tell the person making it ready when you’ll be coming home.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p16-3-house.svg"
+      }
+    },
+    {
+      "id": "p17-1-timeline",
+      "start": 493.84,
+      "end": 501.19,
+      "text": "The United States froze Iranian assets, and in April 1980 it broke diplomatic relations. A U.S. rescue attempt failed.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p17-1-timeline.svg"
+      }
+    },
+    {
+      "id": "p17-2-count",
+      "start": 501.19,
+      "end": 514.41,
+      "text": "Fifty-two Americans remained captive until January twentieth, 1981. They had been held for four hundred and forty-four days. Other captives had been released earlier, which is why an account of the first day can give you a different number.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p17-2-count.svg"
+      }
+    },
+    {
+      "id": "p17-3-homephone",
+      "start": 514.41,
+      "end": 523.76,
+      "text": "For families waiting at home, the question at the end of every day was painfully simple. Would tomorrow be the day that someone picked up a phone and said they were free?",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "rotary_phone",
+          "x": 0.46,
+          "y": 0.56,
+          "size": 0.36,
+          "enter": "none",
+          "motion": "none"
+        },
+        {
+          "name": "calendar",
+          "x": 0.69,
+          "y": 0.51,
+          "size": 0.23,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p17-3-homephone.svg"
+      }
+    },
+    {
+      "id": "p18-1-map",
+      "start": 523.76,
+      "end": 528.88,
+      "text": "How did they get out? Algerian intermediaries helped the two governments reach an agreement.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p18-1-map.svg"
+      }
+    },
+    {
+      "id": "p18-2-pair",
+      "start": 528.88,
+      "end": 534.72,
+      "text": "It dealt with Iranian assets frozen in the United States and set up a tribunal for financial claims.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "coins",
+          "x": 0.29375,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "decree",
+          "x": 0.70625,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.42
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p18-2-pair.svg"
+      }
+    },
+    {
+      "id": "p18-3-document",
+      "start": 534.72,
+      "end": 545.36,
+      "text": "The United States also pledged to stay out of Iran’s internal affairs. It’s striking to find that promise alongside provisions about bank accounts. Read it with 1953 in mind, and its place makes sense.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p18-3-document.svg"
+      }
+    },
+    {
+      "id": "p18-4-letters",
+      "start": 545.36,
+      "end": 551.69,
+      "text": "Read the agreement alongside the Odes’ letters, and you see what its immediate success meant. People could finally go home.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p18-4-letters.svg"
+      }
+    },
+    {
+      "id": "p18-5-gate",
+      "start": 551.69,
+      "end": 554.91,
+      "text": "Formal diplomatic relations remained broken.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p18-5-gate.svg"
+      }
+    },
+    {
+      "id": "p19-1-map",
+      "start": 554.91,
+      "end": 572.37,
+      "text": "While the hostages were still being held, Iraq invaded Iran in September 1980. Saddam Hussein’s government made that decision. In a story about Washington and Tehran, it’s easy to let everyone else disappear. Here that would mean writing the country that started the war right out of the picture.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p19-1-map.svg"
+      }
+    },
+    {
+      "id": "p19-2-overlap",
+      "start": 572.37,
+      "end": 574.35,
+      "text": "The fighting went on until 1988.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p19-2-overlap.svg"
+      }
+    },
+    {
+      "id": "p19-3-map",
+      "start": 574.35,
+      "end": 585.27,
+      "text": "For someone inside Iran, the pressing security question through those years was whether the country could withstand an invasion. The question that increasingly worried American officials was what would happen in the Gulf if Iraq lost.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p19-3-map.svg"
+      }
+    },
+    {
+      "id": "p20-1-document",
+      "start": 585.27,
+      "end": 601.1642131979696,
+      "text": "Washington tilted toward Baghdad, including by sharing intelligence with Iraq. American officials knew Iraq was using chemical weapons. An internal State Department memo shows officials discussing that use while the United States continued to seek closer relations with Saddam’s government.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p20-1-document.svg"
+      }
+    },
+    {
+      "id": "p20-2-street",
+      "start": 601.1642131979696,
+      "end": 613.6174111675128,
+      "text": "Think about how the word security would sound on either side of that correspondence. In Washington it could mean keeping Iran from dominating the Gulf. In Iran it could mean surviving attacks by a neighbor that powerful countries were still willing to help.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "citizen",
+          "x": 0.48,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p20-2-street.svg"
+      }
+    },
+    {
+      "id": "p20-3-desk",
+      "start": 613.6174111675128,
+      "end": 617.52,
+      "text": "Those are different experiences of the same American policy.",
+      "layout": "free",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.268,
+          "y": 0.9,
+          "size": 0.65,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "decree",
+          "x": 0.69,
+          "y": 0.49,
+          "size": 0.36,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        }
+      ],
+      "actions": [
+        {
+          "who": "host",
+          "at": 1.9512944162435701,
+          "pose": "present",
+          "expression": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p20-3-desk.svg"
+      }
+    },
+    {
+      "id": "p21-1-map",
+      "start": 617.52,
+      "end": 628.4,
+      "text": "Even that leaves out a strange part of the story. Officials in the Reagan administration secretly arranged arms sales to Iran, in part hoping to secure the release of American hostages in Lebanon.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p21-1-map.svg"
+      }
+    },
+    {
+      "id": "p21-2-pair",
+      "start": 628.4,
+      "end": 635.3,
+      "text": "These were different hostages from the people taken in Tehran. The transactions became part of the Iran-Contra scandal.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "embassy_window",
+          "x": 0.29375,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "letter",
+          "x": 0.70625,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.42
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p21-2-pair.svg"
+      }
+    },
+    {
+      "id": "p21-3-routes",
+      "start": 635.3,
+      "end": 642.24,
+      "text": "If you’ve drawn one arrow for American support of Iraq, leave it in place. Now add the secret dealings with Iran alongside it.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p21-3-routes.svg"
+      }
+    },
+    {
+      "id": "p21-4-desk",
+      "start": 642.24,
+      "end": 649.76,
+      "text": "Governments sometimes pursue aims that sit very badly together, particularly when some of the decisions are made in secret.",
+      "layout": "free",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.268,
+          "y": 0.9,
+          "size": 0.65,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "decree",
+          "x": 0.69,
+          "y": 0.49,
+          "size": 0.36,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        }
+      ],
+      "actions": [
+        {
+          "who": "host",
+          "at": 3,
+          "pose": "present",
+          "expression": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p21-4-desk.svg"
+      }
+    },
+    {
+      "id": "p22-1-map",
+      "start": 649.76,
+      "end": 654.48,
+      "text": "Near the end of the war, American forces were in the Gulf protecting shipping.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p22-1-map.svg"
+      }
+    },
+    {
+      "id": "p22-2-arrivals",
+      "start": 654.48,
+      "end": 661.92,
+      "text": "On July third, 1988, the American warship Vincennes shot down Iran Air Flight six fifty-five, a civilian airliner.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p22-2-arrivals.svg"
+      }
+    },
+    {
+      "id": "p22-3-loss",
+      "start": 661.92,
+      "end": 673.3,
+      "text": "All two hundred and ninety people aboard died. The United States said its crew had mistaken the aircraft for a military threat. Iran challenged the American account and took the case to the International Court of Justice.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p22-3-loss.svg"
+      }
+    },
+    {
+      "id": "p22-4-arrivals",
+      "start": 673.3,
+      "end": 679.76,
+      "text": "For the families, one fact needed no court to establish it. The people who had boarded that plane would never arrive.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p22-4-arrivals.svg"
+      }
+    },
+    {
+      "id": "p23-1-desk",
+      "start": 679.76,
+      "end": 690.88,
+      "text": "After that history, what could an American official offer Iran that an Iranian official could afford to believe? And how could an American president convince a skeptical public that an Iranian commitment would be kept?",
+      "layout": "free",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.268,
+          "y": 0.9,
+          "size": 0.65,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "clipboard",
+          "x": 0.69,
+          "y": 0.49,
+          "size": 0.36,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        }
+      ],
+      "actions": [
+        {
+          "who": "host",
+          "at": 3,
+          "pose": "present",
+          "expression": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p23-1-desk.svg"
+      }
+    },
+    {
+      "id": "p23-2-document",
+      "start": 690.88,
+      "end": 702.56,
+      "text": "In 2006, the UN Security Council imposed sanctions after Iran continued enriching uranium despite the council’s demand that it stop. Years later, negotiators tried a different approach.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p23-2-document.svg"
+      }
+    },
+    {
+      "id": "p23-3-trio",
+      "start": 702.56,
+      "end": 718.78,
+      "text": "Pick one dispute. Spell out what each side will do. Give someone outside both governments the job of checking part of the bargain. Iranian leaders maintained their nuclear program was peaceful. American officials worried about how close Iran could come to producing material for a nuclear weapon.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "atom",
+          "x": 0.198125,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "decree",
+          "x": 0.5,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.42
+        },
+        {
+          "name": "magnifier",
+          "x": 0.801875,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.84
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p23-3-trio.svg"
+      }
+    },
+    {
+      "id": "p24-1-negotiations",
+      "start": 718.78,
+      "end": 730.6077976190477,
+      "text": "In July 2015, Iran reached an agreement with the United States, Britain, France, Germany, Russia and China, with the European Union involved in the negotiations.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p24-1-negotiations.svg"
+      }
+    },
+    {
+      "id": "p24-2-pair",
+      "start": 730.6077976190477,
+      "end": 743.4023376623377,
+      "text": "Iran accepted limits on its nuclear activities, including how much enriched uranium it could keep. International inspectors would monitor the commitments. In exchange, Iran would get relief from specified nuclear-related sanctions.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "atom",
+          "x": 0.29375,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "lock",
+          "x": 0.70625,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.42
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p24-2-pair.svg"
+      }
+    },
+    {
+      "id": "p24-3-desk",
+      "start": 743.4023376623377,
+      "end": 755.3199999999999,
+      "text": "That last detail mattered to anyone hoping to do business with Iran. You could meet a nuclear commitment and get some restrictions lifted while other American restrictions still applied. Nobody at the table had signed a peace treaty.",
+      "layout": "free",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.268,
+          "y": 0.9,
+          "size": 0.65,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "lock",
+          "x": 0.58,
+          "y": 0.49,
+          "size": 0.26,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "clipboard",
+          "x": 0.79,
+          "y": 0.49,
+          "size": 0.26,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.55
+        }
+      ],
+      "actions": [
+        {
+          "who": "host",
+          "at": 3,
+          "pose": "present",
+          "expression": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p24-3-desk.svg"
+      }
+    },
+    {
+      "id": "p25-1-desk",
+      "start": 755.3199999999999,
+      "end": 768.34,
+      "text": "Suppose you’re the person asked to certify that the agreement is working. Can you measure whether the governments have forgiven each other? Good luck finding a box for that on your clipboard. Can you check whether Iran has carried out specific nuclear steps? That was the job of the International Atomic Energy Agency.",
+      "layout": "free",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.268,
+          "y": 0.9,
+          "size": 0.65,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "clipboard",
+          "x": 0.58,
+          "y": 0.49,
+          "size": 0.26,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "magnifier",
+          "x": 0.79,
+          "y": 0.49,
+          "size": 0.26,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.55
+        }
+      ],
+      "actions": [
+        {
+          "who": "host",
+          "at": 3,
+          "pose": "present",
+          "expression": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p25-1-desk.svg"
+      }
+    },
+    {
+      "id": "p25-2-document",
+      "start": 768.34,
+      "end": 774.2,
+      "text": "In January 2016, it verified the initial steps required for implementation. President Barack Obama had argued that inspections made a negotiated limit worth pursuing.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p25-2-document.svg"
+      }
+    },
+    {
+      "id": "p25-3-pair",
+      "start": 774.2,
+      "end": 777.78,
+      "text": "For Iran, the arrangement preserved a civilian nuclear program and offered a way to regain access to trade.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "atom",
+          "x": 0.29375,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "tanker",
+          "x": 0.70625,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.42
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p25-3-pair.svg"
+      }
+    },
+    {
+      "id": "p26-1-timeline",
+      "start": 777.78,
+      "end": 795.767,
+      "text": "In May 2018, President Donald Trump withdrew the United States from the agreement. He argued that some restrictions would expire and that the deal failed to address Iran’s missiles and regional activities. His administration reimposed sanctions.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p26-1-timeline.svg"
+      }
+    },
+    {
+      "id": "p26-2-desk",
+      "start": 795.767,
+      "end": 815.1,
+      "text": "For Iranian officials who had defended the bargain at home, that presented an awkward question. They could point to the inspectors’ findings. What could they point to that would make a future American president keep offering the promised relief?",
+      "layout": "free",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.268,
+          "y": 0.9,
+          "size": 0.65,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "name": "clipboard",
+          "x": 0.58,
+          "y": 0.49,
+          "size": 0.26,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "lock",
+          "x": 0.79,
+          "y": 0.49,
+          "size": 0.26,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.55
+        }
+      ],
+      "actions": [
+        {
+          "who": "host",
+          "at": 3,
+          "pose": "present",
+          "expression": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p26-2-desk.svg"
+      }
+    },
+    {
+      "id": "p26-3-timeline",
+      "start": 815.1,
+      "end": 823.2099999999999,
+      "text": "In July 2019, the agency verified that Iran’s stockpile had exceeded the agreed limit. The order matters here, too.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p26-3-timeline.svg"
+      }
+    },
+    {
+      "id": "p27-1-timeline",
+      "start": 823.2099999999999,
+      "end": 833.7412240184757,
+      "text": "Diplomats tried to revive the agreement. By June 2025, when the United States struck Iranian nuclear facilities, those talks had yet to bring the deal back into effect.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p27-1-timeline.svg"
+      }
+    },
+    {
+      "id": "p27-2-document",
+      "start": 833.7412240184757,
+      "end": 843.1230513856813,
+      "text": "In February 2026, the United States and Israel attacked Iran, and Iran retaliated across the region. Those events have histories of their own.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p27-2-document.svg"
+      }
+    },
+    {
+      "id": "p27-3-timeline",
+      "start": 843.1230513856813,
+      "end": 857.3199999999999,
+      "text": "What our earlier timeline helps explain is why an American promise could be hard to defend in Tehran and an Iranian assurance hard to defend in Washington. Each government could point to a real occasion when people on its side had trusted, or depended on, the other and paid for it.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p27-3-timeline.svg"
+      }
+    },
+    {
+      "id": "p28-1-dinner",
+      "start": 857.3199999999999,
+      "end": 863.3676595744681,
+      "text": "Go back to that dinner in Tehran. Carter looked across the table and saw a reliable partner.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "carter",
+          "x": 0.36,
+          "y": 0.9,
+          "size": 0.54,
+          "pose": "hold_up",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none",
+          "holding": "goblet"
+        },
+        {
+          "who": "shah",
+          "x": 0.64,
+          "y": 0.9,
+          "size": 0.54,
+          "pose": "hold_up",
+          "expression": "neutral",
+          "facing": "left",
+          "enter": "none",
+          "holding": "goblet"
+        }
+      ],
+      "props": [
+        {
+          "name": "table",
+          "x": 0.5,
+          "y": 0.82,
+          "size": 0.44,
+          "enter": "none",
+          "motion": "none",
+          "zIndex": 6
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p28-1-dinner.svg"
+      }
+    },
+    {
+      "id": "p28-2-gallery",
+      "start": 863.3676595744681,
+      "end": 868.3112234042552,
+      "text": "An Iranian who remembered Mossadegh could look at the same two men and see a ruler who had come back with foreign help.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p28-2-gallery.svg"
+      }
+    },
+    {
+      "id": "p28-3-letters",
+      "start": 868.3112234042552,
+      "end": 879.2825531914893,
+      "text": "Later, an American opening a letter from a hostage could look at the embassy and see what it cost when a government failed to protect the people inside. None of those people needed an ancient quarrel to explain what they saw. They had memories with dates, names and addresses.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p28-3-letters.svg"
+      }
+    },
+    {
+      "id": "p28-4-dinner",
+      "start": 879.2825531914893,
+      "end": 884.5046276595745,
+      "text": "Carter’s toast tells us what the alliance looked like from the dinner table.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "carter",
+          "x": 0.36,
+          "y": 0.9,
+          "size": 0.54,
+          "pose": "hold_up",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none",
+          "holding": "goblet"
+        },
+        {
+          "who": "shah",
+          "x": 0.64,
+          "y": 0.9,
+          "size": 0.54,
+          "pose": "hold_up",
+          "expression": "neutral",
+          "facing": "left",
+          "enter": "none",
+          "holding": "goblet"
+        }
+      ],
+      "props": [
+        {
+          "name": "table",
+          "x": 0.5,
+          "y": 0.82,
+          "size": 0.44,
+          "enter": "none",
+          "motion": "none",
+          "zIndex": 6
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p28-4-dinner.svg"
+      }
+    },
+    {
+      "id": "p28-5-house",
+      "start": 884.5046276595745,
+      "end": 887.2600000000001,
+      "text": "To understand how it ended, you have to walk outside.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p28-5-house.svg"
+      }
+    }
+  ]
+}

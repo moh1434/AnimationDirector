@@ -1,0 +1,42 @@
+{
+  "n": 12,
+  "name": "12-false-dilemma",
+  "title": "False Dilemma",
+  "lead": "ryan",
+  "friend": "boss",
+  "labels": [
+    "First job",
+    "Stay or fail?",
+    "Last one out",
+    "Two choices?",
+    "Work complete",
+    "Another option",
+    "Medicine or nothing"
+  ],
+  "shield": "Are these really the only two choices?",
+  "school": false,
+  "stages": [
+    "Hook",
+    "Scene",
+    "Scene",
+    "Scene",
+    "Naming",
+    "Explanation",
+    "Explanation",
+    "Explanation",
+    "Shield",
+    "Quiz"
+  ],
+  "lines": [
+    "Stay late or you don't care.",
+    "It's Ryan's first job. At five, he sends in his last report and grabs his bag. His manager looks up.",
+    "\"Either you stay late every day, or you're not serious about this job.\" Ryan sits right back down.",
+    "Two hours later, he's still there. He's changed the font on the report three times. The first version was fine.",
+    "That's a false dilemma. Somebody hands you two choices and quietly leaves out other possibilities.",
+    "Ryan wants to prove himself. Once the choice sounds like staying late or being a bad employee, who's going to reach for that bag?",
+    "But picture someone who finishes every assignment on time, helps a teammate, and leaves at five. Where does that person fit in the manager's two boxes?",
+    "Some nights there really is a deadline. Ryan can ask, \"What's still due tonight?\" If there's a task, they can talk about it. If there isn't, his work is done.",
+    "Here's your shield question. Are these really the only two choices?",
+    "Your turn. A student is choosing a major. Someone says, \"Either you study medicine, or you'll end up with nothing.\" Where's the fallacy? Write it in the comments."
+  ]
+}

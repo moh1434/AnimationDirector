@@ -1,0 +1,124 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "You caught it. Now what?"
+    },
+    {
+      "who": "wendy",
+      "text": "Remember Lina and Noah? She wants to study before they go out. He says, \"So we can never have fun?\""
+    },
+    {
+      "who": "wendy",
+      "text": "Try this ending. Lina snaps, \"That's a straw man!\" Noah folds his arms. Now they're arguing about who's arguing wrong."
+    },
+    {
+      "who": "wendy",
+      "text": "Rewind. Lina asks, \"Did you mean never, or just tonight?\" Noah says, \"Tonight. I leave at eight.\" Oh. Now they can make a plan."
+    },
+    {
+      "who": "wendy",
+      "text": "Here's our whole series in twenty-two questions. Pick one to ask yourself before you answer out loud."
+    },
+    {
+      "who": "wendy",
+      "text": "Is this reason really enough to believe it?"
+    },
+    {
+      "who": "wendy",
+      "text": "What's the reason, and does it really support the claim?"
+    },
+    {
+      "who": "wendy",
+      "text": "If someone I like said this, would I accept it?"
+    },
+    {
+      "who": "wendy",
+      "text": "Even if they do it too, is what they said true?"
+    },
+    {
+      "who": "wendy",
+      "text": "Is this what they actually said?"
+    },
+    {
+      "who": "wendy",
+      "text": "If nobody else were doing it, would I still be convinced by the same reason?"
+    },
+    {
+      "who": "wendy",
+      "text": "Is this their field, and do they give a reason?"
+    },
+    {
+      "who": "wendy",
+      "text": "Apart from 'it's old', what's the reason?"
+    },
+    {
+      "who": "wendy",
+      "text": "What happens if I wait and check first?"
+    },
+    {
+      "who": "wendy",
+      "text": "Take away the guilt: is there still a reason?"
+    },
+    {
+      "who": "wendy",
+      "text": "Remove the compliment: is a reason left?"
+    },
+    {
+      "who": "wendy",
+      "text": "Are these really the only two choices?"
+    },
+    {
+      "who": "wendy",
+      "text": "What's the reason for each step?"
+    },
+    {
+      "who": "wendy",
+      "text": "What else changed at the same time?"
+    },
+    {
+      "who": "wendy",
+      "text": "How many cases is this based on?"
+    },
+    {
+      "who": "wendy",
+      "text": "What am I not being shown?"
+    },
+    {
+      "who": "wendy",
+      "text": "Out of how many, and compared with what?"
+    },
+    {
+      "who": "wendy",
+      "text": "What came right before and after?"
+    },
+    {
+      "who": "wendy",
+      "text": "What does this question assume before I answer?"
+    },
+    {
+      "who": "wendy",
+      "text": "What would I notice if I wanted the opposite to be true?"
+    },
+    {
+      "who": "wendy",
+      "text": "If I were starting today, would I choose this?"
+    },
+    {
+      "who": "wendy",
+      "text": "Is the conclusion still true for other reasons?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. A friend says, \"Everybody's going.\" Which reply is kinder? \"That's bandwagon. Try again.\" Or, \"I know you want me there. What do you think I'd enjoy?\" Which would you rather hear, and why? Write it in the comments."
+    }
+  ]
+}

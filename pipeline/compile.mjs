@@ -163,7 +163,7 @@ export function sfxCues(sb) {
     });
     (sc.items ?? []).forEach((it, k) => add(s0 + (it.at ?? 0.3 + k * 0.6), "pop", 0.7, k === 0 ? 1.5 : 1));
     if (sc.layout === "compare" && sc.items?.length > 1) add(s0 + (sc.items[1].at ?? 0.9) - 0.15, "swish", 0.6, 1);
-    for (const t of sc.texts ?? []) add(s0 + (t.at ?? 0.25), t.style === "title" || t.style === "big" ? "swoosh" : "tick", 0.55, t.style === "title" || t.style === "big" ? 2 : 0);
+    for (const t of (sc.texts ?? []).filter((t) => t.sfx !== false)) add(s0 + (t.at ?? 0.25), t.style === "title" || t.style === "big" ? "swoosh" : "tick", 0.55, t.style === "title" || t.style === "big" ? 2 : 0);
     if (sc.layout === "title" && sc.title) add(s0 + 0.1, "swoosh", 0.6, 2);
     if (sc.bubble) add(s0 + (sc.bubble.at ?? 0.3), "pop", 0.6, 1);
     if (sc.number) {

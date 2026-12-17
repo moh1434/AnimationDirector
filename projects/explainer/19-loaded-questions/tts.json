@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Was it the toast?"
+    },
+    {
+      "who": "wendy",
+      "text": "On her lunch break, Lina sees a headline. \"Why is your breakfast secretly making you tired?\" She starts going through everything she ate."
+    },
+    {
+      "who": "wendy",
+      "text": "Maybe it was the toast. Maybe it was the eggs. She opens the article and starts planning a different breakfast for tomorrow."
+    },
+    {
+      "who": "wendy",
+      "text": "Sara looks over. \"Hang on. Were you even tired this morning?\" Lina thinks about it. Actually, she felt great."
+    },
+    {
+      "who": "wendy",
+      "text": "That's a loaded question. There's an assumption tucked inside it, and answering the question can make it sound like you've agreed."
+    },
+    {
+      "who": "wendy",
+      "text": "Try answering with toast. Try answering with eggs. Either way, you've accepted that breakfast made Lina tired. Where did the headline show that?"
+    },
+    {
+      "who": "wendy",
+      "text": "It didn't. The word why sent her looking for an explanation before she knew there was anything to explain."
+    },
+    {
+      "who": "wendy",
+      "text": "If Lina really had noticed a pattern, asking why would make sense. Start one step earlier. \"Do I feel tired after breakfast? When? What else was going on?\""
+    },
+    {
+      "who": "wendy",
+      "text": "Here's your shield question. What does this question assume before I answer?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. In the hallway, someone asks a student, \"Have you stopped copying homework?\" Try saying yes. Now try saying no. Where's the fallacy? Write it in the comments."
+    }
+  ]
+}

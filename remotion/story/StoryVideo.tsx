@@ -50,17 +50,19 @@ const useFonts = () => {
 import { MOTION } from "./motion";
 
 /* ---------- transitions ---------- */
-const TransitionWrap: React.FC<{ scene: Scene; next?: Scene; durFrames: number; W: number; H: number; children: React.ReactNode }> = ({ scene, next, durFrames, W, H, children }) => {
+const TransitionWrap: React.FC<{ scene: Scene; next?: Scene; durFrames: number; W: number; H: number; td?: number; children: React.ReactNode }> = ({ scene, next, durFrames, W, H, td, children }) => {
+  // storyboard.transitionDuration (seconds) slows every transition of one video; MOTION.transition is the default
+  const T = td ?? MOTION.transition;
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   // The outgoing scene remains underneath during this reveal. Never expose the root backdrop.
   // Each scene animates in over the one before it, and animates out under the one after it, so the
   // two halves of a transition meet (a whip or slide pushes the old picture out as the new one comes in).
   const kind = scene.transition && scene.transition !== "cut" ? scene.transition : null;
-  const duration = Math.min(MOTION.transition, durFrames / fps * 0.4);
+  const duration = Math.min(T, durFrames / fps * 0.4);
   const p = kind ? prog(f / fps, 0, duration, kind === "whip" ? "power3.inOut" : "power2.inOut") : 1;
   const nextKind = next?.transition && next.transition !== "cut" ? next.transition : null;
-  const nextDuration = next ? Math.min(MOTION.transition, (next.end - next.start) * 0.4) : 0;
+  const nextDuration = next ? Math.min(T, (next.end - next.start) * 0.4) : 0;
   const q = nextKind && f >= durFrames ? prog((f - durFrames) / fps, 0, nextDuration, nextKind === "whip" ? "power3.inOut" : "power2.inOut") : 0;
   const style: React.CSSProperties = {};
   const tf: string[] = [];
@@ -162,8 +164,8 @@ export const StoryVideo: React.FC<RenderProps & { audit?: boolean }> = (props) =
         const to = i < scenes.length - 1 ? Math.round(scenes[i + 1].start * fps) : Math.round(Math.max(s.end, sb.duration) * fps);
         const d = Math.max(1, to - from);
         return (
-          <Sequence key={s.id ?? i} from={from} durationInFrames={d + (scenes[i+1]?.transition && scenes[i+1].transition !== "cut" ? Math.round(Math.min(MOTION.transition, ((scenes[i+1].end - scenes[i+1].start) * 0.4)) * fps) : 0)} name={`${i + 1}. ${s.layout ?? ""} ${(s.text ?? "").slice(0, 30)}`}>
-            <TransitionWrap scene={s} next={scenes[i + 1]} durFrames={d} W={W} H={H}>
+          <Sequence key={s.id ?? i} from={from} durationInFrames={d + (scenes[i+1]?.transition && scenes[i+1].transition !== "cut" ? Math.round(Math.min((sb as any).transitionDuration ?? MOTION.transition, ((scenes[i+1].end - scenes[i+1].start) * 0.4)) * fps) : 0)} name={`${i + 1}. ${s.layout ?? ""} ${(s.text ?? "").slice(0, 30)}`}>
+            <TransitionWrap scene={s} next={scenes[i + 1]} durFrames={d} W={W} H={H} td={(sb as any).transitionDuration}>
               <SceneView scene={s} sb={sb} mouth={mouth} words={words} startFrame={from} index={i} W={W} H={H} captionsOn={captionsOn} />
             </TransitionWrap>
           </Sequence>

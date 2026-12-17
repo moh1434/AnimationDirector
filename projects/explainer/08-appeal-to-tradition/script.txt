@@ -1,0 +1,11 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.51 | 1.90 | We always do it this way.
+2.21 | 10.16 | Layla prints a practice test. Her brother spots it and says, "Why bother? We always just reread the book. Everybody in this family passed."
+10.38 | 16.70 | Well, he passed. So did their cousins. Layla slides the practice test under her notebook and starts chapter one again.
+17.31 | 25.09 | By bedtime every page looks familiar. She closes the book, pulls out that practice test, and gets stuck on the very first question.
+25.53 | 30.46 | That's an appeal to tradition. The whole case for doing something is that we've always done it that way.
+30.83 | 39.04 | Family stories can feel like a guarantee. These are people Layla trusts. And some habits stick around for a very good reason. They work.
+39.54 | 47.62 | But did her brother pass because he reread the book? He also spent every bus ride quizzing his friends. Funny how that part got left out.
+47.89 | 55.63 | Layla tries a chapter each way. Tomorrow she'll see which questions she can answer with the book closed. Now she's got something to compare.
+55.92 | 59.54 | Here's your shield question. Apart from 'it's old', what's the reason?
+60.50 | 71.61 | Your turn. At your first job, you ask why the team copies every report by hand. "Because we've always done it by hand." Where's the fallacy? Write it in the comments.
