@@ -1,0 +1,4 @@
+Generated using the built-in image generation tool.
+Reference: out/design-check/main-cast.png (project character reference; Berry's outfit updated to match current remotion/story/theme.ts).
+
+undefined
