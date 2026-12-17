@@ -1,0 +1,1056 @@
+{
+  "version": 1,
+  "title": "False Dilemma",
+  "language": "en",
+  "fps": 30,
+  "duration": 63.02,
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    },
+    "lina": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "bean",
+        "eyes": "flick",
+        "hair": "wavy",
+        "hairColor": "#3b2a24",
+        "skin": "#ffffff",
+        "outfit": "hoodieskirt",
+        "shirt": "#5bc0be",
+        "pants": "#3b4a6b",
+        "shoes": "#f4f1ea",
+        "sneakers": true,
+        "blush": true
+      }
+    },
+    "noah": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "square",
+        "eyes": "big",
+        "hair": "shaggy",
+        "hairColor": "#2b2630",
+        "skin": "#ffffff",
+        "outfit": "hoodie",
+        "shirt": "#f08a4b",
+        "pants": "#41557a",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "sara": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "egg",
+        "eyes": "iris",
+        "irisColor": "#6b4a2b",
+        "hair": "highponytail",
+        "hairColor": "#1f1a1c",
+        "skin": "#ffffff",
+        "outfit": "cardiganskirt",
+        "shirt": "#6fb07f",
+        "pants": "#3d3f5c",
+        "shoes": "#4a3b33",
+        "blush": true
+      }
+    },
+    "ryan": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "round",
+        "eyes": "flick",
+        "hair": "quiff",
+        "hairColor": "#8a5a2b",
+        "skin": "#ffffff",
+        "outfit": "ziphoodie",
+        "shirt": "#d95f4f",
+        "pants": "#2f3b52",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "prankster": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "wide",
+        "eyes": "big",
+        "hair": "spiky",
+        "hairColor": "#d9a441",
+        "hat": "cap",
+        "skin": "#ffffff",
+        "outfit": "striped",
+        "shirt": "#7bc96f",
+        "pants": "#3d4a5c",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "newhire": {
+      "preset": "student",
+      "look": {
+        "build": "adult",
+        "head": "egg",
+        "eyes": "big",
+        "hair": "side",
+        "hairColor": "#3a2a20",
+        "skin": "#ffffff",
+        "outfit": "shirt",
+        "shirt": "#9fd3c7",
+        "pants": "#3d4a5c",
+        "accessory": "tie",
+        "shoes": "#4a3b33"
+      }
+    },
+    "coworker": {
+      "preset": "boss"
+    },
+    "mom": {
+      "preset": "woman"
+    },
+    "layla": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "round",
+        "eyes": "flick",
+        "hair": "sideponytail",
+        "hairColor": "#3b2a24",
+        "skin": "#ffffff",
+        "outfit": "hoodieskirt",
+        "shirt": "#bc79dd",
+        "pants": "#3b4a6b",
+        "shoes": "#f4f1ea",
+        "sneakers": true,
+        "blush": true
+      }
+    },
+    "brother": {
+      "preset": "student",
+      "look": {
+        "hair": "curly",
+        "shirt": "#5685cf"
+      }
+    },
+    "seller": {
+      "preset": "student",
+      "look": {
+        "hair": "spiky",
+        "shirt": "#6a65cc"
+      }
+    },
+    "boss": {
+      "preset": "boss"
+    }
+  },
+  "directedBy": "Codex",
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 2.033,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "burst"
+      },
+      "transition": "cut",
+      "camera": {
+        "zoom": [
+          1,
+          1.04
+        ]
+      },
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "point_up",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "texts": [
+        {
+          "text": "THINK LIKE WENDY   #12",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.115,
+          "size": 49,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Stay late or you don't",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.2653125,
+          "size": 63,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "care.",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.32468749999999996,
+          "size": 63,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "False Dilemma",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.464,
+          "size": 51,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "text": "Stay late or you don't care."
+    },
+    {
+      "id": "beat-2",
+      "start": 2.033,
+      "end": 8.767,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "ryan",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "hold_up",
+          "expression": "happy",
+          "facing": "right",
+          "holding": "briefcase"
+        },
+        {
+          "who": "boss",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "briefcase",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "First job",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 2.717,
+          "who": "ryan",
+          "pose": "point_up",
+          "expression": "surprised"
+        },
+        {
+          "at": 4.138,
+          "who": "boss",
+          "pose": "think",
+          "expression": "confused",
+          "emote": "question"
+        }
+      ],
+      "text": "It's Ryan's first job. At five, he sends in his last report and grabs his bag. His manager looks up."
+    },
+    {
+      "id": "beat-3",
+      "start": 8.767,
+      "end": 14.033,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.02,
+          1.075
+        ],
+        "focus": {
+          "x": 0.5,
+          "y": 0.61
+        }
+      },
+      "characters": [
+        {
+          "who": "ryan",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "think",
+          "expression": "worried",
+          "facing": "right"
+        },
+        {
+          "who": "boss",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "hold_up",
+          "expression": "smug",
+          "facing": "left",
+          "holding": "clock"
+        }
+      ],
+      "props": [
+        {
+          "name": "clock",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Stay or fail?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.106,
+          "who": "boss",
+          "pose": "explain",
+          "expression": "determined"
+        },
+        {
+          "at": 4.301,
+          "who": "ryan",
+          "pose": "cross",
+          "expression": "worried",
+          "emote": "sweat"
+        }
+      ],
+      "text": "\"Either you stay late every day, or you're not serious about this job.\" Ryan sits right back down.",
+      "sfx": [
+        {
+          "name": "thud",
+          "at": 4.301
+        }
+      ]
+    },
+    {
+      "id": "beat-4",
+      "start": 14.033,
+      "end": 20.6,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.06,
+          1.015
+        ],
+        "focus": {
+          "x": 0.5,
+          "y": 0.61
+        }
+      },
+      "characters": [
+        {
+          "who": "ryan",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "think",
+          "expression": "worried",
+          "facing": "right"
+        },
+        {
+          "who": "boss",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "laptop",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Last one out",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 3.654,
+          "who": "boss",
+          "pose": "think",
+          "expression": "confused",
+          "emote": "question"
+        },
+        {
+          "at": 3.654,
+          "who": "ryan",
+          "pose": "facepalm",
+          "expression": "sleepy",
+          "emote": "zzz"
+        }
+      ],
+      "text": "Two hours later, he's still there. He's changed the font on the report three times. The first version was fine.",
+      "sfx": [
+        {
+          "name": "tick",
+          "at": 3.654
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "start": 20.6,
+      "end": 26.133,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "burst"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "texts": [
+        {
+          "text": "False Dilemma",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.335,
+          "size": 69,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.5,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "explain",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "actions": [
+        {
+          "at": 2.38,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "determined"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        }
+      ],
+      "text": "That's a false dilemma. Somebody hands you two choices and quietly leaves out other possibilities."
+    },
+    {
+      "id": "beat-6",
+      "start": 26.133,
+      "end": 33,
+      "layout": "story",
+      "speaker": "host",
+      "bg": "indigo",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "question",
+          "x": 0.48,
+          "y": 0.416,
+          "size": 0.27,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Two choices?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.281,
+          "size": 54,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 2.724,
+          "who": "host",
+          "pose": "shrug",
+          "expression": "confused"
+        },
+        {
+          "at": 5.001,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "Ryan wants to prove himself. Once the choice sounds like staying late or being a bad employee, who's going to reach for that bag?"
+    },
+    {
+      "id": "beat-7",
+      "start": 33,
+      "end": 41.667,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "clipboard",
+          "x": 0.48,
+          "y": 0.416,
+          "size": 0.27,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Work complete",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.281,
+          "size": 54,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 3.013,
+          "who": "host",
+          "pose": "shrug",
+          "expression": "confused"
+        },
+        {
+          "at": 5.59,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "But picture someone who finishes every assignment on time, helps a teammate, and leaves at five. Where does that person fit in the manager's two boxes?"
+    },
+    {
+      "id": "beat-8",
+      "start": 41.667,
+      "end": 50.833,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "ryan",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "explain",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "who": "boss",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "check",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Another option",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 2.596,
+          "who": "ryan",
+          "pose": "wave",
+          "expression": "happy"
+        },
+        {
+          "at": 6.305,
+          "who": "boss",
+          "pose": "celebrate",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "Some nights there really is a deadline. Ryan can ask, \"What's still due tonight?\" If there's a task, they can talk about it. If there isn't, his work is done."
+    },
+    {
+      "id": "shield",
+      "start": 50.833,
+      "end": 54.437,
+      "layout": "story",
+      "speaker": "none",
+      "bg": "teal",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "ryan",
+          "x": 0.5,
+          "y": 0.881,
+          "size": 0.41,
+          "pose": "think",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "shield",
+          "x": 0.48,
+          "y": 0.232,
+          "size": 0.275,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "YOUR SHIELD",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.106,
+          "size": 50,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Are these really the",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.42339583333333336,
+          "size": 55,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "only two choices?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.47860416666666666,
+          "size": 55,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "ding"
+        }
+      ],
+      "text": "Here's your shield question. Are these really the only two choices?"
+    },
+    {
+      "id": "quiz-0",
+      "start": 54.437,
+      "end": 57.373,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "schoolyard"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "lina",
+          "x": 0.27,
+          "y": 0.881,
+          "size": 0.415,
+          "pose": "explain",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "who": "noah",
+          "x": 0.72,
+          "y": 0.881,
+          "size": 0.415,
+          "pose": "think",
+          "expression": "confused",
+          "facing": "left"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Your turn!",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.285,
+          "size": 56,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "book",
+          "x": 0.48,
+          "y": 0.413,
+          "size": 0.25,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.421,
+          "who": "noah",
+          "pose": "shrug",
+          "expression": "surprised",
+          "emote": "question"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "ding",
+          "at": 0
+        }
+      ],
+      "text": "Your turn. A student is choosing a major. Someone says,"
+    },
+    {
+      "id": "quiz-1",
+      "start": 57.373,
+      "end": 60.5,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "schoolyard"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "lina",
+          "x": 0.27,
+          "y": 0.881,
+          "size": 0.415,
+          "pose": "shrug",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "who": "noah",
+          "x": 0.72,
+          "y": 0.881,
+          "size": 0.415,
+          "pose": "think",
+          "expression": "confused",
+          "facing": "left"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Medicine or nothing",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.285,
+          "size": 56,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "book",
+          "x": 0.48,
+          "y": 0.413,
+          "size": 0.25,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.574,
+          "who": "noah",
+          "pose": "shrug",
+          "expression": "surprised",
+          "emote": "question"
+        }
+      ],
+      "sfx": [],
+      "text": "\"Either you study medicine, or you'll end up with nothing.\""
+    },
+    {
+      "id": "answer",
+      "start": 60.5,
+      "end": 63.02,
+      "layout": "story",
+      "speaker": "host",
+      "bg": "yellow",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.48,
+          "y": 0.881,
+          "size": 0.5,
+          "pose": "point_down",
+          "expression": "excited",
+          "facing": "right"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Where’s the fallacy?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.283,
+          "size": 59,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Write it in the comments",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.35,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "arrow_down",
+          "x": 0.48,
+          "y": 0.435,
+          "size": 0.17,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "pop"
+        }
+      ],
+      "text": "Where's the fallacy? Write it in the comments."
+    }
+  ],
+  "inputsHash": "835a1c339641",
+  "captionsByFormat": {
+    "youtube": false,
+    "shorts": true,
+    "square": true
+  },
+  "endHold": 2,
+  "transitionDuration": 0.21
+}

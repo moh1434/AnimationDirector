@@ -1,0 +1,42 @@
+{
+  "n": 10,
+  "name": "10-the-guilt-trip",
+  "title": "The Guilt Trip",
+  "lead": "noah",
+  "friend": "ryan",
+  "labels": [
+    "Homework due",
+    "Remember last term?",
+    "Photo sent",
+    "A real favor",
+    "What would help?",
+    "Solve one together",
+    "Unpaid overtime"
+  ],
+  "shield": "Take away the guilt: is there still a reason?",
+  "school": true,
+  "stages": [
+    "Hook",
+    "Scene",
+    "Scene",
+    "Scene",
+    "Naming",
+    "Explanation",
+    "Explanation",
+    "Explanation",
+    "Shield",
+    "Quiz"
+  ],
+  "lines": [
+    "After everything I did for you?",
+    "Noah's about to turn in his homework. Ryan leans over. \"Please, let me copy it. My dad's gonna be so mad.\"",
+    "Noah hesitates. Ryan adds, \"Remember last term? Who stayed up helping you with that essay?\" Noah remembers. It was almost midnight.",
+    "He feels awful. He takes a picture of the page and sends it. Ryan copies every answer. Even the one Noah crossed out.",
+    "That's a guilt trip. Here, feeling sorry for Ryan and owing him a favor are supposed to settle whether he should copy the work.",
+    "And Noah really is grateful. Remember what Ryan did for him? He sat there asking questions until Noah figured out what he wanted to say.",
+    "If Noah had handed in Ryan's essay, would that have been the same favor? There's a difference between helping somebody learn and handing over the answers.",
+    "Noah can care about his friend and still say, \"I know you're stressed. I'll stay with you. Let's work through the first one together.\"",
+    "Here's your shield question. Take away the guilt: is there still a reason?",
+    "Your turn. A manager asks you to stay late without pay. \"After everything I've done for you, you won't give me one evening?\" Where's the fallacy? Write it in the comments."
+  ]
+}

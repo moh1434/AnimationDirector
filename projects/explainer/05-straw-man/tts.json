@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Who just canceled fun?"
+    },
+    {
+      "who": "wendy",
+      "text": "Lina has her shoes on. She's ready to go out. Then she sees tomorrow's quiz on the calendar."
+    },
+    {
+      "who": "wendy",
+      "text": "She texts Noah, \"Maybe we study first and go out after?\" Noah writes back, \"So you think we should never have fun?\""
+    },
+    {
+      "who": "wendy",
+      "text": "The group chat fills up with sad faces. Lina types, \"Forget it.\" They go out, and the books stay shut."
+    },
+    {
+      "who": "wendy",
+      "text": "That's a straw man. You change someone's idea into one that's easier to knock down, then argue against the new version."
+    },
+    {
+      "who": "wendy",
+      "text": "Look at the two words doing all that work. Lina said first. Noah heard never. Which one would you rather argue against?"
+    },
+    {
+      "who": "wendy",
+      "text": "Nobody wants to defend a lifetime without fun. And while Lina's busy proving she's a fun person, her actual idea disappears."
+    },
+    {
+      "who": "wendy",
+      "text": "Maybe Noah really did misunderstand. Give him a chance to check. \"I want to go too. Could we meet at seven instead of six?\""
+    },
+    {
+      "who": "wendy",
+      "text": "Here's your shield question. Is this what they actually said?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. Two roommates are working out their budget. \"Let's order delivery less this month.\" \"So you want us to starve?\" Where's the fallacy? Write it in the comments."
+    }
+  ]
+}

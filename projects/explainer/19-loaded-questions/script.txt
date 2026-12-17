@@ -1,0 +1,11 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.31 | 1.31 | Was it the toast?
+1.84 | 9.40 | On her lunch break, Lina sees a headline. "Why is your breakfast secretly making you tired?" She starts going through everything she ate.
+9.58 | 16.04 | Maybe it was the toast. Maybe it was the eggs. She opens the article and starts planning a different breakfast for tomorrow.
+16.27 | 22.83 | Sara looks over. "Hang on. Were you even tired this morning?" Lina thinks about it. Actually, she felt great.
+23.39 | 29.98 | That's a loaded question. There's an assumption tucked inside it, and answering the question can make it sound like you've agreed.
+30.22 | 38.20 | Try answering with toast. Try answering with eggs. Either way, you've accepted that breakfast made Lina tired. Where did the headline show that?
+38.62 | 43.88 | It didn't. The word why sent her looking for an explanation before she knew there was anything to explain.
+44.47 | 53.15 | If Lina really had noticed a pattern, asking why would make sense. Start one step earlier. "Do I feel tired after breakfast? When? What else was going on?"
+53.43 | 57.32 | Here's your shield question. What does this question assume before I answer?
+58.42 | 69.37 | Your turn. In the hallway, someone asks a student, "Have you stopped copying homework?" Try saying yes. Now try saying no. Where's the fallacy? Write it in the comments.

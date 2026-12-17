@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Ten people. Before midnight."
+    },
+    {
+      "who": "wendy",
+      "text": "Lina's brushing her teeth when a message lands in the class chat. \"Send this to ten people or something bad will happen tonight.\""
+    },
+    {
+      "who": "wendy",
+      "text": "She rolls her eyes. Then she remembers her little brother has a big game tomorrow. What if something happens to him?"
+    },
+    {
+      "who": "wendy",
+      "text": "She forwards it. And now ten other people are standing in their bathrooms wondering who to send it to."
+    },
+    {
+      "who": "wendy",
+      "text": "That's a fear tactic. Somebody gives you a scary outcome and counts on the fear to do the convincing."
+    },
+    {
+      "who": "wendy",
+      "text": "Lina doesn't even believe the message. She's thinking, \"It only takes a second. Why risk it?\" That's enough to keep the chain moving."
+    },
+    {
+      "who": "wendy",
+      "text": "Try finding the first person who actually knows anything. Sara got it from her cousin. Her cousin got it from a friend. Nobody can explain how forwarding a text would protect anyone."
+    },
+    {
+      "who": "wendy",
+      "text": "Some warnings are real. If the school says practice is canceled because of a storm, there's a source you can check and a reason that makes sense."
+    },
+    {
+      "who": "wendy",
+      "text": "Here's your shield question. What happens if I wait and check first?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. A text says, \"Your bank account will close in twenty-four hours. Click here now.\" Where's the fallacy? Write it in the comments."
+    }
+  ]
+}

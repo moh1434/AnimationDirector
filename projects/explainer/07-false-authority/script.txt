@@ -1,0 +1,11 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.53 | 1.58 | Would you buy it now?
+2.05 | 7.76 | It's finals week. Sara's reading the same page for the fourth time. She opens her phone for a break.
+7.76 | 15.80 | A doctor in a white coat holds up a little bottle. "Want to focus for hours? Order my study supplement." Sara taps buy.
+16.09 | 22.87 | Then Lina sends her another video from the same account. It's a really good explanation of how to floss. The doctor's a dentist.
+23.38 | 28.52 | That's false authority. We take somebody's expertise in one field as proof of a claim in another.
+28.81 | 36.02 | Watch what happened when you heard the word dentist. The bottle stayed exactly the same. Did the promise suddenly feel a little less convincing?
+36.25 | 43.73 | We lean on experts because we can't study everything ourselves. Sara would happily ask this one about her teeth. That's perfectly reasonable.
+44.20 | 52.86 | And a dentist could have good evidence about focus. So where's the study? Who tried the supplement? How did they measure the difference? The ad never says.
+52.86 | 57.05 | Here's your shield question. Is this their field, and do they give a reason?
+57.40 | 65.26 | Your turn. A famous football player says, "I know how to win. That's why I use this trading app." Where's the fallacy? Write it in the comments.

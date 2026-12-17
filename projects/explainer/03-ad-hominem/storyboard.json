@@ -1,0 +1,1472 @@
+{
+  "version": 1,
+  "title": "Ad Hominem",
+  "language": "en",
+  "fps": 30,
+  "duration": 94.06,
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    },
+    "lina": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "bean",
+        "eyes": "flick",
+        "hair": "wavy",
+        "hairColor": "#3b2a24",
+        "skin": "#ffffff",
+        "outfit": "hoodieskirt",
+        "shirt": "#5bc0be",
+        "pants": "#3b4a6b",
+        "shoes": "#f4f1ea",
+        "sneakers": true,
+        "blush": true
+      }
+    },
+    "noah": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "square",
+        "eyes": "big",
+        "hair": "shaggy",
+        "hairColor": "#2b2630",
+        "skin": "#ffffff",
+        "outfit": "hoodie",
+        "shirt": "#f08a4b",
+        "pants": "#41557a",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "sara": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "egg",
+        "eyes": "iris",
+        "irisColor": "#6b4a2b",
+        "hair": "highponytail",
+        "hairColor": "#1f1a1c",
+        "skin": "#ffffff",
+        "outfit": "cardiganskirt",
+        "shirt": "#6fb07f",
+        "pants": "#3d3f5c",
+        "shoes": "#4a3b33",
+        "blush": true
+      }
+    },
+    "ryan": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "round",
+        "eyes": "flick",
+        "hair": "quiff",
+        "hairColor": "#8a5a2b",
+        "skin": "#ffffff",
+        "outfit": "ziphoodie",
+        "shirt": "#d95f4f",
+        "pants": "#2f3b52",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "prankster": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "wide",
+        "eyes": "big",
+        "hair": "spiky",
+        "hairColor": "#d9a441",
+        "hat": "cap",
+        "skin": "#ffffff",
+        "outfit": "striped",
+        "shirt": "#7bc96f",
+        "pants": "#3d4a5c",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "newhire": {
+      "preset": "student",
+      "look": {
+        "build": "adult",
+        "head": "egg",
+        "eyes": "big",
+        "hair": "side",
+        "hairColor": "#3a2a20",
+        "skin": "#ffffff",
+        "outfit": "shirt",
+        "shirt": "#9fd3c7",
+        "pants": "#3d4a5c",
+        "accessory": "tie",
+        "shoes": "#4a3b33"
+      }
+    },
+    "coworker": {
+      "preset": "boss"
+    }
+  },
+  "directedBy": "claude",
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 4.54,
+      "layout": "host_talk",
+      "bg": "lilac",
+      "speaker": "host",
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "host",
+          "pose": "explain",
+          "expression": "smug"
+        }
+      ],
+      "texts": [
+        {
+          "text": "She was right.",
+          "style": "title",
+          "at": 0,
+          "out": 4.3,
+          "y": 0.16,
+          "sfx": false
+        },
+        {
+          "text": "They laughed anyway.",
+          "style": "title",
+          "at": "@They",
+          "out": 4.3,
+          "y": 0.31,
+          "color": "#ffc83d"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@They",
+          "who": "host",
+          "pose": "shrug",
+          "expression": "sad"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.06
+        ]
+      },
+      "text": "She was right. They laughed anyway. Because of an old grade."
+    },
+    {
+      "id": "classroom",
+      "start": 4.54,
+      "end": 9.39,
+      "layout": "story",
+      "bg": {
+        "type": "classroom"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "sara",
+          "x": 0.14,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "right",
+          "pose": "wave",
+          "expression": "happy"
+        },
+        {
+          "who": "lina",
+          "x": 0.62,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "happy"
+        },
+        {
+          "who": "noah",
+          "x": 0.86,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "neutral"
+        },
+        {
+          "who": "ryan",
+          "x": 0.38,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        {
+          "name": "project-slide",
+          "at": 0,
+          "x": 0.5,
+          "y": 0.37,
+          "size": 0.6,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@Her",
+          "who": "sara",
+          "pose": "idle"
+        },
+        {
+          "at": "@checking",
+          "who": "sara",
+          "pose": "think",
+          "expression": "thinking"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.05
+        ]
+      },
+      "transition": "fade",
+      "text": "Meet Sara. Her group project is due tomorrow, and the group is checking the last slide."
+    },
+    {
+      "id": "spots",
+      "start": 9.39,
+      "end": 15.95,
+      "layout": "story",
+      "bg": {
+        "type": "classroom"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "sara",
+          "x": 0.14,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "right",
+          "pose": "think",
+          "expression": "thinking"
+        },
+        {
+          "who": "lina",
+          "x": 0.62,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "neutral"
+        },
+        {
+          "who": "noah",
+          "x": 0.86,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "neutral"
+        },
+        {
+          "who": "ryan",
+          "x": 0.38,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "neutral"
+        }
+      ],
+      "props": [
+        {
+          "name": "project-slide",
+          "at": 0,
+          "x": 0.5,
+          "y": 0.37,
+          "size": 0.6,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "36, not 32!",
+          "style": "label",
+          "at": "@thirty-six",
+          "x": 0.5,
+          "y": 0.53,
+          "color": "#3ddc97"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@Wait",
+          "who": "sara",
+          "pose": "point_up",
+          "expression": "surprised",
+          "emote": "exclaim"
+        },
+        {
+          "at": "@Twelve",
+          "who": "sara",
+          "pose": "explain",
+          "expression": "determined"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.05
+        ]
+      },
+      "transition": "fade",
+      "text": "Sara spots something. \"Wait, this total is wrong. Twelve times three is thirty-six, not thirty-two.\""
+    },
+    {
+      "id": "ryan",
+      "start": 15.95,
+      "end": 20.12,
+      "layout": "story",
+      "bg": {
+        "type": "classroom"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "sara",
+          "x": 0.14,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "right",
+          "pose": "explain",
+          "expression": "determined"
+        },
+        {
+          "who": "lina",
+          "x": 0.62,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "neutral"
+        },
+        {
+          "who": "noah",
+          "x": 0.86,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "neutral"
+        },
+        {
+          "who": "ryan",
+          "x": 0.38,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "neutral"
+        }
+      ],
+      "props": [
+        {
+          "name": "project-slide",
+          "at": 0,
+          "x": 0.5,
+          "y": 0.37,
+          "size": 0.6,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@laughs",
+          "who": "ryan",
+          "expression": "laughing"
+        },
+        {
+          "at": "@You",
+          "who": "ryan",
+          "pose": "point",
+          "expression": "smug"
+        },
+        {
+          "at": "@What",
+          "who": "sara",
+          "pose": "idle",
+          "expression": "surprised"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.05
+        ],
+        "punch": [
+          "@You"
+        ]
+      },
+      "transition": "fade",
+      "text": "Ryan laughs. \"You failed math last year. What do you know?\""
+    },
+    {
+      "id": "laughs",
+      "start": 20.12,
+      "end": 24.89,
+      "layout": "story",
+      "bg": {
+        "type": "classroom"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "sara",
+          "x": 0.14,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "right",
+          "pose": "idle",
+          "expression": "surprised"
+        },
+        {
+          "who": "lina",
+          "x": 0.62,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "neutral"
+        },
+        {
+          "who": "noah",
+          "x": 0.86,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "neutral"
+        },
+        {
+          "who": "ryan",
+          "x": 0.38,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "point",
+          "expression": "laughing"
+        }
+      ],
+      "props": [
+        {
+          "name": "project-slide",
+          "at": 0,
+          "x": 0.5,
+          "y": 0.37,
+          "size": 0.6,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@laughs",
+          "who": "lina",
+          "expression": "laughing"
+        },
+        {
+          "at": "@laughs",
+          "who": "noah",
+          "expression": "laughing"
+        },
+        {
+          "at": "@Sara",
+          "who": "sara",
+          "expression": "sad"
+        },
+        {
+          "at": "@stays",
+          "who": "ryan",
+          "pose": "idle",
+          "expression": "happy"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.05
+        ]
+      },
+      "transition": "fade",
+      "text": "The group laughs too. Sara goes quiet. And the thirty-two stays on the slide."
+    },
+    {
+      "id": "week-later",
+      "start": 24.89,
+      "end": 29.12,
+      "layout": "hero",
+      "bg": "paper",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "ryan",
+          "pose": "idle",
+          "expression": "happy",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "graded-slide",
+          "at": "@project",
+          "enter": "slide-up",
+          "x": 0.62,
+          "y": 0.5,
+          "size": 0.45
+        }
+      ],
+      "texts": [
+        {
+          "text": "A week later…",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.25
+        }
+      ],
+      "actions": [
+        {
+          "at": "@Points",
+          "who": "ryan",
+          "expression": "shocked",
+          "emote": "sweat"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "@Points",
+          "name": "thud"
+        }
+      ],
+      "transition": "fade",
+      "text": "A week later, the project comes back. Points off. For that total."
+    },
+    {
+      "id": "name",
+      "start": 29.12,
+      "end": 33.2,
+      "layout": "title",
+      "bg": {
+        "type": "burst"
+      },
+      "speaker": "none",
+      "transition": "fade",
+      "title": "Ad hominem",
+      "subtitle": "Latin for \"to the person\"",
+      "text": "This is called ad hominem. It's Latin for \"to the person.\""
+    },
+    {
+      "id": "means",
+      "start": 33.2,
+      "end": 37.32,
+      "layout": "hero",
+      "bg": "lilac",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "explain",
+          "expression": "determined",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "person_icon",
+          "at": 0,
+          "enter": "pop"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Attacking the person",
+          "style": "label",
+          "at": "@attacking",
+          "x": 0.62,
+          "y": 0.64,
+          "color": "#ff6b6b"
+        },
+        {
+          "text": "instead of the point",
+          "style": "label",
+          "at": "@instead",
+          "x": 0.62,
+          "y": 0.7
+        }
+      ],
+      "actions": [
+        {
+          "at": "@attacking",
+          "who": "host",
+          "pose": "point"
+        }
+      ],
+      "transition": "fade",
+      "text": "It means attacking the person who makes a point, instead of the point itself."
+    },
+    {
+      "id": "test",
+      "start": 37.32,
+      "end": 41.89,
+      "layout": "hero",
+      "bg": "lilac",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "think",
+          "expression": "thinking",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "magnifier",
+          "at": 0,
+          "enter": "pop"
+        }
+      ],
+      "texts": [
+        {
+          "text": "If the reason is true,",
+          "style": "label",
+          "at": "@Does",
+          "x": 0.64,
+          "y": 0.6
+        },
+        {
+          "text": "is the claim more likely?",
+          "style": "label",
+          "at": "@Does",
+          "x": 0.64,
+          "y": 0.66
+        }
+      ],
+      "actions": [
+        {
+          "at": "@Does",
+          "who": "host",
+          "pose": "point_up",
+          "expression": "determined"
+        }
+      ],
+      "transition": "fade",
+      "text": "Remember the test from last time? Does this reason make the claim more likely?"
+    },
+    {
+      "id": "claim",
+      "start": 41.89,
+      "end": 46.26,
+      "layout": "hero",
+      "bg": "sky",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "ryan",
+          "pose": "shrug",
+          "expression": "smug",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "speech",
+          "at": 0,
+          "enter": "pop"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Claim: Sara's wrong",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.38
+        },
+        {
+          "text": "Reason: she failed math",
+          "style": "label",
+          "at": "@Sara's",
+          "x": 0.62,
+          "y": 0.45,
+          "color": "#ff6b6b"
+        },
+        {
+          "text": "About Sara, not the slide",
+          "style": "label",
+          "at": "@claim",
+          "x": 0.62,
+          "y": 0.58
+        }
+      ],
+      "actions": [
+        {
+          "at": "@claim",
+          "who": "ryan",
+          "expression": "confused"
+        }
+      ],
+      "transition": "fade",
+      "text": "Sara's old grade is about Sara. The claim was about the slide."
+    },
+    {
+      "id": "why",
+      "start": 46.26,
+      "end": 51.46,
+      "layout": "hero",
+      "bg": "peach",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "think",
+          "expression": "thinking",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "clock",
+          "at": "@Because",
+          "enter": "pop"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Judge a person: fast",
+          "style": "label",
+          "at": "@judging",
+          "x": 0.64,
+          "y": 0.6,
+          "color": "#ffc83d"
+        },
+        {
+          "text": "Check an idea: slower",
+          "style": "label",
+          "at": "@checking",
+          "x": 0.64,
+          "y": 0.66
+        }
+      ],
+      "actions": [
+        {
+          "at": "@Because",
+          "who": "host",
+          "pose": "explain",
+          "expression": "happy"
+        }
+      ],
+      "transition": "fade",
+      "text": "So why does it work on us? Because judging a person is faster than checking an idea."
+    },
+    {
+      "id": "losing-side",
+      "start": 51.46,
+      "end": 55.32,
+      "layout": "story",
+      "bg": {
+        "type": "classroom"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "sara",
+          "x": 0.14,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "right",
+          "pose": "idle",
+          "expression": "sad"
+        },
+        {
+          "who": "lina",
+          "x": 0.62,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "laughing"
+        },
+        {
+          "who": "noah",
+          "x": 0.86,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "laughing"
+        },
+        {
+          "who": "ryan",
+          "x": 0.38,
+          "y": 0.9,
+          "size": 0.44,
+          "facing": "left",
+          "pose": "point",
+          "expression": "laughing"
+        }
+      ],
+      "props": [
+        {
+          "name": "project-slide",
+          "at": 0,
+          "x": 0.5,
+          "y": 0.37,
+          "size": 0.6,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@nobody",
+          "who": "noah",
+          "expression": "worried"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1.05,
+          1
+        ]
+      },
+      "transition": "fade",
+      "text": "And when the group laughs, nobody wants to be on the losing side."
+    },
+    {
+      "id": "bad-grade",
+      "start": 55.32,
+      "end": 59.59,
+      "layout": "hero",
+      "bg": "lilac",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "shrug",
+          "expression": "neutral",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "cross",
+          "at": "@twelve",
+          "enter": "pop"
+        }
+      ],
+      "texts": [
+        {
+          "text": "A bad grade last year",
+          "style": "label",
+          "at": "@bad",
+          "x": 0.62,
+          "y": 0.6
+        },
+        {
+          "text": "doesn't change 12 × 3",
+          "style": "label",
+          "at": "@twelve",
+          "x": 0.62,
+          "y": 0.66,
+          "color": "#ff6b6b"
+        }
+      ],
+      "transition": "fade",
+      "text": "But a bad grade last year doesn't make twelve times three equal thirty-two."
+    },
+    {
+      "id": "check-it",
+      "start": 59.59,
+      "end": 62.22,
+      "layout": "hero",
+      "bg": "mint",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "celebrate",
+          "expression": "excited",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "check",
+          "at": 0,
+          "enter": "pop"
+        }
+      ],
+      "texts": [
+        {
+          "text": "12 × 3 = 36",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.6,
+          "color": "#3ddc97"
+        },
+        {
+          "text": "2 seconds to check",
+          "style": "label",
+          "at": "@two",
+          "x": 0.62,
+          "y": 0.66
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "ding"
+        }
+      ],
+      "transition": "fade",
+      "text": "Anyone could check it in two seconds."
+    },
+    {
+      "id": "record",
+      "start": 62.22,
+      "end": 66.92,
+      "layout": "hero",
+      "bg": "sky",
+      "speaker": "host",
+      "transition": "fade",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "explain",
+          "expression": "thinking",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "clipboard",
+          "at": "@record",
+          "enter": "pop"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Their record matters",
+          "style": "label",
+          "at": "@record",
+          "x": 0.62,
+          "y": 0.6
+        },
+        {
+          "text": "when you must",
+          "style": "label",
+          "at": "@take",
+          "x": 0.62,
+          "y": 0.66,
+          "color": "#ffc83d"
+        },
+        {
+          "text": "take their word",
+          "style": "label",
+          "at": "@take",
+          "x": 0.62,
+          "y": 0.72,
+          "color": "#ffc83d"
+        }
+      ],
+      "text": "Now, sometimes a person's record does matter: when you have to take their word for it."
+    },
+    {
+      "id": "prank",
+      "start": 66.92,
+      "end": 72.49,
+      "layout": "hero",
+      "bg": "yellow",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "prankster",
+          "pose": "cheer",
+          "expression": "laughing",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "speech",
+          "at": "@teacher",
+          "enter": "pop"
+        },
+        {
+          "name": "magnifier",
+          "at": "@fair",
+          "x": 0.86,
+          "y": 0.76,
+          "size": 0.1
+        }
+      ],
+      "texts": [
+        {
+          "text": "Pranked the group before",
+          "style": "label",
+          "at": "@pranked",
+          "x": 0.66,
+          "y": 0.62,
+          "color": "#ff6b6b"
+        },
+        {
+          "text": "\"The teacher moved",
+          "style": "label",
+          "at": "@teacher",
+          "x": 0.62,
+          "y": 0.38
+        },
+        {
+          "text": "the deadline!\"",
+          "style": "label",
+          "at": "@teacher",
+          "x": 0.62,
+          "y": 0.45
+        },
+        {
+          "text": "Fair to double-check",
+          "style": "label",
+          "at": "@fair",
+          "x": 0.66,
+          "y": 0.68,
+          "color": "#3ddc97"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@pranked",
+          "who": "prankster",
+          "emote": "sparkle"
+        },
+        {
+          "at": "@teacher",
+          "who": "prankster",
+          "pose": "explain",
+          "expression": "smug"
+        }
+      ],
+      "transition": "fade",
+      "text": "If someone who's pranked the group before says, \"The teacher moved the deadline,\" it's fair to double-check."
+    },
+    {
+      "id": "check-point",
+      "start": 72.49,
+      "end": 76.29,
+      "layout": "hero",
+      "bg": "mint",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "point",
+          "expression": "determined",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "check",
+          "at": "@check",
+          "enter": "pop"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Can check it?",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.62
+        },
+        {
+          "text": "Check the point,",
+          "style": "label",
+          "at": "@point",
+          "x": 0.62,
+          "y": 0.68,
+          "color": "#3ddc97"
+        },
+        {
+          "text": "not the person.",
+          "style": "label",
+          "at": "@not",
+          "x": 0.62,
+          "y": 0.74
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "punch": [
+          "@not"
+        ]
+      },
+      "transition": "fade",
+      "text": "But when the point can be checked, check the point, not the person."
+    },
+    {
+      "id": "shield",
+      "start": 76.29,
+      "end": 81.3,
+      "layout": "hero",
+      "bg": "teal",
+      "speaker": "none",
+      "transition": "fade",
+      "props": [
+        {
+          "name": "shield",
+          "at": 0,
+          "color": "#3b8df0"
+        }
+      ],
+      "characters": [
+        {
+          "who": "ryan",
+          "pose": "think",
+          "expression": "thinking",
+          "x": 0.87,
+          "size": 0.36
+        }
+      ],
+      "texts": [
+        {
+          "text": "If someone I like",
+          "style": "label",
+          "at": "@if",
+          "x": 0.44,
+          "y": 0.66
+        },
+        {
+          "text": "said this,",
+          "style": "label",
+          "at": "@if",
+          "x": 0.44,
+          "y": 0.71
+        },
+        {
+          "text": "would I accept it?",
+          "style": "label",
+          "at": "@if",
+          "x": 0.44,
+          "y": 0.76
+        }
+      ],
+      "actions": [
+        {
+          "at": "@accept",
+          "who": "ryan",
+          "expression": "worried",
+          "emote": "sweat"
+        }
+      ],
+      "text": "So here's your shield question: if someone I like said this, would I accept it?"
+    },
+    {
+      "id": "your-turn",
+      "start": 81.3,
+      "end": 84.1,
+      "layout": "host_talk",
+      "bg": {
+        "type": "burst"
+      },
+      "speaker": "host",
+      "hideCaptions": true,
+      "transition": "fade",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "point",
+          "expression": "excited"
+        }
+      ],
+      "texts": [
+        {
+          "text": "QUIZ TIME",
+          "style": "label",
+          "at": 0,
+          "out": 2.15,
+          "y": 0.11
+        },
+        {
+          "text": "Your turn!",
+          "style": "big",
+          "at": 0,
+          "out": 2.15,
+          "y": 0.27
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "ding"
+        },
+        {
+          "at": "@Your",
+          "name": "boing"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "punch": [
+          "@Your"
+        ]
+      },
+      "text": "Your turn."
+    },
+    {
+      "id": "office-hire",
+      "start": 84.1,
+      "end": 88.67,
+      "layout": "story",
+      "bg": {
+        "type": "office"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "newhire",
+          "x": 0.3,
+          "y": 0.885,
+          "size": 0.4,
+          "facing": "right",
+          "pose": "idle",
+          "expression": "happy"
+        },
+        {
+          "who": "coworker",
+          "x": 0.72,
+          "y": 0.885,
+          "size": 0.4,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "neutral"
+        }
+      ],
+      "texts": [
+        {
+          "text": "A faster way?",
+          "style": "label",
+          "at": "@faster",
+          "x": 0.32,
+          "y": 0.55
+        }
+      ],
+      "actions": [
+        {
+          "at": "@suggests",
+          "who": "newhire",
+          "pose": "hold_up",
+          "holding": "clipboard",
+          "expression": "excited",
+          "emote": "idea"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.05
+        ]
+      },
+      "transition": "fade",
+      "text": "At a new job, the new hire suggests a faster way to do the reports."
+    },
+    {
+      "id": "office-coworker",
+      "start": 88.67,
+      "end": 91.49,
+      "layout": "story",
+      "bg": {
+        "type": "office"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "newhire",
+          "x": 0.3,
+          "y": 0.885,
+          "size": 0.4,
+          "facing": "right",
+          "pose": "hold_up",
+          "holding": "clipboard",
+          "expression": "excited"
+        },
+        {
+          "who": "coworker",
+          "x": 0.72,
+          "y": 0.885,
+          "size": 0.4,
+          "facing": "left",
+          "pose": "cross",
+          "expression": "smug"
+        }
+      ],
+      "texts": [
+        {
+          "text": "\"You've been here",
+          "style": "label",
+          "at": "@You've",
+          "x": 0.62,
+          "y": 0.25
+        },
+        {
+          "text": "two weeks.\"",
+          "style": "label",
+          "at": "@You've",
+          "x": 0.62,
+          "y": 0.3
+        }
+      ],
+      "actions": [
+        {
+          "at": "@You've",
+          "who": "newhire",
+          "pose": "idle",
+          "expression": "sad"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.05
+        ]
+      },
+      "transition": "fade",
+      "text": "A coworker says: \"You've been here two weeks.\""
+    },
+    {
+      "id": "answer",
+      "start": 91.49,
+      "end": 94.06,
+      "layout": "hero",
+      "bg": "yellow",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "point",
+          "expression": "excited",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "speech",
+          "at": 0,
+          "enter": "pop",
+          "x": 0.62,
+          "y": 0.48,
+          "size": 0.5
+        },
+        {
+          "name": "arrow_down",
+          "at": "@Write",
+          "motion": "bounce",
+          "x": 0.7,
+          "y": 0.74,
+          "size": 0.08
+        }
+      ],
+      "texts": [
+        {
+          "text": "\"You've been here",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.25,
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "two weeks.\"",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.3,
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Where's the fallacy?",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.47
+        },
+        {
+          "text": "Write it in the comments",
+          "style": "label",
+          "at": "@Write",
+          "x": 0.62,
+          "y": 0.65,
+          "color": "#ffc83d"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "@Write",
+          "name": "pop"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "punch": [
+          "@Write"
+        ]
+      },
+      "transition": "fade",
+      "text": "Where's the fallacy? Write it in the comments."
+    }
+  ],
+  "inputsHash": "570f8c116b0f",
+  "captionsByFormat": {
+    "youtube": false,
+    "shorts": true,
+    "square": true
+  },
+  "endHold": 2,
+  "transitionDuration": 0.6
+}

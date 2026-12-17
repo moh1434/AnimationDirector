@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Did her savings just triple?"
+    },
+    {
+      "who": "wendy",
+      "text": "Layla opens a savings app on her lunch break. The line starts near the floor and shoots all the way to the ceiling."
+    },
+    {
+      "who": "wendy",
+      "text": "She sends Noah a screenshot. \"Look at that jump!\" He zooms in on the tiny numbers running up the side."
+    },
+    {
+      "who": "wendy",
+      "text": "The bottom of the chart is ninety-nine dollars. Her balance went from a hundred dollars to a hundred and three."
+    },
+    {
+      "who": "wendy",
+      "text": "That's a misleading chart. The numbers can be accurate while the picture gives you a very different sense of their size."
+    },
+    {
+      "who": "wendy",
+      "text": "Your eyes see a huge climb before you've read a single number. Now draw those same two balances on a scale that starts at zero."
+    },
+    {
+      "who": "wendy",
+      "text": "See that little rise? It's the same three dollars. Three dollars out of a hundred is three percent. Nothing about her balance changed when we redrew the chart."
+    },
+    {
+      "who": "wendy",
+      "text": "Zooming in is useful when you want to see small changes. Just make sure you know how far you've zoomed in before you judge how big the change is."
+    },
+    {
+      "who": "wendy",
+      "text": "Here's your shield question. Out of how many, and compared with what?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. A poster says, \"Nine out of ten students prefer this pen.\" The survey went to ten friends at one lunch table. Where's the fallacy? Write it in the comments."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.30 | 2.21 | Nobody's going. Are you?
+2.48 | 9.83 | Ryan's packing for tomorrow's review session when his class chat starts buzzing. One friend drops out. Then another. Then five more.
+10.10 | 17.34 | Noah texts, "Everyone's skipping. Don't be the only one who shows up." Ryan pictures himself sitting in that big empty room.
+17.84 | 27.20 | He turns off his alarm. Next morning, the teacher works through three practice problems. On Friday, Ryan opens his test. Those problems look familiar to everyone who went.
+27.43 | 33.05 | That's the bandwagon fallacy. You decide something must be a good idea just because lots of other people are doing it.
+33.71 | 41.01 | Here's the funny part. Ryan thought everyone else knew something he didn't. What if every single one of them was waiting to see who else would go?
+41.01 | 46.45 | A crowd can give you a clue. If everyone says the session was canceled, sure, check the announcement.
+46.78 | 53.05 | But Ryan wanted to know if the review would help. One look at the teacher's practice sheet could tell him more than thirty votes in a chat.
+53.47 | 58.70 | Here's your shield question. If nobody else were doing it, would I still be convinced by the same reason?
+59.13 | 67.69 | Your turn. At work, somebody says, "Everyone here bought this phone on monthly payments. Don't be left behind." Where's the fallacy? Write it in the comments.

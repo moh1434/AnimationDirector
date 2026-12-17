@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "He spotted the fallacy. Then what?"
+    },
+    {
+      "who": "wendy",
+      "text": "At lunch, Layla says, \"Smoking's bad for you. Everyone at school says so.\" Ryan's been watching these videos. He's ready."
+    },
+    {
+      "who": "wendy",
+      "text": "\"That's bandwagon! So smoking's fine.\" He leans back like he's just won the entire season. Layla blinks."
+    },
+    {
+      "who": "wendy",
+      "text": "Hang on. Did anything about smoking change in the last ten seconds? All Ryan did was find a problem with Layla's reason."
+    },
+    {
+      "who": "wendy",
+      "text": "That's the fallacy fallacy. You spot a mistake in an argument and decide the conclusion must be false."
+    },
+    {
+      "who": "wendy",
+      "text": "Try it with something you can check right here. \"Three plus three is six because my backpack is blue.\" Terrible reason. How much is three plus three?"
+    },
+    {
+      "who": "wendy",
+      "text": "Still six. You can count it on your fingers. And the evidence about the harm smoking does comes from research, regardless of what the kids at lunch believe."
+    },
+    {
+      "who": "wendy",
+      "text": "Ryan could say, \"I don't think a vote settles it. What evidence do we have?\" That question works even when you really want to win."
+    },
+    {
+      "who": "wendy",
+      "text": "Here's your shield question. Is the conclusion still true for other reasons?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. At work, someone says, \"Your only reason is that the boss said so. So Friday must be the wrong deadline.\" The calendar says Friday. Where's the fallacy? Write it in the comments."
+    }
+  ]
+}

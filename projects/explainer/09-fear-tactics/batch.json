@@ -1,0 +1,42 @@
+{
+  "n": 9,
+  "name": "09-fear-tactics",
+  "title": "Fear Tactics",
+  "lead": "lina",
+  "friend": "sara",
+  "labels": [
+    "Class chat",
+    "Send to ten",
+    "Sent again",
+    "Just in case",
+    "Who sent it?",
+    "Check the source",
+    "Account closing"
+  ],
+  "shield": "What happens if I wait and check first?",
+  "school": true,
+  "stages": [
+    "Hook",
+    "Scene",
+    "Scene",
+    "Scene",
+    "Naming",
+    "Explanation",
+    "Explanation",
+    "Explanation",
+    "Shield",
+    "Quiz"
+  ],
+  "lines": [
+    "Ten people. Before midnight.",
+    "Lina's brushing her teeth when a message lands in the class chat. \"Send this to ten people or something bad will happen tonight.\"",
+    "She rolls her eyes. Then she remembers her little brother has a big game tomorrow. What if something happens to him?",
+    "She forwards it. And now ten other people are standing in their bathrooms wondering who to send it to.",
+    "That's a fear tactic. Somebody gives you a scary outcome and counts on the fear to do the convincing.",
+    "Lina doesn't even believe the message. She's thinking, \"It only takes a second. Why risk it?\" That's enough to keep the chain moving.",
+    "Try finding the first person who actually knows anything. Sara got it from her cousin. Her cousin got it from a friend. Nobody can explain how forwarding a text would protect anyone.",
+    "Some warnings are real. If the school says practice is canceled because of a storm, there's a source you can check and a reason that makes sense.",
+    "Here's your shield question. What happens if I wait and check first?",
+    "Your turn. A text says, \"Your bank account will close in twenty-four hours. Click here now.\" Where's the fallacy? Write it in the comments."
+  ]
+}

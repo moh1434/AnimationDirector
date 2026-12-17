@@ -1,0 +1,12 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.31 | 1.67 | Mom, you do it too!
+1.86 | 8.13 | It's dinner. Layla's halfway through a video when Mom asks her to put her phone down. Layla looks across the table.
+8.26 | 13.50 | Mom's phone lights up. Layla points. "You're on yours all day! You even checked it during my concert."
+13.67 | 19.64 | Now they're counting how many times Mom checked her phone. Dinner's getting cold. Guess who's still watching that video?
+20.43 | 28.08 | There's a name for that move. The appeal to hypocrisy. You say "you too." You dismiss someone's advice because they don't follow it themselves.
+28.37 | 34.31 | And honestly, it stings when somebody makes a rule you have to follow and they don't. Layla has a fair point about that.
+34.90 | 42.09 | But imagine Mom had left her phone upstairs. Would Layla's video suddenly get any louder? It was drowning out the conversation either way.
+42.16 | 48.91 | Mom's habits tell us something about how fair she's being. We still have to decide whether dinner would be better with both phones away.
+49.18 | 53.78 | So here's your shield question. Even if they do it too, is what they said true?
+54.58 | 60.50 | Layla hits pause. "Okay, Mom. Can we both put them away? I want to tell you what happened today."
+60.51 | 69.37 | Your turn. A coworker walks in late. When his manager mentions it, he says, "You were late last week." Where's the fallacy? Write it in the comments.

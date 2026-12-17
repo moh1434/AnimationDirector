@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Five thousand dollars. One month."
+    },
+    {
+      "who": "wendy",
+      "text": "At lunch, Noah shows Ryan a screenshot. \"My cousin made five thousand dollars in a month with this trading app.\""
+    },
+    {
+      "who": "wendy",
+      "text": "Ryan looks at his savings. It took him a year to put that much away. He opens the app and starts typing in the whole amount."
+    },
+    {
+      "who": "wendy",
+      "text": "Then he pauses. He knows exactly how much one person made. How much did everybody else make? He hasn't got a clue."
+    },
+    {
+      "who": "wendy",
+      "text": "That's a hasty generalization. You take a tiny sample and use it to make a much bigger claim than it can support."
+    },
+    {
+      "who": "wendy",
+      "text": "A story about somebody's cousin is easy to picture. Especially when you can already picture what you'd do with that money."
+    },
+    {
+      "who": "wendy",
+      "text": "Imagine two rooms. In one, nearly everybody made money. In the other, one person made money and everybody else lost it. The very same screenshot could come from either room."
+    },
+    {
+      "who": "wendy",
+      "text": "One story can show what's possible. To figure out what's typical, Ryan needs a wider view, including people who lost money."
+    },
+    {
+      "who": "wendy",
+      "text": "Here's your shield question. How many cases is this based on?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. A student meets one strict teacher from another school. \"Wow, all the teachers there must be strict.\" Where's the fallacy? Write it in the comments."
+    }
+  ]
+}
