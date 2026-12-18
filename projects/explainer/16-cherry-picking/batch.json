@@ -1,0 +1,42 @@
+{
+  "n": 16,
+  "name": "16-cherry-picking",
+  "title": "Cherry Picking",
+  "lead": "lina",
+  "friend": "sara",
+  "labels": [
+    "First work laptop",
+    "Five glowing reviews",
+    "All reviews",
+    "Hundreds of complaints",
+    "Same five reviews",
+    "Who chose them?",
+    "Two good grades"
+  ],
+  "shield": "What am I not being shown?",
+  "school": false,
+  "stages": [
+    "Hook",
+    "Scene",
+    "Scene",
+    "Scene",
+    "Naming",
+    "Explanation",
+    "Explanation",
+    "Explanation",
+    "Shield",
+    "Quiz"
+  ],
+  "lines": [
+    "Five stars. Five times.",
+    "Lina needs her first work laptop. The store page has five customer reviews. \"Love it.\" \"So fast.\" \"Battery lasts all day.\"",
+    "She adds it to her cart. Then Sara points to two tiny words just above the reviews. Staff picks.",
+    "Right next to that is another tab. All reviews. Lina taps it, and up come hundreds of complaints about the battery.",
+    "That's cherry picking. Someone selects the evidence that helps their case and leaves out evidence that could change your mind.",
+    "Here comes the sneaky part. Every single happy customer could be real. You could call all five, hear exactly the same stories, and still get the wrong impression.",
+    "Imagine Lina picked the five worst reviews instead. Same laptop, same customers, completely different story. That wouldn't give her the full picture either.",
+    "She checks how often the battery problem comes up, which model people bought, and when they bought it. Now she knows what to ask the store.",
+    "Here's your shield question. What am I not being shown?",
+    "Your turn. A student gets six grades back. At dinner he shows his parents the two good ones and says, \"School's going great.\" Where's the fallacy? Write it in the comments."
+  ]
+}

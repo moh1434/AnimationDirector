@@ -1,0 +1,48 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "For almost thirty years, Israel had an embassy in Iran. Officially, it didn't exist."
+    },
+    {
+      "who": "wendy",
+      "text": "In 1948, Israel was born surrounded by hostile Arab neighbors. Then Egypt's president, Gamal Abdel Nasser, began uniting the Arab world under one idea: Arab nationalism."
+    },
+    {
+      "who": "wendy",
+      "text": "So Israel's first prime minister, David Ben-Gurion, had a plan. If the inner circle was hostile, he'd make friends with the outer circle: non-Arab countries on the edge of the region, like Turkey, Ethiopia, and most importantly, Iran. He called it the Periphery Doctrine."
+    },
+    {
+      "who": "wendy",
+      "text": "The Shah of Iran was listening, because he saw Nasser as a threat too. In 1950, Iran quietly recognized Israel, but never officially. So Israel's mission in Tehran was an embassy in everything but name."
+    },
+    {
+      "who": "wendy",
+      "text": "In 1958, Israel, Iran, and Turkey formed a secret intelligence pact called Trident, which meant shared spies, shared secrets, and joint operations."
+    },
+    {
+      "who": "wendy",
+      "text": "Iranian oil flowed to Israel. Israeli farming and military know-how flowed to Iran. In 1965, Israel even flew dairy cows to Iran."
+    },
+    {
+      "who": "wendy",
+      "text": "Then came their boldest move. With Iran's help, Israel secretly backed Kurdish rebels fighting the Arab nationalist government of Iraq, and Iranian territory was the route in."
+    },
+    {
+      "who": "wendy",
+      "text": "But in 1975, the Shah made a deal with Iraq's Saddam Hussein and dropped the Kurds. Israel saw it as a betrayal."
+    },
+    {
+      "who": "wendy",
+      "text": "Four years later, the revolution swept the Shah away. The new government cut ties with Israel. And the embassy that never officially existed? It was closed, and later it became the embassy of Palestine."
+    }
+  ]
+}

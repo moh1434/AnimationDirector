@@ -1,0 +1,1061 @@
+{
+  "version": 1,
+  "title": "Fear Tactics",
+  "language": "en",
+  "fps": 30,
+  "duration": 65.77,
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    },
+    "lina": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "bean",
+        "eyes": "flick",
+        "hair": "wavy",
+        "hairColor": "#3b2a24",
+        "skin": "#ffffff",
+        "outfit": "hoodieskirt",
+        "shirt": "#5bc0be",
+        "pants": "#3b4a6b",
+        "shoes": "#f4f1ea",
+        "sneakers": true,
+        "blush": true
+      }
+    },
+    "noah": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "square",
+        "eyes": "big",
+        "hair": "shaggy",
+        "hairColor": "#2b2630",
+        "skin": "#ffffff",
+        "outfit": "hoodie",
+        "shirt": "#f08a4b",
+        "pants": "#41557a",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "sara": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "egg",
+        "eyes": "iris",
+        "irisColor": "#6b4a2b",
+        "hair": "highponytail",
+        "hairColor": "#1f1a1c",
+        "skin": "#ffffff",
+        "outfit": "cardiganskirt",
+        "shirt": "#6fb07f",
+        "pants": "#3d3f5c",
+        "shoes": "#4a3b33",
+        "blush": true
+      }
+    },
+    "ryan": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "round",
+        "eyes": "flick",
+        "hair": "quiff",
+        "hairColor": "#8a5a2b",
+        "skin": "#ffffff",
+        "outfit": "ziphoodie",
+        "shirt": "#d95f4f",
+        "pants": "#2f3b52",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "prankster": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "wide",
+        "eyes": "big",
+        "hair": "spiky",
+        "hairColor": "#d9a441",
+        "hat": "cap",
+        "skin": "#ffffff",
+        "outfit": "striped",
+        "shirt": "#7bc96f",
+        "pants": "#3d4a5c",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "newhire": {
+      "preset": "student",
+      "look": {
+        "build": "adult",
+        "head": "egg",
+        "eyes": "big",
+        "hair": "side",
+        "hairColor": "#3a2a20",
+        "skin": "#ffffff",
+        "outfit": "shirt",
+        "shirt": "#9fd3c7",
+        "pants": "#3d4a5c",
+        "accessory": "tie",
+        "shoes": "#4a3b33"
+      }
+    },
+    "coworker": {
+      "preset": "boss"
+    },
+    "mom": {
+      "preset": "woman"
+    },
+    "layla": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "round",
+        "eyes": "flick",
+        "hair": "sideponytail",
+        "hairColor": "#3b2a24",
+        "skin": "#ffffff",
+        "outfit": "hoodieskirt",
+        "shirt": "#bc79dd",
+        "pants": "#3b4a6b",
+        "shoes": "#f4f1ea",
+        "sneakers": true,
+        "blush": true
+      }
+    },
+    "brother": {
+      "preset": "student",
+      "look": {
+        "hair": "curly",
+        "shirt": "#5685cf"
+      }
+    },
+    "seller": {
+      "preset": "student",
+      "look": {
+        "hair": "spiky",
+        "shirt": "#6a65cc"
+      }
+    },
+    "boss": {
+      "preset": "boss"
+    }
+  },
+  "directedBy": "Codex",
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 3.033,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "burst"
+      },
+      "transition": "cut",
+      "camera": {
+        "zoom": [
+          1,
+          1.04
+        ]
+      },
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "point_up",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "texts": [
+        {
+          "text": "THINK LIKE WENDY   #9",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.115,
+          "size": 49,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Ten people. Before",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.2653125,
+          "size": 63,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "midnight.",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.32468749999999996,
+          "size": 63,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Fear Tactics",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.464,
+          "size": 51,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "text": "Ten people. Before midnight."
+    },
+    {
+      "id": "beat-2",
+      "start": 3.033,
+      "end": 9.667,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "room"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "lina",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "phone",
+          "expression": "happy",
+          "facing": "right",
+          "holding": "phone"
+        },
+        {
+          "who": "sara",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "phone",
+          "expression": "neutral",
+          "facing": "left",
+          "holding": "phone"
+        }
+      ],
+      "props": [
+        {
+          "name": "phone",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Class chat",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.577,
+          "who": "lina",
+          "pose": "point_up",
+          "expression": "surprised"
+        },
+        {
+          "at": 4.186,
+          "who": "sara",
+          "pose": "think",
+          "expression": "confused",
+          "emote": "question"
+        }
+      ],
+      "text": "Lina's brushing her teeth when a message lands in the class chat. \"Send this to ten people or something bad will happen tonight.\""
+    },
+    {
+      "id": "beat-3",
+      "start": 9.667,
+      "end": 15.5,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "room"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.02,
+          1.075
+        ],
+        "focus": {
+          "x": 0.5,
+          "y": 0.61
+        }
+      },
+      "characters": [
+        {
+          "who": "lina",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "phone",
+          "expression": "worried",
+          "facing": "right",
+          "holding": "phone"
+        },
+        {
+          "who": "sara",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "phone",
+          "expression": "smug",
+          "facing": "left",
+          "holding": "phone"
+        }
+      ],
+      "props": [
+        {
+          "name": "alarm_light",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Send to ten",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.832,
+          "who": "sara",
+          "pose": "explain",
+          "expression": "determined"
+        },
+        {
+          "at": 5.04,
+          "who": "lina",
+          "pose": "scared",
+          "expression": "scared",
+          "emote": "sweat"
+        }
+      ],
+      "text": "She rolls her eyes. Then she remembers her little brother has a big game tomorrow. What if something happens to him?",
+      "sfx": [
+        {
+          "name": "alarm",
+          "at": 5.04
+        }
+      ]
+    },
+    {
+      "id": "beat-4",
+      "start": 15.5,
+      "end": 21,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "room"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.06,
+          1.015
+        ],
+        "focus": {
+          "x": 0.5,
+          "y": 0.61
+        }
+      },
+      "characters": [
+        {
+          "who": "lina",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "phone",
+          "expression": "worried",
+          "facing": "right",
+          "holding": "phone"
+        },
+        {
+          "who": "sara",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "phone",
+          "expression": "neutral",
+          "facing": "left",
+          "holding": "phone"
+        }
+      ],
+      "props": [
+        {
+          "name": "phone",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Sent again",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.419,
+          "who": "lina",
+          "pose": "point_up",
+          "expression": "surprised"
+        },
+        {
+          "at": 1.681,
+          "who": "sara",
+          "pose": "scared",
+          "expression": "worried",
+          "emote": "exclaim"
+        }
+      ],
+      "text": "She forwards it. And now ten other people are standing in their bathrooms wondering who to send it to.",
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 1.681
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "start": 21,
+      "end": 26.7,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "burst"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "texts": [
+        {
+          "text": "Fear Tactics",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.335,
+          "size": 69,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.5,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "explain",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "actions": [
+        {
+          "at": 2.715,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "determined"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        }
+      ],
+      "text": "That's a fear tactic. Somebody gives you a scary outcome and counts on the fear to do the convincing."
+    },
+    {
+      "id": "beat-6",
+      "start": 26.7,
+      "end": 35.133,
+      "layout": "story",
+      "speaker": "host",
+      "bg": "indigo",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "clock",
+          "x": 0.48,
+          "y": 0.416,
+          "size": 0.27,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Just in case",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.281,
+          "size": 54,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 3.25,
+          "who": "host",
+          "pose": "shrug",
+          "expression": "confused"
+        },
+        {
+          "at": 5.917,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "Lina doesn't even believe the message. She's thinking, \"It only takes a second. Why risk it?\" That's enough to keep the chain moving."
+    },
+    {
+      "id": "beat-7",
+      "start": 35.133,
+      "end": 45.167,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "room"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "question",
+          "x": 0.48,
+          "y": 0.416,
+          "size": 0.27,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Who sent it?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.281,
+          "size": 54,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 3.38,
+          "who": "host",
+          "pose": "shrug",
+          "expression": "confused"
+        },
+        {
+          "at": 6.761,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "Try finding the first person who actually knows anything. Sara got it from her cousin. Her cousin got it from a friend. Nobody can explain how forwarding a text would protect anyone."
+    },
+    {
+      "id": "beat-8",
+      "start": 45.167,
+      "end": 52.933,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "room"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "lina",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "explain",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "who": "sara",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "magnifier",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Check the source",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 2.368,
+          "who": "lina",
+          "pose": "wave",
+          "expression": "happy"
+        },
+        {
+          "at": 5.168,
+          "who": "sara",
+          "pose": "celebrate",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "Some warnings are real. If the school says practice is canceled because of a storm, there's a source you can check and a reason that makes sense."
+    },
+    {
+      "id": "shield",
+      "start": 52.933,
+      "end": 57.54,
+      "layout": "story",
+      "speaker": "none",
+      "bg": "teal",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "lina",
+          "x": 0.5,
+          "y": 0.881,
+          "size": 0.41,
+          "pose": "think",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "shield",
+          "x": 0.48,
+          "y": 0.232,
+          "size": 0.275,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "YOUR SHIELD",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.106,
+          "size": 50,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "What happens if I wait",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.42339583333333336,
+          "size": 55,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "and check first?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.47860416666666666,
+          "size": 55,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "ding"
+        }
+      ],
+      "text": "Here's your shield question. What happens if I wait and check first?"
+    },
+    {
+      "id": "quiz-0",
+      "start": 57.54,
+      "end": 59.867,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "newhire",
+          "x": 0.27,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "phone",
+          "expression": "happy",
+          "facing": "right",
+          "holding": "phone"
+        },
+        {
+          "who": "coworker",
+          "x": 0.72,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "think",
+          "expression": "confused",
+          "facing": "left"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Your turn!",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.285,
+          "size": 56,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "lock",
+          "x": 0.48,
+          "y": 0.413,
+          "size": 0.25,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.077,
+          "who": "coworker",
+          "pose": "shrug",
+          "expression": "surprised",
+          "emote": "question"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "ding",
+          "at": 0
+        }
+      ],
+      "text": "Your turn. A text says,"
+    },
+    {
+      "id": "quiz-1",
+      "start": 59.867,
+      "end": 63.333,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "newhire",
+          "x": 0.27,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "phone",
+          "expression": "happy",
+          "facing": "right",
+          "holding": "phone"
+        },
+        {
+          "who": "coworker",
+          "x": 0.72,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "think",
+          "expression": "confused",
+          "facing": "left"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Account closing",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.285,
+          "size": 56,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "lock",
+          "x": 0.48,
+          "y": 0.413,
+          "size": 0.25,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.561,
+          "who": "coworker",
+          "pose": "shrug",
+          "expression": "surprised",
+          "emote": "question"
+        }
+      ],
+      "sfx": [],
+      "text": "\"Your bank account will close in twenty-four hours. Click here now.\""
+    },
+    {
+      "id": "answer",
+      "start": 63.333,
+      "end": 65.77,
+      "layout": "story",
+      "speaker": "host",
+      "bg": "yellow",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.48,
+          "y": 0.881,
+          "size": 0.5,
+          "pose": "point_down",
+          "expression": "excited",
+          "facing": "right"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Where’s the fallacy?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.283,
+          "size": 59,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Write it in the comments",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.35,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "arrow_down",
+          "x": 0.48,
+          "y": 0.435,
+          "size": 0.17,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "pop"
+        }
+      ],
+      "text": "Where's the fallacy? Write it in the comments."
+    }
+  ],
+  "inputsHash": "ad3575b4eed3",
+  "captionsByFormat": {
+    "youtube": false,
+    "shorts": true,
+    "square": true
+  },
+  "endHold": 2,
+  "transitionDuration": 0.21
+}

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy"
+    }
+  },
+  "lines": [
+    {
+      "text": "How long does a promise last when the person who made it leaves office?",
+      "who": "wendy"
+    }
+  ]
+}

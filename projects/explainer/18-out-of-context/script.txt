@@ -1,0 +1,11 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.46 | 1.72 | Sara hates her job?
+1.72 | 9.89 | A screenshot is making the rounds at work. It's from Sara, and it says, "I hate this job." By lunch, Ryan's asking if she's about to quit.
+10.12 | 16.30 | Sara looks puzzled. Then she looks at the screenshot. "Wait. Can you scroll a little farther to the right?"
+16.61 | 23.73 | He opens the original message. "I hate this job's coffee. Everything else is great." Sara's holding a mug she brought from home.
+24.34 | 30.44 | That's quoting someone out of context. You keep a piece of what they said and cut away the part that tells you what they meant.
+30.71 | 39.98 | Ryan recognized Sara's picture. He recognized the chat. He even found those exact words in the original. What he missed was where the sentence ended.
+40.80 | 48.15 | A short quote can be fair. "Everything else is great" leaves out the coffee complaint. Would you use that to claim Sara loves the coffee?
+48.50 | 54.23 | Look at the whole message. Then try telling it back to the person who wrote it. Would they recognize their own opinion?
+54.47 | 57.75 | Here's your shield question. What came right before and after?
+58.62 | 69.13 | Your turn. A teacher writes, "Great effort, but most answers are wrong." At home, a student reads out just "Great effort." Where's the fallacy? Write it in the comments.

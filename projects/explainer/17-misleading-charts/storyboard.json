@@ -1,0 +1,986 @@
+{
+  "version": 1,
+  "title": "Misleading Charts",
+  "language": "en",
+  "fps": 30,
+  "duration": 63.93,
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    },
+    "lina": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "bean",
+        "eyes": "flick",
+        "hair": "wavy",
+        "hairColor": "#3b2a24",
+        "skin": "#ffffff",
+        "outfit": "hoodieskirt",
+        "shirt": "#5bc0be",
+        "pants": "#3b4a6b",
+        "shoes": "#f4f1ea",
+        "sneakers": true,
+        "blush": true
+      }
+    },
+    "noah": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "square",
+        "eyes": "big",
+        "hair": "shaggy",
+        "hairColor": "#2b2630",
+        "skin": "#ffffff",
+        "outfit": "hoodie",
+        "shirt": "#f08a4b",
+        "pants": "#41557a",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "sara": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "egg",
+        "eyes": "iris",
+        "irisColor": "#6b4a2b",
+        "hair": "highponytail",
+        "hairColor": "#1f1a1c",
+        "skin": "#ffffff",
+        "outfit": "cardiganskirt",
+        "shirt": "#6fb07f",
+        "pants": "#3d3f5c",
+        "shoes": "#4a3b33",
+        "blush": true
+      }
+    },
+    "ryan": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "round",
+        "eyes": "flick",
+        "hair": "quiff",
+        "hairColor": "#8a5a2b",
+        "skin": "#ffffff",
+        "outfit": "ziphoodie",
+        "shirt": "#d95f4f",
+        "pants": "#2f3b52",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "prankster": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "wide",
+        "eyes": "big",
+        "hair": "spiky",
+        "hairColor": "#d9a441",
+        "hat": "cap",
+        "skin": "#ffffff",
+        "outfit": "striped",
+        "shirt": "#7bc96f",
+        "pants": "#3d4a5c",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "newhire": {
+      "preset": "student",
+      "look": {
+        "build": "adult",
+        "head": "egg",
+        "eyes": "big",
+        "hair": "side",
+        "hairColor": "#3a2a20",
+        "skin": "#ffffff",
+        "outfit": "shirt",
+        "shirt": "#9fd3c7",
+        "pants": "#3d4a5c",
+        "accessory": "tie",
+        "shoes": "#4a3b33"
+      }
+    },
+    "coworker": {
+      "preset": "boss"
+    },
+    "mom": {
+      "preset": "woman"
+    },
+    "layla": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "round",
+        "eyes": "flick",
+        "hair": "sideponytail",
+        "hairColor": "#3b2a24",
+        "skin": "#ffffff",
+        "outfit": "hoodieskirt",
+        "shirt": "#bc79dd",
+        "pants": "#3b4a6b",
+        "shoes": "#f4f1ea",
+        "sneakers": true,
+        "blush": true
+      }
+    },
+    "brother": {
+      "preset": "student",
+      "look": {
+        "hair": "curly",
+        "shirt": "#5685cf"
+      }
+    },
+    "seller": {
+      "preset": "student",
+      "look": {
+        "hair": "spiky",
+        "shirt": "#6a65cc"
+      }
+    },
+    "boss": {
+      "preset": "boss"
+    }
+  },
+  "directedBy": "Codex",
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 2.633,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "burst"
+      },
+      "transition": "cut",
+      "camera": {
+        "zoom": [
+          1,
+          1.04
+        ]
+      },
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "point_up",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "texts": [
+        {
+          "text": "THINK LIKE WENDY   #17",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.115,
+          "size": 49,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Did her savings just",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.2653125,
+          "size": 63,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "triple?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.32468749999999996,
+          "size": 63,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Misleading Charts",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.464,
+          "size": 51,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "text": "Did her savings just triple?"
+    },
+    {
+      "id": "beat-2",
+      "start": 2.633,
+      "end": 8.467,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "layla",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "phone",
+          "expression": "happy",
+          "facing": "right",
+          "holding": "phone"
+        },
+        {
+          "who": "noah",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "phone",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Savings app",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.592,
+          "who": "layla",
+          "pose": "point_up",
+          "expression": "surprised"
+        },
+        {
+          "at": 4.141,
+          "who": "noah",
+          "pose": "think",
+          "expression": "confused",
+          "emote": "question"
+        }
+      ],
+      "text": "Layla opens a savings app on her lunch break. The line starts near the floor and shoots all the way to the ceiling."
+    },
+    {
+      "id": "beat-3",
+      "start": 8.467,
+      "end": 14.267,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.02,
+          1.075
+        ],
+        "focus": {
+          "x": 0.5,
+          "y": 0.61
+        }
+      },
+      "characters": [
+        {
+          "who": "layla",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "phone",
+          "expression": "worried",
+          "facing": "right",
+          "holding": "phone"
+        },
+        {
+          "who": "noah",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "point",
+          "expression": "smug",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "zoomchart",
+          "x": 0.48,
+          "y": 0.374,
+          "size": 0.67,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [],
+      "actions": [
+        {
+          "at": 3,
+          "who": "noah",
+          "pose": "think",
+          "expression": "thinking",
+          "emote": "question"
+        },
+        {
+          "at": 3.492,
+          "who": "layla",
+          "pose": "think",
+          "expression": "confused",
+          "emote": "question"
+        }
+      ],
+      "text": "She sends Noah a screenshot. \"Look at that jump!\" He zooms in on the tiny numbers running up the side."
+    },
+    {
+      "id": "beat-4",
+      "start": 14.267,
+      "end": 20.3,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.06,
+          1.015
+        ],
+        "focus": {
+          "x": 0.5,
+          "y": 0.61
+        }
+      },
+      "characters": [
+        {
+          "who": "layla",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "phone",
+          "expression": "worried",
+          "facing": "right",
+          "holding": "phone"
+        },
+        {
+          "who": "noah",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "zoomchart",
+          "x": 0.48,
+          "y": 0.374,
+          "size": 0.67,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [],
+      "actions": [
+        {
+          "at": 3.542,
+          "who": "noah",
+          "pose": "think",
+          "expression": "confused",
+          "emote": "question"
+        },
+        {
+          "at": 4.898,
+          "who": "layla",
+          "pose": "shrug",
+          "expression": "confused",
+          "emote": "exclaim"
+        }
+      ],
+      "text": "The bottom of the chart is ninety-nine dollars. Her balance went from a hundred dollars to a hundred and three."
+    },
+    {
+      "id": "name",
+      "start": 20.3,
+      "end": 26.2,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "burst"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "texts": [
+        {
+          "text": "Misleading Charts",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.335,
+          "size": 69,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.5,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "explain",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "actions": [
+        {
+          "at": 3.147,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "determined"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        }
+      ],
+      "text": "That's a misleading chart. The numbers can be accurate while the picture gives you a very different sense of their size."
+    },
+    {
+      "id": "beat-6",
+      "start": 26.2,
+      "end": 33.967,
+      "layout": "story",
+      "speaker": "host",
+      "bg": "indigo",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "zoomchart",
+          "x": 0.48,
+          "y": 0.372,
+          "size": 0.68,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [],
+      "actions": [
+        {
+          "at": 2.221,
+          "who": "host",
+          "pose": "shrug",
+          "expression": "confused"
+        },
+        {
+          "at": 5.035,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "Your eyes see a huge climb before you've read a single number. Now draw those same two balances on a scale that starts at zero."
+    },
+    {
+      "id": "beat-7",
+      "start": 33.967,
+      "end": 42.467,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "wholechart",
+          "x": 0.48,
+          "y": 0.372,
+          "size": 0.68,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [],
+      "actions": [
+        {
+          "at": 2.983,
+          "who": "host",
+          "pose": "shrug",
+          "expression": "confused"
+        },
+        {
+          "at": 5.816,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "See that little rise? It's the same three dollars. Three dollars out of a hundred is three percent. Nothing about her balance changed when we redrew the chart."
+    },
+    {
+      "id": "beat-8",
+      "start": 42.467,
+      "end": 49.6,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "office"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "layla",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "explain",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "who": "noah",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "wholechart",
+          "x": 0.48,
+          "y": 0.374,
+          "size": 0.67,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [],
+      "actions": [
+        {
+          "at": 1.846,
+          "who": "layla",
+          "pose": "wave",
+          "expression": "happy"
+        },
+        {
+          "at": 4.678,
+          "who": "noah",
+          "pose": "celebrate",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "Zooming in is useful when you want to see small changes. Just make sure you know how far you've zoomed in before you judge how big the change is."
+    },
+    {
+      "id": "shield",
+      "start": 49.6,
+      "end": 53.86,
+      "layout": "story",
+      "speaker": "none",
+      "bg": "teal",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "layla",
+          "x": 0.5,
+          "y": 0.881,
+          "size": 0.41,
+          "pose": "think",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "shield",
+          "x": 0.48,
+          "y": 0.232,
+          "size": 0.275,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "YOUR SHIELD",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.106,
+          "size": 50,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Out of how many, and",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.42339583333333336,
+          "size": 55,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "compared with what?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.47860416666666666,
+          "size": 55,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "ding"
+        }
+      ],
+      "text": "Here's your shield question. Out of how many, and compared with what?"
+    },
+    {
+      "id": "quiz-0",
+      "start": 53.86,
+      "end": 55.97,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "classroom"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "lina",
+          "x": 0.27,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "explain",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "who": "noah",
+          "x": 0.72,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "think",
+          "expression": "confused",
+          "facing": "left"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Your turn!",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.285,
+          "size": 56,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "clipboard",
+          "x": 0.48,
+          "y": 0.413,
+          "size": 0.25,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.023,
+          "who": "noah",
+          "pose": "shrug",
+          "expression": "surprised",
+          "emote": "question"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "ding",
+          "at": 0
+        }
+      ],
+      "text": "Your turn. A poster says,"
+    },
+    {
+      "id": "quiz-1",
+      "start": 55.97,
+      "end": 61.2,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "classroom"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "lina",
+          "x": 0.27,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "shrug",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "who": "noah",
+          "x": 0.72,
+          "y": 0.881,
+          "size": 0.49,
+          "pose": "think",
+          "expression": "confused",
+          "facing": "left"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Nine out of ten",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.285,
+          "size": 56,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "clipboard",
+          "x": 0.48,
+          "y": 0.413,
+          "size": 0.25,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": 2.85,
+          "who": "noah",
+          "pose": "shrug",
+          "expression": "surprised",
+          "emote": "question"
+        }
+      ],
+      "sfx": [],
+      "text": "\"Nine out of ten students prefer this pen.\" The survey went to ten friends at one lunch table."
+    },
+    {
+      "id": "answer",
+      "start": 61.2,
+      "end": 63.93,
+      "layout": "story",
+      "speaker": "host",
+      "bg": "yellow",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.48,
+          "y": 0.881,
+          "size": 0.5,
+          "pose": "point_down",
+          "expression": "excited",
+          "facing": "right"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Where’s the fallacy?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.283,
+          "size": 59,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Write it in the comments",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.35,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "arrow_down",
+          "x": 0.48,
+          "y": 0.435,
+          "size": 0.17,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "pop"
+        }
+      ],
+      "text": "Where's the fallacy? Write it in the comments."
+    }
+  ],
+  "inputsHash": "80b664faec8e",
+  "captionsByFormat": {
+    "youtube": false,
+    "shorts": true,
+    "square": true
+  },
+  "endHold": 2,
+  "transitionDuration": 0.21
+}

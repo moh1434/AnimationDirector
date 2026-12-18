@@ -1,0 +1,11 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.32 | 2.01 | Noah found his dream job.
+2.18 | 8.28 | The office is ten minutes from home. The pay is better. Noah's already picked out the mug he's taking to his new desk.
+8.47 | 17.60 | He looks up employee reviews. "Best team ever." He sends that one to his friends. "Worked three weekends in a row." He scrolls past. Probably just one unhappy guy.
+18.19 | 25.88 | By dinner he's read five more complaints about weekends. Ask him what people say about the company, and he'll tell you everybody loves the team.
+26.20 | 31.37 | That's confirmation bias. We give information an easier ride when it agrees with what we already believe.
+31.37 | 40.33 | Remember cherry picking? Nobody at the company had to hide those reviews. Noah did the sorting all by himself. He really wanted this job.
+41.22 | 49.41 | Now imagine the offer went to a friend who needed weekends free. Which reviews would Noah send first? Same page, completely different reading list.
+49.61 | 56.81 | He can still take the job. First he asks the team how many weekends they worked last month. Even a dream job can handle a question.
+57.21 | 61.16 | Here's your shield question. What would I notice if I wanted the opposite to be true?
+61.89 | 70.89 | Your turn. Lina thinks her teacher hates her. She remembers every correction but forgets the note praising her essay. Where's the bias? Write it in the comments.

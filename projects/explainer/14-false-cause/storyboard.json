@@ -1,0 +1,1063 @@
+{
+  "version": 1,
+  "title": "False Cause",
+  "language": "en",
+  "fps": 30,
+  "duration": 62.14,
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    },
+    "lina": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "bean",
+        "eyes": "flick",
+        "hair": "wavy",
+        "hairColor": "#3b2a24",
+        "skin": "#ffffff",
+        "outfit": "hoodieskirt",
+        "shirt": "#5bc0be",
+        "pants": "#3b4a6b",
+        "shoes": "#f4f1ea",
+        "sneakers": true,
+        "blush": true
+      }
+    },
+    "noah": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "square",
+        "eyes": "big",
+        "hair": "shaggy",
+        "hairColor": "#2b2630",
+        "skin": "#ffffff",
+        "outfit": "hoodie",
+        "shirt": "#f08a4b",
+        "pants": "#41557a",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "sara": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "egg",
+        "eyes": "iris",
+        "irisColor": "#6b4a2b",
+        "hair": "highponytail",
+        "hairColor": "#1f1a1c",
+        "skin": "#ffffff",
+        "outfit": "cardiganskirt",
+        "shirt": "#6fb07f",
+        "pants": "#3d3f5c",
+        "shoes": "#4a3b33",
+        "blush": true
+      }
+    },
+    "ryan": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "round",
+        "eyes": "flick",
+        "hair": "quiff",
+        "hairColor": "#8a5a2b",
+        "skin": "#ffffff",
+        "outfit": "ziphoodie",
+        "shirt": "#d95f4f",
+        "pants": "#2f3b52",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "prankster": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "wide",
+        "eyes": "big",
+        "hair": "spiky",
+        "hairColor": "#d9a441",
+        "hat": "cap",
+        "skin": "#ffffff",
+        "outfit": "striped",
+        "shirt": "#7bc96f",
+        "pants": "#3d4a5c",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "newhire": {
+      "preset": "student",
+      "look": {
+        "build": "adult",
+        "head": "egg",
+        "eyes": "big",
+        "hair": "side",
+        "hairColor": "#3a2a20",
+        "skin": "#ffffff",
+        "outfit": "shirt",
+        "shirt": "#9fd3c7",
+        "pants": "#3d4a5c",
+        "accessory": "tie",
+        "shoes": "#4a3b33"
+      }
+    },
+    "coworker": {
+      "preset": "boss"
+    },
+    "mom": {
+      "preset": "woman"
+    },
+    "layla": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "round",
+        "eyes": "flick",
+        "hair": "sideponytail",
+        "hairColor": "#3b2a24",
+        "skin": "#ffffff",
+        "outfit": "hoodieskirt",
+        "shirt": "#bc79dd",
+        "pants": "#3b4a6b",
+        "shoes": "#f4f1ea",
+        "sneakers": true,
+        "blush": true
+      }
+    },
+    "brother": {
+      "preset": "student",
+      "look": {
+        "hair": "curly",
+        "shirt": "#5685cf"
+      }
+    },
+    "seller": {
+      "preset": "student",
+      "look": {
+        "hair": "spiky",
+        "shirt": "#6a65cc"
+      }
+    },
+    "boss": {
+      "preset": "boss"
+    }
+  },
+  "directedBy": "Codex",
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 2.667,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "burst"
+      },
+      "transition": "cut",
+      "camera": {
+        "zoom": [
+          1,
+          1.04
+        ]
+      },
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "point_up",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "texts": [
+        {
+          "text": "THINK LIKE WENDY   #14",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.115,
+          "size": 49,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Did this audio get him",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.2653125,
+          "size": 63,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "a raise?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.32468749999999996,
+          "size": 63,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "False Cause",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.464,
+          "size": 51,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "text": "Did this audio get him a raise?"
+    },
+    {
+      "id": "beat-2",
+      "start": 2.667,
+      "end": 10,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "city"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "noah",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.42,
+          "pose": "phone",
+          "expression": "happy",
+          "facing": "right",
+          "holding": "phone"
+        },
+        {
+          "who": "ryan",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.42,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "music",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Morning routine",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.725,
+          "who": "noah",
+          "pose": "point_up",
+          "expression": "surprised"
+        },
+        {
+          "at": 4.863,
+          "who": "ryan",
+          "pose": "think",
+          "expression": "confused",
+          "emote": "question"
+        }
+      ],
+      "text": "Every morning on the bus, Noah puts in his earbuds. A voice repeats, \"Money is coming my way.\" He says it right along with the recording."
+    },
+    {
+      "id": "beat-3",
+      "start": 10,
+      "end": 16.567,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "city"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.02,
+          1.075
+        ],
+        "focus": {
+          "x": 0.5,
+          "y": 0.61
+        }
+      },
+      "characters": [
+        {
+          "who": "noah",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.42,
+          "pose": "phone",
+          "expression": "worried",
+          "facing": "right",
+          "holding": "phone"
+        },
+        {
+          "who": "ryan",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.42,
+          "pose": "point",
+          "expression": "smug",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "phone",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Two weeks later",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 2.31,
+          "who": "ryan",
+          "pose": "explain",
+          "expression": "determined"
+        },
+        {
+          "at": 2.607,
+          "who": "noah",
+          "pose": "celebrate",
+          "expression": "excited",
+          "emote": "sparkle"
+        }
+      ],
+      "text": "Two weeks later, his manager calls. He's getting a raise. Before he even gets off the bus, he's sent the audio to seven friends.",
+      "sfx": [
+        {
+          "name": "ding",
+          "at": 2.607
+        }
+      ]
+    },
+    {
+      "id": "beat-4",
+      "start": 16.567,
+      "end": 22.933,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "city"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.06,
+          1.015
+        ],
+        "focus": {
+          "x": 0.5,
+          "y": 0.61
+        }
+      },
+      "characters": [
+        {
+          "who": "noah",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.42,
+          "pose": "think",
+          "expression": "worried",
+          "facing": "right"
+        },
+        {
+          "who": "ryan",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.42,
+          "pose": "hold_up",
+          "expression": "neutral",
+          "facing": "left",
+          "holding": "calendar"
+        }
+      ],
+      "props": [
+        {
+          "name": "cash_stack",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "A raise!",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 4.425,
+          "who": "ryan",
+          "pose": "think",
+          "expression": "confused",
+          "emote": "question"
+        },
+        {
+          "at": 4.864,
+          "who": "noah",
+          "pose": "think",
+          "expression": "confused",
+          "emote": "question"
+        }
+      ],
+      "text": "\"It works!\" he tells Ryan. Ryan asks one tiny question. \"When did your manager approve the raise?\""
+    },
+    {
+      "id": "name",
+      "start": 22.933,
+      "end": 29.297,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "burst"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "texts": [
+        {
+          "text": "False Cause",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.335,
+          "size": 69,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Post hoc",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.43,
+          "size": 52,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.5,
+          "y": 0.881,
+          "size": 0.52,
+          "pose": "explain",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "actions": [
+        {
+          "at": 3.349,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "determined"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        }
+      ],
+      "text": "That's the false cause trap. Something happens after something else, so we decide the first thing caused the second."
+    },
+    {
+      "id": "beat-6",
+      "start": 29.297,
+      "end": 36.2,
+      "layout": "story",
+      "speaker": "host",
+      "bg": "indigo",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.42,
+          "pose": "explain",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "clock",
+          "x": 0.48,
+          "y": 0.416,
+          "size": 0.27,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "After means why?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.281,
+          "size": 54,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 2.242,
+          "who": "host",
+          "pose": "shrug",
+          "expression": "confused"
+        },
+        {
+          "at": 4.74,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "Noah has a great story. There's a beginning, there's a happy ending, and every morning he did something that felt like progress."
+    },
+    {
+      "id": "beat-7",
+      "start": 36.2,
+      "end": 42.767,
+      "layout": "story",
+      "speaker": "host",
+      "bg": {
+        "type": "city"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.49,
+          "y": 0.881,
+          "size": 0.42,
+          "pose": "hold_up",
+          "expression": "thinking",
+          "facing": "right",
+          "holding": "letter"
+        }
+      ],
+      "props": [
+        {
+          "name": "calendar",
+          "x": 0.48,
+          "y": 0.416,
+          "size": 0.27,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Check the date",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.281,
+          "size": 54,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.958,
+          "who": "host",
+          "pose": "shrug",
+          "expression": "confused"
+        },
+        {
+          "at": 4.154,
+          "who": "host",
+          "pose": "point_up",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "Then he opens the letter. The raise took effect today. But it was approved last month, before he ever pressed play."
+    },
+    {
+      "id": "beat-8",
+      "start": 42.767,
+      "end": 50.233,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "city"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "noah",
+          "x": 0.255,
+          "y": 0.881,
+          "size": 0.42,
+          "pose": "explain",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "who": "ryan",
+          "x": 0.721,
+          "y": 0.881,
+          "size": 0.42,
+          "pose": "idle",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "letter",
+          "x": 0.48,
+          "y": 0.414,
+          "size": 0.265,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Approved in May",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.282,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.342,
+          "who": "noah",
+          "pose": "wave",
+          "expression": "happy"
+        },
+        {
+          "at": 5.13,
+          "who": "ryan",
+          "pose": "celebrate",
+          "expression": "happy",
+          "emote": "idea"
+        }
+      ],
+      "text": "Maybe the recording puts him in a good mood. That's a different question. For this raise, one date on a letter changes the whole story."
+    },
+    {
+      "id": "shield",
+      "start": 50.233,
+      "end": 53.75,
+      "layout": "story",
+      "speaker": "none",
+      "bg": "teal",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "noah",
+          "x": 0.5,
+          "y": 0.881,
+          "size": 0.41,
+          "pose": "think",
+          "expression": "thinking",
+          "facing": "right"
+        }
+      ],
+      "props": [
+        {
+          "name": "shield",
+          "x": 0.48,
+          "y": 0.232,
+          "size": 0.275,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "YOUR SHIELD",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.106,
+          "size": 50,
+          "at": 0,
+          "color": "#ffc83d",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "What else changed at",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.42339583333333336,
+          "size": 55,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "the same time?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.47860416666666666,
+          "size": 55,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "ding"
+        }
+      ],
+      "text": "Here's your shield question. What else changed at the same time?"
+    },
+    {
+      "id": "quiz-0",
+      "start": 53.75,
+      "end": 57.233,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "schoolyard"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "lina",
+          "x": 0.27,
+          "y": 0.881,
+          "size": 0.415,
+          "pose": "explain",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "who": "noah",
+          "x": 0.72,
+          "y": 0.881,
+          "size": 0.415,
+          "pose": "think",
+          "expression": "confused",
+          "facing": "left"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Your turn!",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.285,
+          "size": 56,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "shoes",
+          "x": 0.48,
+          "y": 0.413,
+          "size": 0.25,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.744,
+          "who": "noah",
+          "pose": "shrug",
+          "expression": "surprised",
+          "emote": "question"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "ding",
+          "at": 0
+        }
+      ],
+      "text": "Your turn. A student wears the same socks to three games."
+    },
+    {
+      "id": "quiz-1",
+      "start": 57.233,
+      "end": 60.067,
+      "layout": "story",
+      "speaker": "none",
+      "bg": {
+        "type": "schoolyard"
+      },
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "lina",
+          "x": 0.27,
+          "y": 0.881,
+          "size": 0.415,
+          "pose": "shrug",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "who": "noah",
+          "x": 0.72,
+          "y": 0.881,
+          "size": 0.415,
+          "pose": "think",
+          "expression": "confused",
+          "facing": "left"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Lucky socks",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.285,
+          "size": 56,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "shoes",
+          "x": 0.48,
+          "y": 0.413,
+          "size": 0.25,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": 1.044,
+          "who": "noah",
+          "pose": "shrug",
+          "expression": "surprised",
+          "emote": "question"
+        }
+      ],
+      "sfx": [],
+      "text": "\"Every time I wear these, our team wins. They're lucky!\""
+    },
+    {
+      "id": "answer",
+      "start": 60.067,
+      "end": 62.14,
+      "layout": "story",
+      "speaker": "host",
+      "bg": "yellow",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ]
+      },
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.48,
+          "y": 0.881,
+          "size": 0.5,
+          "pose": "point_down",
+          "expression": "excited",
+          "facing": "right"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Where’s the fallacy?",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.283,
+          "size": 59,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Write it in the comments",
+          "style": "label",
+          "x": 0.476,
+          "y": 0.35,
+          "size": 53,
+          "at": 0,
+          "color": "#ffffff",
+          "enter": "none",
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "name": "arrow_down",
+          "x": 0.48,
+          "y": 0.435,
+          "size": 0.17,
+          "at": 0,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "pop"
+        }
+      ],
+      "text": "Where's the fallacy? Write it in the comments."
+    }
+  ],
+  "inputsHash": "6cbf856b36d1",
+  "captionsByFormat": {
+    "youtube": false,
+    "shorts": true,
+    "square": true
+  },
+  "endHold": 2,
+  "transitionDuration": 0.21
+}

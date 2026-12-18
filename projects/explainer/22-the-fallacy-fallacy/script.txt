@@ -1,0 +1,11 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.17 | 2.66 | He spotted the fallacy. Then what?
+2.86 | 9.90 | At lunch, Layla says, "Smoking's bad for you. Everyone at school says so." Ryan's been watching these videos. He's ready.
+10.03 | 16.49 | "That's bandwagon! So smoking's fine." He leans back like he's just won the entire season. Layla blinks.
+16.71 | 22.65 | Hang on. Did anything about smoking change in the last ten seconds? All Ryan did was find a problem with Layla's reason.
+23.22 | 28.83 | That's the fallacy fallacy. You spot a mistake in an argument and decide the conclusion must be false.
+28.83 | 37.60 | Try it with something you can check right here. "Three plus three is six because my backpack is blue." Terrible reason. How much is three plus three?
+38.23 | 46.83 | Still six. You can count it on your fingers. And the evidence about the harm smoking does comes from research, regardless of what the kids at lunch believe.
+47.00 | 54.15 | Ryan could say, "I don't think a vote settles it. What evidence do we have?" That question works even when you really want to win.
+54.40 | 58.48 | Here's your shield question. Is the conclusion still true for other reasons?
+59.46 | 70.97 | Your turn. At work, someone says, "Your only reason is that the boss said so. So Friday must be the wrong deadline." The calendar says Friday. Where's the fallacy? Write it in the comments.

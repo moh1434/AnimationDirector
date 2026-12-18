@@ -1,0 +1,27 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Now widen the map to the north. Iran shared a border with the Soviet Union. American officials feared the oil crisis could weaken the Iranian government enough for the communist Tudeh Party to gain power. Mossadegh himself was a nationalist. You can see how the distinction got lost in a Cold War calculation. The question worrying Washington was what might come after him if the crisis dragged on. That was a prediction. Nobody has the film reel from the future in which he stayed. What we do have is a record of the choice his opponents made."
+    },
+    {
+      "who": "wendy",
+      "text": "Under President Dwight Eisenhower, the American CIA and British intelligence helped organize the overthrow of Mossadegh. They had Iranian partners, including military officers and supporters of the shah. And things went badly wrong for them at first. The shah signed decrees dismissing Mossadegh and naming General Fazlollah Zahedi in his place. The officer sent to deliver the dismissal was arrested. The shah fled Iran. Stop the story right there, and a person reading the news would have had every reason to wonder whether the monarchy itself was about to end."
+    },
+    {
+      "who": "wendy",
+      "text": "On August nineteenth, 1953, forces backing the shah prevailed in Tehran. Mossadegh lost office, Zahedi took over, and the shah returned. Historians still argue about the crowds in the streets that day. Who came because someone organized or paid them? Who came of their own accord? The records give better answers about the foreign operation than they do about the motives of everyone who turned up. Iranians made consequential choices throughout this struggle. American and British officials also intervened to help decide who would run another country. Both belong in the account."
+    },
+    {
+      "who": "wendy",
+      "text": "Remember the refinery? A new oil agreement in 1954 recognized Iranian ownership while giving an international group of companies a major operating role. American companies were among them. So you could read the ownership papers and say Iran had kept nationalization. You could stand back and ask who could actually produce the oil and sell it, and give a much more complicated answer. The same goes for the shah’s return. In a palace portrait, he was an Iranian king coming home. To an opponent of the coup, the important people were just outside the frame."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.14 | 2.01 | You caught it. Now what?
+2.18 | 8.14 | Remember Lina and Noah? She wants to study before they go out. He says, "So we can never have fun?"
+8.31 | 15.21 | Try this ending. Lina snaps, "That's a straw man!" Noah folds his arms. Now they're arguing about who's arguing wrong.
+15.26 | 22.80 | Rewind. Lina asks, "Did you mean never, or just tonight?" Noah says, "Tonight. I leave at eight." Oh. Now they can make a plan.
+23.55 | 28.53 | Here's our whole series in twenty-two questions. Pick one to ask yourself before you answer out loud.
+28.87 | 30.71 | Is this reason really enough to believe it?
+30.98 | 33.78 | What's the reason, and does it really support the claim?
+34.18 | 36.43 | If someone I like said this, would I accept it?
+36.74 | 39.06 | Even if they do it too, is what they said true?
+39.57 | 41.14 | Is this what they actually said?
+41.67 | 45.10 | If nobody else were doing it, would I still be convinced by the same reason?
+45.32 | 47.43 | Is this their field, and do they give a reason?
+47.64 | 49.61 | Apart from 'it's old', what's the reason?
+49.65 | 51.65 | What happens if I wait and check first?
+51.85 | 54.09 | Take away the guilt: is there still a reason?
+54.19 | 56.51 | Remove the compliment: is a reason left?
+56.64 | 58.55 | Are these really the only two choices?
+58.71 | 60.30 | What's the reason for each step?
+61.13 | 63.23 | What else changed at the same time?
+63.45 | 65.31 | How many cases is this based on?
+65.75 | 67.17 | What am I not being shown?
+67.71 | 69.96 | Out of how many, and compared with what?
+70.41 | 71.68 | What came right before and after?
+71.68 | 74.74 | What does this question assume before I answer?
+74.82 | 77.64 | What would I notice if I wanted the opposite to be true?
+77.64 | 80.34 | If I were starting today, would I choose this?
+80.79 | 83.19 | Is the conclusion still true for other reasons?
+83.94 | 97.96 | Your turn. A friend says, "Everybody's going." Which reply is kinder? "That's bandwagon. Try again." Or, "I know you want me there. What do you think I'd enjoy?" Which would you rather hear, and why? Write it in the comments.

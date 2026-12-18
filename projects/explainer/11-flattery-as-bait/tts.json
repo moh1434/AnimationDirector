@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "You're too smart to miss this."
+    },
+    {
+      "who": "wendy",
+      "text": "Sara's at school when an older student shows her an exclusive exam course. She asks a perfectly good question. \"Can I see a sample lesson?\""
+    },
+    {
+      "who": "wendy",
+      "text": "He smiles. \"Most people struggle with this stuff. Someone as smart as you will get it right away.\""
+    },
+    {
+      "who": "wendy",
+      "text": "Sara smiles back. She pays. Walking home, she tries to tell Lina what's in the course. She can't name a single lesson."
+    },
+    {
+      "who": "wendy",
+      "text": "That's flattery as bait. A compliment takes the place of a reason to say yes."
+    },
+    {
+      "who": "wendy",
+      "text": "Think about the timing. A second ago, Sara was checking out a course. Now she's trying to live up to somebody's lovely opinion of her."
+    },
+    {
+      "who": "wendy",
+      "text": "If she asks again, will he think she's slow? That's a lot of pressure for one little compliment. Try covering it up. What's left of the sales pitch?"
+    },
+    {
+      "who": "wendy",
+      "text": "Maybe he means every word. She can enjoy hearing it and go right back to her question. \"Thanks! Which lesson can I try?\""
+    },
+    {
+      "who": "wendy",
+      "text": "Here's your shield question. Remove the compliment: is a reason left?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. Someone wants you to put money into a business. \"A clever investor like you won't miss this opportunity.\" Where's the fallacy? Write it in the comments."
+    }
+  ]
+}

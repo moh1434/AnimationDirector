@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "title": "كيف أصبحت إيران وأمريكا خصمين؟",
+  "language": "ar",
+  "fps": 30,
+  "duration": 76.8,
+  "endHold": 0,
+  "directedBy": "Wendy explainer production",
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    },
+    "carter": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#b4a38a",
+        "skin": "#efc8ac",
+        "shirt": "#3d5467",
+        "outfit": "suit",
+        "accessory": "tie"
+      }
+    },
+    "shah": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "square",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#7d817b",
+        "skin": "#dbb091",
+        "shirt": "#3e514d",
+        "outfit": "suit",
+        "accessory": "medal"
+      }
+    },
+    "mossadegh": {
+      "preset": "grandpa",
+      "look": {
+        "build": "adult",
+        "head": "egg",
+        "eyes": "halfshut",
+        "hair": "bald",
+        "hairColor": "#d5cec2",
+        "skin": "#dcbda1",
+        "outfit": "suit",
+        "shirt": "#65716c"
+      }
+    },
+    "truman": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#a8a09a",
+        "outfit": "suit",
+        "shirt": "#645769",
+        "accessory": "tie"
+      }
+    },
+    "khomeini": {
+      "preset": "sage",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "halfshut",
+        "hat": "turban",
+        "hatColor": "#312f32",
+        "hair": "none",
+        "facial": "longbeard",
+        "hairColor": "#ddd7cb",
+        "outfit": "robe",
+        "shirt": "#585351"
+      }
+    },
+    "bazargan": {
+      "preset": "grandpa",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "hair": "side",
+        "hairColor": "#aaa49c",
+        "facial": "goatee",
+        "outfit": "suit",
+        "shirt": "#53636f",
+        "accessory": "tie"
+      }
+    },
+    "official": {
+      "preset": "boss",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "outfit": "suit",
+        "shirt": "#4e6263",
+        "accessory": "tie"
+      }
+    },
+    "worker": {
+      "preset": "worker",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "outfit": "overalls",
+        "shirt": "#cdac79",
+        "pants": "#596b68",
+        "hat": "cap",
+        "hatColor": "#83624d"
+      }
+    },
+    "citizen": {
+      "preset": "woman",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "outfit": "coat",
+        "shirt": "#a76d62",
+        "hair": "bun"
+      }
+    },
+    "voter": {
+      "preset": "woman",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "outfit": "blouseskirt",
+        "shirt": "#95b7ad",
+        "skirt": "midi",
+        "pants": "#5d6467",
+        "hair": "bun"
+      }
+    },
+    "merchant": {
+      "preset": "worker",
+      "look": {
+        "build": "adult",
+        "head": "oval",
+        "eyes": "iris",
+        "outfit": "vest",
+        "shirt": "#b49869",
+        "hair": "side"
+      }
+    },
+    "studentA": {
+      "preset": "student",
+      "look": {
+        "shirt": "#598387"
+      }
+    },
+    "studentB": {
+      "preset": "schoolgirl",
+      "look": {
+        "shirt": "#a27569"
+      }
+    }
+  },
+  "captionsByFormat": {
+    "youtube": true
+  },
+  "scenes": [
+    {
+      "id": "ending-0",
+      "start": 0,
+      "end": 6.353333333333212,
+      "text": "انظروا مرة أخرى إلى كارتر وهو يرفع كأسه. كان يرى في الشاه حليفًا.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "carter",
+          "x": 0.36,
+          "y": 0.9,
+          "size": 0.54,
+          "pose": "hold_up",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none",
+          "holding": "goblet"
+        },
+        {
+          "who": "shah",
+          "x": 0.64,
+          "y": 0.9,
+          "size": 0.54,
+          "pose": "hold_up",
+          "expression": "neutral",
+          "facing": "left",
+          "enter": "none",
+          "holding": "goblet"
+        }
+      ],
+      "props": [
+        {
+          "name": "table",
+          "x": 0.5,
+          "y": 0.82,
+          "size": 0.44,
+          "enter": "none",
+          "motion": "none",
+          "zIndex": 6,
+          "at": 0.2
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p28-1-dinner.svg"
+      }
+    },
+    {
+      "id": "ending-1",
+      "start": 6.353333333333212,
+      "end": 19.933333333333213,
+      "text": "أمّا الإيرانيون الذين تذكّروا الانقلاب، فقد أثارت تلك الصداقة في أذهانهم سؤالًا. إذا فقد الشاه سلطته مرة أخرى، فهل ستساعده واشنطن على العودة؟",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p08-1-timeline.svg"
+      }
+    },
+    {
+      "id": "ending-2",
+      "start": 19.933333333333213,
+      "end": 30.21333333333321,
+      "text": "عندما سمح كارتر للشاه بدخول الولايات المتحدة ليتلقّى العلاج من السرطان، ظنّ بعض الطلاب الإيرانيين أنهم يعرفون الجواب.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [
+        {
+          "name": "passport",
+          "x": 0.29375,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "none",
+          "motion": "none",
+          "at": 0
+        },
+        {
+          "name": "medicine_bottle",
+          "x": 0.70625,
+          "y": 0.46,
+          "size": 0.235,
+          "enter": "fade",
+          "motion": "none",
+          "at": 0.514
+        }
+      ],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p14-1-pair.svg"
+      }
+    },
+    {
+      "id": "ending-3",
+      "start": 30.21333333333321,
+      "end": 31.76333333333321,
+      "text": "فاستولوا على السفارة.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "studentA",
+          "x": 0.36,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        },
+        {
+          "who": "studentB",
+          "x": 0.64,
+          "y": 0.9,
+          "size": 0.61,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "left",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p15-1-gate.svg"
+      }
+    },
+    {
+      "id": "ending-4",
+      "start": 31.76333333333321,
+      "end": 33.45333333333321,
+      "text": "وأيّدهم الخميني.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "khomeini",
+          "x": 0.48,
+          "y": 0.79,
+          "size": 0.49,
+          "pose": "idle",
+          "expression": "neutral",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/ending-endorsement.svg"
+      },
+      "hideCaptions": true
+    },
+    {
+      "id": "ending-5",
+      "start": 33.45333333333321,
+      "end": 43.333333333333215,
+      "text": "وفي أمريكا، اضطرت ريتا أودي إلى أن تكتب إلى زوجها رسالة لتحدّثه عن البيت الذي كانا يخططان للعيش فيه معًا.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.035
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/ending-rita-house.svg"
+      }
+    },
+    {
+      "id": "ending-6",
+      "start": 43.333333333333215,
+      "end": 51.67333333333321,
+      "text": "هكذا تفكّك التحالف. كان الطلاب يتذكّرون الانقلاب حين تخيّلوا ما قد تفعله أمريكا.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p28-2-gallery.svg"
+      }
+    },
+    {
+      "id": "ending-7",
+      "start": 51.67333333333321,
+      "end": 58.61333333333321,
+      "text": "وبعد أزمة الرهائن، صار الأمريكيون يتذكّرون الأسر حين يتخيّلون ما قد تفعله إيران.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p28-3-letters.svg"
+      }
+    },
+    {
+      "id": "ending-8",
+      "start": 58.61333333333321,
+      "end": 66.29333333333321,
+      "text": "وبعد عقود، قضى دبلوماسيون سنوات يتفاوضون على اتفاق نووي رغم كل ذلك الخلاف.",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/p24-1-negotiations.svg"
+      },
+      "hideCaptions": true
+    },
+    {
+      "id": "ending-9",
+      "start": 66.29333333333321,
+      "end": 76.8,
+      "text": "ثم انسحب الرئيس الأمريكي الجديد من الاتفاق. وفي طهران عاد السؤال. كم يدوم الوعد حين يغادر صاحبه منصبه؟",
+      "layout": "free",
+      "speaker": "none",
+      "characters": [],
+      "props": [],
+      "actions": [],
+      "camera": {
+        "zoom": [
+          1,
+          1.028
+        ],
+        "drift": false
+      },
+      "transition": "cut",
+      "bg": {
+        "type": "image",
+        "image": "art/ending-agreement-withdrawal.svg"
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "box",
+    "fontSize": 38
+  },
+  "customProps": {
+    "ballot_box": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><path d=\"M29 99L62 78H163L174 101V171H29Z\" fill=\"#3a7875\" stroke=\"#253638\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M29 99H174M69 92H133\" fill=\"none\" stroke=\"#253638\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M74 25L141 43 129 87 59 70Z\" fill=\"#f8efda\" stroke=\"#253638\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M85 55L95 66 117 45\" fill=\"none\" stroke=\"#bc6852\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "decree": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><path d=\"M43 17H132L163 49V180H43Z\" fill=\"#f8efda\" stroke=\"#253638\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M131 17V50H162\" fill=\"none\" stroke=\"#253638\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M61 70L137 70\" fill=\"none\" stroke=\"#838e7c\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M61 88L115 88\" fill=\"none\" stroke=\"#838e7c\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M61 106L137 106\" fill=\"none\" stroke=\"#838e7c\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M61 124L115 124\" fill=\"none\" stroke=\"#838e7c\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"128\" cy=\"149\" r=\"15\" fill=\"#bc6852\" stroke=\"#253638\" stroke-width=\"3\"/></svg>",
+    "embassy_window": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect x=\"19\" y=\"34\" width=\"162\" height=\"132\" rx=\"6\" fill=\"#b36b54\" stroke=\"#253638\" stroke-width=\"6\"/><rect x=\"48\" y=\"53\" width=\"103\" height=\"92\" rx=\"1\" fill=\"#749b9e\" stroke=\"#f8efda\" stroke-width=\"5\"/><path d=\"M25 112L25 178\" fill=\"none\" stroke=\"#253638\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M54 112L54 178\" fill=\"none\" stroke=\"#253638\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M83 112L83 178\" fill=\"none\" stroke=\"#253638\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M112 112L112 178\" fill=\"none\" stroke=\"#253638\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M141 112L141 178\" fill=\"none\" stroke=\"#253638\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170 112L170 178\" fill=\"none\" stroke=\"#253638\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M19 157L181 157\" fill=\"none\" stroke=\"#253638\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "goblet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><g transform=\"translate(100 100) scale(0.9)\"><path d=\"M-37 -80H37L31 -24Q27 8 0 9Q-27 8 -31 -24Z\" fill=\"#c4e1db\" stroke=\"#253638\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-31 -42H31L28 -23Q23 0 0 2Q-23 0 -28 -23Z\" fill=\"#dcaa57\" stroke=\"none\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 8L0 74\" fill=\"none\" stroke=\"#253638\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-32 80Q0 64 32 80Z\" fill=\"#f8efda\" stroke=\"#253638\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>",
+    "order_book": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect x=\"30\" y=\"22\" width=\"140\" height=\"155\" rx=\"7\" fill=\"#f8efda\" stroke=\"#253638\" stroke-width=\"6\"/><rect x=\"30\" y=\"22\" width=\"140\" height=\"34\" rx=\"5\" fill=\"#3a7875\" stroke=\"#253638\" stroke-width=\"4\"/><path d=\"M48 77L150 77\" fill=\"none\" stroke=\"#a5aa93\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 98L150 98\" fill=\"none\" stroke=\"#a5aa93\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 119L150 119\" fill=\"none\" stroke=\"#a5aa93\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 140L150 140\" fill=\"none\" stroke=\"#a5aa93\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M65 138L134 78\" fill=\"none\" stroke=\"#bc6852\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "parliament_seat": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect x=\"50\" y=\"27\" width=\"100\" height=\"96\" rx=\"17\" fill=\"#3a7875\" stroke=\"#253638\" stroke-width=\"6\"/><rect x=\"35\" y=\"118\" width=\"130\" height=\"28\" rx=\"5\" fill=\"#8b5848\" stroke=\"#253638\" stroke-width=\"6\"/><path d=\"M50 147L45 181\" fill=\"none\" stroke=\"#253638\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 147L155 181\" fill=\"none\" stroke=\"#253638\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "rotary_phone": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><path d=\"M40 91Q45 67 71 65H131Q152 68 156 94L177 146Q184 166 159 169H40Q17 166 26 145Z\" fill=\"#3a7875\" stroke=\"#253638\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"101\" cy=\"114\" r=\"29\" fill=\"#f8efda\" stroke=\"#253638\" stroke-width=\"5\"/><circle cx=\"101\" cy=\"114\" r=\"11\" fill=\"#8b5848\" stroke=\"none\" stroke-width=\"4\"/><circle cx=\"122\" cy=\"114\" r=\"3\" fill=\"#253638\" stroke=\"none\" stroke-width=\"4\"/><circle cx=\"117.08871093443899\" cy=\"127.4964210244073\" r=\"3\" fill=\"#253638\" stroke=\"none\" stroke-width=\"4\"/><circle cx=\"104.6520590030416\" cy=\"134.68000157249276\" r=\"3\" fill=\"#253638\" stroke=\"none\" stroke-width=\"4\"/><circle cx=\"90.50718636227069\" cy=\"132.19068063498125\" r=\"3\" fill=\"#253638\" stroke=\"none\" stroke-width=\"4\"/><circle cx=\"81.27024142492354\" cy=\"121.192817707213\" r=\"3\" fill=\"#253638\" stroke=\"none\" stroke-width=\"4\"/><circle cx=\"81.26172958814129\" cy=\"106.83057316458677\" r=\"3\" fill=\"#253638\" stroke=\"none\" stroke-width=\"4\"/><circle cx=\"90.48563219391602\" cy=\"95.8217693479705\" r=\"3\" fill=\"#253638\" stroke=\"none\" stroke-width=\"4\"/><circle cx=\"104.62754428895805\" cy=\"93.31568414397886\" r=\"3\" fill=\"#253638\" stroke=\"none\" stroke-width=\"4\"/><circle cx=\"117.07270223150506\" cy=\"100.48451839639547\" r=\"3\" fill=\"#253638\" stroke=\"none\" stroke-width=\"4\"/><path d=\"M18 75Q13 47 43 37Q101 19 160 37Q187 49 182 75L157 87 138 65Q99 54 61 65L42 88Z\" fill=\"#253638\" stroke=\"#253638\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "tanker": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><path d=\"M10 115H189L164 151H40Z\" fill=\"#3a7875\" stroke=\"#253638\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"37\" y=\"87\" width=\"27\" height=\"26\" rx=\"1\" fill=\"#f8efda\" stroke=\"#253638\" stroke-width=\"4\"/><rect x=\"40\" y=\"70\" width=\"18\" height=\"16\" rx=\"1\" fill=\"#bc6852\" stroke=\"#253638\" stroke-width=\"4\"/><rect x=\"76\" y=\"99\" width=\"18\" height=\"14\" rx=\"2\" fill=\"#dcaa57\" stroke=\"#253638\" stroke-width=\"3\"/><rect x=\"99\" y=\"99\" width=\"18\" height=\"14\" rx=\"2\" fill=\"#dcaa57\" stroke=\"#253638\" stroke-width=\"3\"/><rect x=\"122\" y=\"99\" width=\"18\" height=\"14\" rx=\"2\" fill=\"#dcaa57\" stroke=\"#253638\" stroke-width=\"3\"/><rect x=\"145\" y=\"99\" width=\"18\" height=\"14\" rx=\"2\" fill=\"#dcaa57\" stroke=\"#253638\" stroke-width=\"3\"/></svg>",
+    "toast_pair": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><g transform=\"translate(79 104) scale(0.69)\"><path d=\"M-37 -80H37L31 -24Q27 8 0 9Q-27 8 -31 -24Z\" fill=\"#c4e1db\" stroke=\"#253638\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-31 -42H31L28 -23Q23 0 0 2Q-23 0 -28 -23Z\" fill=\"#dcaa57\" stroke=\"none\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 8L0 74\" fill=\"none\" stroke=\"#253638\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-32 80Q0 64 32 80Z\" fill=\"#f8efda\" stroke=\"#253638\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(134 107) scale(0.62)\"><path d=\"M-37 -80H37L31 -24Q27 8 0 9Q-27 8 -31 -24Z\" fill=\"#c4e1db\" stroke=\"#253638\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-31 -42H31L28 -23Q23 0 0 2Q-23 0 -28 -23Z\" fill=\"#dcaa57\" stroke=\"none\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 8L0 74\" fill=\"none\" stroke=\"#253638\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-32 80Q0 64 32 80Z\" fill=\"#f8efda\" stroke=\"#253638\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+  }
+}

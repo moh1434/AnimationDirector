@@ -13,9 +13,10 @@ __pycache__/
 .ruff_cache/
 .mypy_cache/
 
-projects/*/voice.wav
-projects/*/voices*/
-projects/*/voice-takes/
+projects/**/voice.wav
+projects/**/voice-??.wav
+projects/**/voices*/
+projects/**/voice-takes/
 projects/old/*
 # ---------- Render output & caches ----------
 out/
@@ -28,6 +29,24 @@ dist/
 hyperframes/renders/
 hyperframes/vendor/
 *.tmp
+
+# Think Like Wendy batch logs, upload scratch data and earlier takes
+/DEV/think-batch/*.log
+/DEV/think-batch/*.err
+/DEV/think-batch/youtube-metadata.txt
+/projects/explainer/[0-9][0-9]-*/first-reading/
+
+# Cover working copies and previews (plate.png is a source image)
+/DEV/think-batch/series-covers/backup/
+/DEV/think-batch/series-covers/[0-9]*.png
+/DEV/think-batch/series-covers/heads.png
+/DEV/think-batch/series-covers/top.png
+/DEV/think-batch/series-covers/preview.png
+
+# Local playlist and render report generated from out/ files
+/DEV/Scripts/logical-fallacies-playlist/Think Like Wendy.m3u8
+/DEV/Scripts/logical-fallacies-playlist/WATCH.html
+/DEV/Scripts/logical-fallacies-playlist/DELIVERY.md
 
 # ---------- Secrets ----------
 .env

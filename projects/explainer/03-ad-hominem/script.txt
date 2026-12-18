@@ -1,0 +1,14 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.32 | 4.17 | She was right. They laughed anyway. Because of an old grade.
+4.54 | 9.15 | Meet Sara. Her group project is due tomorrow, and the group is checking the last slide.
+9.42 | 15.70 | Sara spots something. "Wait, this total is wrong. Twelve times three is thirty-six, not thirty-two."
+15.97 | 19.65 | Ryan laughs. "You failed math last year. What do you know?"
+20.20 | 24.24 | The group laughs too. Sara goes quiet. And the thirty-two stays on the slide.
+24.95 | 28.76 | A week later, the project comes back. Points off. For that total.
+29.19 | 37.06 | This is called ad hominem. It's Latin for "to the person." It means attacking the person who makes a point, instead of the point itself.
+37.32 | 45.47 | Remember the test from last time? Does this reason make the claim more likely? Sara's old grade is about Sara. The claim was about the slide.
+46.28 | 54.95 | So why does it work on us? Because judging a person is faster than checking an idea. And when the group laughs, nobody wants to be on the losing side.
+55.39 | 61.61 | But a bad grade last year doesn't make twelve times three equal thirty-two. Anyone could check it in two seconds.
+62.00 | 75.91 | Now, sometimes a person's record does matter: when you have to take their word for it. If someone who's pranked the group before says, "The teacher moved the deadline," it's fair to double-check. But when the point can be checked, check the point, not the person.
+76.06 | 80.93 | So here's your shield question: if someone I like said this, would I accept it?
+82.92 | 94.04 | Your turn. At a new job, the new hire suggests a faster way to do the reports. A coworker says: "You've been here two weeks." Where's the fallacy? Write it in the comments.

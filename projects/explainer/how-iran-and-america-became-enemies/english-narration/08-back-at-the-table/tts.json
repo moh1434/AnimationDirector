@@ -1,0 +1,19 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Diplomats tried to revive the agreement. By June 2025, when the United States struck Iranian nuclear facilities, those talks had yet to bring the deal back into effect. In February 2026, the United States and Israel attacked Iran, and Iran retaliated across the region. Those events have histories of their own. What our earlier timeline helps explain is why an American promise could be hard to defend in Tehran and an Iranian assurance hard to defend in Washington. Each government could point to a real occasion when people on its side had trusted, or depended on, the other and paid for it."
+    },
+    {
+      "who": "wendy",
+      "text": "Go back to that dinner in Tehran. Carter looked across the table and saw a reliable partner. An Iranian who remembered Mossadegh could look at the same two men and see a ruler who had come back with foreign help. Later, an American opening a letter from a hostage could look at the embassy and see what it cost when a government failed to protect the people inside. None of those people needed an ancient quarrel to explain what they saw. They had memories with dates, names and addresses. Carter’s toast tells us what the alliance looked like from the dinner table. To understand how it ended, you have to walk outside."
+    }
+  ]
+}

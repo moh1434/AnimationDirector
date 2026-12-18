@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "After everything I did for you?"
+    },
+    {
+      "who": "wendy",
+      "text": "Noah's about to turn in his homework. Ryan leans over. \"Please, let me copy it. My dad's gonna be so mad.\""
+    },
+    {
+      "who": "wendy",
+      "text": "Noah hesitates. Ryan adds, \"Remember last term? Who stayed up helping you with that essay?\" Noah remembers. It was almost midnight."
+    },
+    {
+      "who": "wendy",
+      "text": "He feels awful. He takes a picture of the page and sends it. Ryan copies every answer. Even the one Noah crossed out."
+    },
+    {
+      "who": "wendy",
+      "text": "That's a guilt trip. Here, feeling sorry for Ryan and owing him a favor are supposed to settle whether he should copy the work."
+    },
+    {
+      "who": "wendy",
+      "text": "And Noah really is grateful. Remember what Ryan did for him? He sat there asking questions until Noah figured out what he wanted to say."
+    },
+    {
+      "who": "wendy",
+      "text": "If Noah had handed in Ryan's essay, would that have been the same favor? There's a difference between helping somebody learn and handing over the answers."
+    },
+    {
+      "who": "wendy",
+      "text": "Noah can care about his friend and still say, \"I know you're stressed. I'll stay with you. Let's work through the first one together.\""
+    },
+    {
+      "who": "wendy",
+      "text": "Here's your shield question. Take away the guilt: is there still a reason?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. A manager asks you to stay late without pay. \"After everything I've done for you, you won't give me one evening?\" Where's the fallacy? Write it in the comments."
+    }
+  ]
+}

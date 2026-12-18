@@ -22,6 +22,7 @@ For shot selection, continuity, and portrait examples use [Portrait direction](R
   "fps": 30,                       // follows video.json, else VIDEO_FPS in .env (default 30)
   "duration": 31.2,                // the voice's length; the video is never shorter, and may be longer
   "endHold": 0,                    // optional: seconds the picture runs on after the voice ends
+  "transitionDuration": 0.6,       // optional: seconds every transition of this video lasts (default 0.32)
   "cast": {
     "host": { "preset": "host" },
     "doc":  { "preset": "scientist", "look": { "shirt": "#ff6b8b" } }
@@ -94,7 +95,7 @@ turn by themselves; `color` = motorcycle, `color2` = jacket, helmet and food box
 `delivery_rider_art` (Berry's painting and jewelry), `delivery_motorcycle` (parked, nobody on it); `delivery_rider_waiting` and `delivery_rider_art_waiting` are the same, stopped (swap them with `at`/`out`). For a cut scene use
 `"anchor": "bottom"`, `"motion": "none"`, size 0.7: alone on a plain `bg`, or crossing `street` at y 0.97 with
 `"x": -0.5, "move": [{"at": 0, "duration": 4, "x": 1.5, "ease": "linear"}]` (from 1.5 to -0.5 when flipped).
-The family's home: settings `home_kitchen`, `garage` (Wendy's workshop) and `hallway` (the garage door on the right; `open_doorway` at x 0.779,
+The family's home: settings `home_kitchen`, `garage` and `hallway` (the garage door on the right; `open_doorway` at x 0.779,
 y 0.834, size 0.55 opens it), each with `"time"`. Home props: `kitchen_table` (x 0.5, y 0.955, size 0.5, zIndex 6: actors stand behind it at
 y 0.885; its top is 108 of 200 units up), `kitchen_chair`, `food_boxes`, `food_box` (color = ribbon), `noodle_box`, `noodle_pan`,
 `ribbon_bow`, `cooking_spoon`, `easel` (seen from behind), `paintbrush`, `paper_bag`, `sandwich`, `pouf` (a seat for `sit_front`), `screen_back`. An actor who `move`s walks, so don't move a seated actor: cut to a new shot with them in place.
@@ -322,6 +323,7 @@ ticks for counting numbers, a ding for ideas…). Only the important ones are ke
 not clatter; `"sfxDensity": "sparse" | "normal" | "full"` (top level of the storyboard) changes how
 many. Add your own (always kept) with
 `sfx: [{at:"@boom", name:"thud"}]` — names: pop tick boop ding sparkle whoosh swoosh swish boing hit thud iris.
+A text with `"sfx": false` gets no automatic swoosh or tick (for example a hook title on the first frame).
 Music is composed per video (pretty_midi → Tone.js) and scored to the picture: the tempo is fitted
 so transitions and title cards land on beats, the melody plays only in the voice's pauses, and the
 ending lands after the last word (see `build/spotting.json`). Set `"music"` in video.json to a mood

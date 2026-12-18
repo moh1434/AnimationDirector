@@ -1,0 +1,1315 @@
+{
+  "version": 1,
+  "title": "What Is an Argument, Anyway?",
+  "language": "en",
+  "fps": 30,
+  "duration": 101.18,
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    },
+    "lina": {
+      "preset": "girl",
+      "look": {
+        "build": "teen",
+        "head": "bean",
+        "eyes": "flick",
+        "hair": "wavy",
+        "hairColor": "#3b2a24",
+        "skin": "#ffffff",
+        "outfit": "hoodieskirt",
+        "shirt": "#5bc0be",
+        "pants": "#3b4a6b",
+        "shoes": "#f4f1ea",
+        "sneakers": true,
+        "blush": true
+      }
+    },
+    "noah": {
+      "preset": "student",
+      "look": {
+        "build": "teen",
+        "head": "square",
+        "eyes": "big",
+        "hair": "shaggy",
+        "hairColor": "#2b2630",
+        "skin": "#ffffff",
+        "outfit": "hoodie",
+        "shirt": "#f08a4b",
+        "pants": "#41557a",
+        "shoes": "#f4f1ea",
+        "sneakers": true
+      }
+    },
+    "dad": {
+      "preset": "student",
+      "look": {
+        "build": "adult",
+        "head": "wide",
+        "eyes": "halfshut",
+        "hair": "tuft",
+        "hairColor": "#2b2630",
+        "skin": "#ffffff",
+        "facial": "mustache",
+        "outfit": "shirt",
+        "shirt": "#7a9cc6",
+        "pants": "#4b4b58",
+        "shoes": "#5a3e2b"
+      }
+    }
+  },
+  "directedBy": "claude",
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 4.6,
+      "layout": "host_talk",
+      "bg": "lilac",
+      "speaker": "host",
+      "hideCaptions": true,
+      "characters": [
+        {
+          "who": "host",
+          "pose": "explain",
+          "expression": "smug"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Two reasons.",
+          "style": "title",
+          "at": 0,
+          "out": 4.35,
+          "y": 0.16,
+          "sfx": false
+        },
+        {
+          "text": "Only one works.",
+          "style": "title",
+          "at": "@Only",
+          "out": 4.35,
+          "y": 0.31,
+          "color": "#ffc83d"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@Only",
+          "who": "host",
+          "pose": "point_up",
+          "expression": "smug"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.06
+        ]
+      },
+      "text": "Same question. Two different reasons. Only one of them actually works."
+    },
+    {
+      "id": "kitchen",
+      "start": 4.6,
+      "end": 8.46,
+      "layout": "story",
+      "bg": {
+        "type": "home_kitchen",
+        "time": "dusk"
+      },
+      "speaker": "none",
+      "transition": "fade",
+      "characters": [
+        {
+          "who": "noah",
+          "x": 0.35,
+          "y": 0.885,
+          "size": 0.42,
+          "facing": "right",
+          "pose": "idle",
+          "expression": "happy"
+        },
+        {
+          "who": "dad",
+          "x": 0.67,
+          "y": 0.885,
+          "size": 0.42,
+          "facing": "left",
+          "pose": "phone",
+          "holding": "phone",
+          "expression": "neutral"
+        }
+      ],
+      "props": [
+        {
+          "name": "kitchen_table",
+          "at": 0,
+          "x": 0.5,
+          "y": 0.955,
+          "size": 0.5,
+          "zIndex": 6,
+          "enter": "none",
+          "motion": "none"
+        },
+        {
+          "name": "laptop",
+          "at": 0,
+          "x": 0.37,
+          "y": 0.79,
+          "size": 0.16,
+          "zIndex": 7,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@asks",
+          "who": "noah",
+          "pose": "wave",
+          "expression": "excited"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ]
+      },
+      "text": "Meet Noah. He wants a new laptop, so he asks his dad."
+    },
+    {
+      "id": "first-try",
+      "start": 8.46,
+      "end": 13.3,
+      "layout": "story",
+      "bg": {
+        "type": "home_kitchen",
+        "time": "dusk"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "noah",
+          "x": 0.35,
+          "y": 0.885,
+          "size": 0.42,
+          "facing": "right",
+          "pose": "explain",
+          "expression": "worried"
+        },
+        {
+          "who": "dad",
+          "x": 0.67,
+          "y": 0.885,
+          "size": 0.42,
+          "facing": "left",
+          "pose": "phone",
+          "holding": "phone",
+          "expression": "neutral"
+        }
+      ],
+      "props": [
+        {
+          "name": "kitchen_table",
+          "at": 0,
+          "x": 0.5,
+          "y": 0.955,
+          "size": 0.5,
+          "zIndex": 6,
+          "enter": "none",
+          "motion": "none"
+        },
+        {
+          "name": "laptop",
+          "at": 0,
+          "x": 0.37,
+          "y": 0.79,
+          "size": 0.16,
+          "zIndex": 7,
+          "enter": "none",
+          "motion": "none"
+        },
+        {
+          "name": "clock",
+          "at": "@ten",
+          "x": 0.34,
+          "y": 0.5,
+          "size": 0.16,
+          "motion": "spin"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ]
+      },
+      "transition": "fade",
+      "text": "First try. Noah says: \"Dad, my laptop takes ten minutes just to open my homework.\""
+    },
+    {
+      "id": "dad-listens",
+      "start": 13.3,
+      "end": 17.01,
+      "layout": "story",
+      "bg": {
+        "type": "home_kitchen",
+        "time": "dusk"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "noah",
+          "x": 0.35,
+          "y": 0.885,
+          "size": 0.42,
+          "facing": "right",
+          "pose": "idle",
+          "expression": "happy"
+        },
+        {
+          "who": "dad",
+          "x": 0.67,
+          "y": 0.885,
+          "size": 0.42,
+          "facing": "left",
+          "pose": "think",
+          "expression": "thinking",
+          "lookAt": {
+            "x": 0.8,
+            "y": 0.2
+          }
+        }
+      ],
+      "props": [
+        {
+          "name": "kitchen_table",
+          "at": 0,
+          "x": 0.5,
+          "y": 0.955,
+          "size": 0.5,
+          "zIndex": 6,
+          "enter": "none",
+          "motion": "none"
+        },
+        {
+          "name": "laptop",
+          "at": 0,
+          "x": 0.37,
+          "y": 0.79,
+          "size": 0.16,
+          "zIndex": 7,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@real",
+          "who": "dad",
+          "emote": "exclaim",
+          "expression": "surprised"
+        },
+        {
+          "at": "@listening",
+          "who": "dad",
+          "pose": "idle",
+          "expression": "happy"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ],
+        "punch": [
+          "@real"
+        ]
+      },
+      "transition": "fade",
+      "text": "Dad looks up. That's a real problem. He's listening."
+    },
+    {
+      "id": "plus-everyone",
+      "start": 17.01,
+      "end": 21.33,
+      "layout": "story",
+      "bg": {
+        "type": "home_kitchen",
+        "time": "dusk"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "noah",
+          "x": 0.35,
+          "y": 0.885,
+          "size": 0.42,
+          "facing": "right",
+          "pose": "explain",
+          "expression": "happy"
+        },
+        {
+          "who": "dad",
+          "x": 0.67,
+          "y": 0.885,
+          "size": 0.42,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        {
+          "name": "kitchen_table",
+          "at": 0,
+          "x": 0.5,
+          "y": 0.955,
+          "size": 0.5,
+          "zIndex": 6,
+          "enter": "none",
+          "motion": "none"
+        },
+        {
+          "name": "laptop",
+          "at": 0,
+          "x": 0.37,
+          "y": 0.79,
+          "size": 0.16,
+          "zIndex": 7,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@Plus",
+          "who": "noah",
+          "pose": "cheer",
+          "expression": "excited"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ]
+      },
+      "transition": "fade",
+      "text": "Then Noah adds one more thing: \"Plus, everyone in my class has a new one!\""
+    },
+    {
+      "id": "dad-stops",
+      "start": 21.33,
+      "end": 25.18,
+      "layout": "story",
+      "bg": {
+        "type": "home_kitchen",
+        "time": "dusk"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "noah",
+          "x": 0.35,
+          "y": 0.885,
+          "size": 0.42,
+          "facing": "right",
+          "pose": "cheer",
+          "expression": "excited"
+        },
+        {
+          "who": "dad",
+          "x": 0.67,
+          "y": 0.885,
+          "size": 0.42,
+          "facing": "left",
+          "pose": "phone",
+          "holding": "phone",
+          "expression": "neutral"
+        }
+      ],
+      "props": [
+        {
+          "name": "kitchen_table",
+          "at": 0,
+          "x": 0.5,
+          "y": 0.955,
+          "size": 0.5,
+          "zIndex": 6,
+          "enter": "none",
+          "motion": "none"
+        },
+        {
+          "name": "laptop",
+          "at": 0,
+          "x": 0.37,
+          "y": 0.79,
+          "size": 0.16,
+          "zIndex": 7,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@stops",
+          "who": "noah",
+          "pose": "idle",
+          "expression": "shocked"
+        },
+        {
+          "at": "@So",
+          "who": "noah",
+          "pose": "shrug",
+          "expression": "confused",
+          "emote": "question"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ]
+      },
+      "transition": "fade",
+      "text": "And just like that, Dad stops listening. So what happened?"
+    },
+    {
+      "id": "parts",
+      "start": 25.18,
+      "end": 27.37,
+      "layout": "title",
+      "bg": {
+        "type": "burst"
+      },
+      "speaker": "none",
+      "transition": "fade",
+      "title": "Argument",
+      "subtitle": "Two parts",
+      "text": "Every argument has two parts."
+    },
+    {
+      "id": "claim-reason",
+      "start": 27.37,
+      "end": 33.23,
+      "layout": "hero",
+      "bg": "lilac",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "explain",
+          "expression": "happy",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "speech",
+          "at": 0,
+          "enter": "pop"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Claim: what to believe or do",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.38
+        },
+        {
+          "text": "Reason: why you should",
+          "style": "label",
+          "at": "@reason",
+          "x": 0.62,
+          "y": 0.45,
+          "color": "#ffc83d"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@reason",
+          "who": "host",
+          "pose": "point_up"
+        }
+      ],
+      "transition": "fade",
+      "text": "A claim: what someone wants you to believe or do. And a reason: why you should."
+    },
+    {
+      "id": "noah-claim",
+      "start": 33.23,
+      "end": 36.96,
+      "layout": "hero",
+      "bg": "sky",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "noah",
+          "pose": "explain",
+          "expression": "determined",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "laptop",
+          "at": 0
+        }
+      ],
+      "texts": [
+        {
+          "text": "Claim: I need a new laptop",
+          "style": "label",
+          "at": "@claim",
+          "x": 0.62,
+          "y": 0.6
+        },
+        {
+          "text": "2 reasons",
+          "style": "label",
+          "at": "@two",
+          "x": 0.62,
+          "y": 0.66,
+          "color": "#ffc83d"
+        }
+      ],
+      "transition": "fade",
+      "text": "Noah's claim: he needs a new laptop. And he gave two reasons."
+    },
+    {
+      "id": "lina-callback",
+      "start": 36.96,
+      "end": 43.77,
+      "layout": "hero",
+      "bg": "mint",
+      "speaker": "none",
+      "transition": "fade",
+      "characters": [
+        {
+          "who": "lina",
+          "pose": "hold",
+          "holding": "cream-jar",
+          "expression": "thinking",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "cream-jar",
+          "at": 0,
+          "out": "@But",
+          "enter": "pop"
+        },
+        {
+          "name": "question",
+          "at": "@But",
+          "enter": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Claim: this cream works",
+          "style": "label",
+          "at": "@claim",
+          "x": 0.62,
+          "y": 0.54
+        },
+        {
+          "text": "Reason: lots of girls bought it",
+          "style": "label",
+          "at": "@reason",
+          "x": 0.6,
+          "y": 0.6
+        },
+        {
+          "text": "Proof it works?",
+          "style": "label",
+          "at": "@But",
+          "x": 0.62,
+          "y": 0.66,
+          "color": "#ff6b6b"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@But",
+          "who": "lina",
+          "expression": "confused"
+        }
+      ],
+      "text": "Remember Lina's cream? The claim: this cream works. The reason: lots of girls bought it. But buying it doesn't show that it works."
+    },
+    {
+      "id": "fallacy",
+      "start": 43.77,
+      "end": 48.6,
+      "layout": "title",
+      "bg": {
+        "type": "burst"
+      },
+      "speaker": "none",
+      "transition": "fade",
+      "title": "Fallacy",
+      "subtitle": "A reason that sounds convincing but doesn't support the claim",
+      "text": "That's a fallacy: a reason that sounds convincing, but doesn't really support the claim."
+    },
+    {
+      "id": "test",
+      "start": 48.6,
+      "end": 55.83,
+      "layout": "hero",
+      "bg": "lilac",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "think",
+          "expression": "thinking",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "cross",
+          "at": "@does",
+          "out": "@Ask",
+          "enter": "pop"
+        },
+        {
+          "name": "magnifier",
+          "at": "@Ask",
+          "enter": "pop"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Sounds good?",
+          "style": "label",
+          "at": "@does",
+          "out": "@Ask",
+          "x": 0.62,
+          "y": 0.6
+        },
+        {
+          "text": "If the reason is true,",
+          "style": "label",
+          "at": "@Ask",
+          "x": 0.62,
+          "y": 0.54
+        },
+        {
+          "text": "is the claim more likely?",
+          "style": "label",
+          "at": "@Ask",
+          "x": 0.62,
+          "y": 0.6
+        }
+      ],
+      "actions": [
+        {
+          "at": "@Ask",
+          "who": "host",
+          "pose": "point",
+          "expression": "determined"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "punch": [
+          "@Ask"
+        ]
+      },
+      "transition": "fade",
+      "text": "So don't just ask: does this sound good? Ask: if this reason is true, does it make the claim more likely?"
+    },
+    {
+      "id": "reason-one",
+      "start": 55.83,
+      "end": 59.91,
+      "layout": "hero",
+      "bg": "sky",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "explain",
+          "expression": "happy",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "clock",
+          "at": 0
+        },
+        {
+          "name": "check",
+          "at": "@Yes",
+          "x": 0.75,
+          "y": 0.36,
+          "size": 0.12
+        }
+      ],
+      "texts": [
+        {
+          "text": "Takes 10 minutes",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.6
+        },
+        {
+          "text": "About the laptop",
+          "style": "label",
+          "at": "@That",
+          "x": 0.62,
+          "y": 0.66,
+          "color": "#3ddc97"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "@Yes",
+          "name": "ding"
+        }
+      ],
+      "transition": "fade",
+      "text": "A slow laptop? Yes. That's about the laptop."
+    },
+    {
+      "id": "reason-two",
+      "start": 59.91,
+      "end": 65.13,
+      "layout": "hero",
+      "bg": "sky",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "shrug",
+          "expression": "neutral",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "person_icon",
+          "at": 0
+        },
+        {
+          "name": "question",
+          "at": "@That",
+          "x": 0.75,
+          "y": 0.36,
+          "size": 0.12
+        }
+      ],
+      "texts": [
+        {
+          "text": "Everyone has one",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.6
+        },
+        {
+          "text": "About the class",
+          "style": "label",
+          "at": "@That",
+          "x": 0.62,
+          "y": 0.66,
+          "color": "#ff6b6b"
+        }
+      ],
+      "transition": "fade",
+      "text": "Everyone in class has one? That's about the class, not about Noah's laptop."
+    },
+    {
+      "id": "pile",
+      "start": 65.13,
+      "end": 71.87,
+      "layout": "hero",
+      "bg": "peach",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "noah",
+          "pose": "shrug",
+          "expression": "smug",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "speech",
+          "at": 0,
+          "motion": "bounce"
+        }
+      ],
+      "texts": [
+        {
+          "text": "2 reasons beat 1?",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.38
+        },
+        {
+          "text": "A pile feels strong",
+          "style": "label",
+          "at": "@pile",
+          "x": 0.62,
+          "y": 0.45
+        }
+      ],
+      "actions": [
+        {
+          "at": "@We",
+          "who": "noah",
+          "expression": "confused"
+        }
+      ],
+      "transition": "fade",
+      "text": "Noah thought two reasons would beat one. We all do it: we pile up reasons, because a pile feels strong."
+    },
+    {
+      "id": "pile-vs-one",
+      "start": 71.87,
+      "end": 75.67,
+      "layout": "hero",
+      "bg": "peach",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "explain",
+          "expression": "determined",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "cross",
+          "at": 0,
+          "out": "@does",
+          "enter": "pop"
+        },
+        {
+          "name": "check",
+          "at": "@does",
+          "enter": "pop"
+        }
+      ],
+      "texts": [
+        {
+          "text": "10 reasons that miss",
+          "style": "label",
+          "at": "@ten",
+          "x": 0.62,
+          "y": 0.6
+        },
+        {
+          "text": "< 1 that supports",
+          "style": "label",
+          "at": "@does",
+          "x": 0.62,
+          "y": 0.66,
+          "color": "#3ddc97"
+        }
+      ],
+      "transition": "fade",
+      "text": "But ten reasons that don't support the claim don't add up to one that does."
+    },
+    {
+      "id": "starts-it",
+      "start": 75.67,
+      "end": 79.33,
+      "layout": "hero",
+      "bg": "mint",
+      "speaker": "host",
+      "transition": "fade",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "present",
+          "expression": "happy",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "speech",
+          "at": 0,
+          "enter": "pop"
+        }
+      ],
+      "texts": [
+        {
+          "text": "A good reason",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.38
+        },
+        {
+          "text": "starts the conversation",
+          "style": "label",
+          "at": "@starts",
+          "x": 0.62,
+          "y": 0.45,
+          "color": "#3ddc97"
+        }
+      ],
+      "text": "And a good reason doesn't end the conversation. It starts it."
+    },
+    {
+      "id": "fix-first",
+      "start": 79.33,
+      "end": 85.4,
+      "layout": "story",
+      "bg": {
+        "type": "home_kitchen",
+        "time": "dusk"
+      },
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "noah",
+          "x": 0.36,
+          "y": 0.885,
+          "size": 0.42,
+          "facing": "right",
+          "pose": "idle",
+          "expression": "neutral"
+        },
+        {
+          "who": "dad",
+          "x": 0.62,
+          "y": 0.885,
+          "size": 0.42,
+          "facing": "left",
+          "pose": "explain",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        {
+          "name": "kitchen_table",
+          "at": 0,
+          "x": 0.5,
+          "y": 0.955,
+          "size": 0.5,
+          "zIndex": 6,
+          "enter": "none",
+          "motion": "none"
+        },
+        {
+          "name": "laptop",
+          "at": 0,
+          "x": 0.5,
+          "y": 0.79,
+          "size": 0.16,
+          "zIndex": 7,
+          "enter": "none",
+          "motion": "none"
+        }
+      ],
+      "actions": [
+        {
+          "at": "@fair",
+          "who": "noah",
+          "expression": "happy"
+        },
+        {
+          "at": "@checking",
+          "who": "dad",
+          "pose": "point_down",
+          "expression": "thinking"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.08
+        ]
+      },
+      "transition": "fade",
+      "text": "Dad might still say, \"Let's try fixing it first.\" That's fair. He's checking the reason."
+    },
+    {
+      "id": "shield",
+      "start": 85.4,
+      "end": 92.3,
+      "layout": "hero",
+      "bg": "teal",
+      "speaker": "none",
+      "transition": "fade",
+      "props": [
+        {
+          "name": "shield",
+          "at": 0,
+          "color": "#3b8df0"
+        }
+      ],
+      "characters": [
+        {
+          "who": "noah",
+          "pose": "think",
+          "expression": "thinking",
+          "x": 0.87,
+          "size": 0.36
+        }
+      ],
+      "texts": [
+        {
+          "text": "What's the reason,",
+          "style": "label",
+          "at": "w:9",
+          "x": 0.44,
+          "y": 0.66
+        },
+        {
+          "text": "and does it really",
+          "style": "label",
+          "at": "w:9",
+          "x": 0.44,
+          "y": 0.71
+        },
+        {
+          "text": "support the claim?",
+          "style": "label",
+          "at": "w:9",
+          "x": 0.44,
+          "y": 0.76
+        }
+      ],
+      "actions": [
+        {
+          "at": "@claim",
+          "who": "noah",
+          "expression": "happy",
+          "pose": "idle"
+        }
+      ],
+      "text": "So here's a shield question that works on every trick in this series: what's the reason, and does it really support the claim?"
+    },
+    {
+      "id": "your-turn",
+      "start": 92.3,
+      "end": 94.8,
+      "layout": "host_talk",
+      "bg": {
+        "type": "burst"
+      },
+      "speaker": "host",
+      "hideCaptions": true,
+      "transition": "fade",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "point",
+          "expression": "excited"
+        }
+      ],
+      "texts": [
+        {
+          "text": "QUIZ TIME",
+          "style": "label",
+          "at": 0,
+          "out": 2.15,
+          "y": 0.11
+        },
+        {
+          "text": "Your turn!",
+          "style": "big",
+          "at": 0,
+          "out": 2.15,
+          "y": 0.27
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "ding"
+        },
+        {
+          "at": "@Your",
+          "name": "boing"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "punch": [
+          "@Your"
+        ]
+      },
+      "text": "Your turn."
+    },
+    {
+      "id": "quiz-ad",
+      "start": 94.8,
+      "end": 97.8,
+      "layout": "hero",
+      "bg": "yellow",
+      "speaker": "none",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "point",
+          "expression": "smug",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "phone",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.52,
+          "size": 0.36
+        }
+      ],
+      "texts": [
+        {
+          "text": "\"Buy my course.",
+          "style": "label",
+          "at": "@Buy",
+          "x": 0.62,
+          "y": 0.25
+        },
+        {
+          "text": "It changed my life.\"",
+          "style": "label",
+          "at": "@Buy",
+          "x": 0.62,
+          "y": 0.3
+        }
+      ],
+      "transition": "fade",
+      "text": "A video says: \"Buy my course. It changed my life.\""
+    },
+    {
+      "id": "answer",
+      "start": 97.8,
+      "end": 101.18,
+      "layout": "hero",
+      "bg": "yellow",
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "pose": "point",
+          "expression": "excited",
+          "x": 0.2,
+          "size": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "speech",
+          "at": 0,
+          "enter": "pop",
+          "x": 0.62,
+          "y": 0.48,
+          "size": 0.5
+        },
+        {
+          "name": "arrow_down",
+          "at": "@Write",
+          "motion": "bounce",
+          "x": 0.7,
+          "y": 0.74,
+          "size": 0.08
+        }
+      ],
+      "texts": [
+        {
+          "text": "\"Buy my course.",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.25,
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "It changed my life.\"",
+          "style": "label",
+          "at": 0,
+          "x": 0.62,
+          "y": 0.3,
+          "enter": "none",
+          "sfx": false
+        },
+        {
+          "text": "Claim: ______",
+          "style": "label",
+          "at": "@claim",
+          "x": 0.62,
+          "y": 0.43
+        },
+        {
+          "text": "Reason: ______",
+          "style": "label",
+          "at": "@reason",
+          "x": 0.62,
+          "y": 0.5
+        },
+        {
+          "text": "Write it in the comments",
+          "style": "label",
+          "at": "@Write",
+          "x": 0.62,
+          "y": 0.65,
+          "color": "#ffc83d"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "@Write",
+          "name": "pop"
+        }
+      ],
+      "camera": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "punch": [
+          "@Write"
+        ]
+      },
+      "transition": "fade",
+      "text": "What's the claim, and what's the reason? Write it in the comments."
+    }
+  ],
+  "inputsHash": "36e1110453dc",
+  "captionsByFormat": {
+    "youtube": false,
+    "shorts": true,
+    "square": true
+  },
+  "endHold": 2,
+  "transitionDuration": 0.6
+}

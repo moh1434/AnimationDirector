@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "One decision ruins everything?"
+    },
+    {
+      "who": "wendy",
+      "text": "Sara hates her job. Every week her shifts change at the last minute. She finally decides to leave."
+    },
+    {
+      "who": "wendy",
+      "text": "A friend says, \"If you quit now, you'll quit everything. You'll never keep a job. You'll end up with nothing.\""
+    },
+    {
+      "who": "wendy",
+      "text": "That night Sara opens her resignation email. She can practically see herself packing up her apartment. She closes the laptop."
+    },
+    {
+      "who": "wendy",
+      "text": "That's a slippery slope. Someone walks you through a chain of consequences as if the first step makes the whole trip inevitable."
+    },
+    {
+      "who": "wendy",
+      "text": "The ending is so vivid you forget to check how you got there. Let's walk it backward. Why would Sara quit every job she ever gets?"
+    },
+    {
+      "who": "wendy",
+      "text": "She stayed at her last one for two years. And here's the part her friend never asked about. Sara already has an offer with regular hours."
+    },
+    {
+      "who": "wendy",
+      "text": "Some chains make sense. If she leaves before payday with no savings and rent due tomorrow, a shortfall is a real concern. You can explain that link."
+    },
+    {
+      "who": "wendy",
+      "text": "Here's your shield question. What's the reason for each step?"
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. A teacher says, \"If we let one student bring snacks to class, pretty soon this room will be a restaurant.\" Where's the fallacy? Write it in the comments."
+    }
+  ]
+}

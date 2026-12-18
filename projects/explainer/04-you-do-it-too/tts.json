@@ -1,0 +1,56 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy",
+      "engine": "qwen3"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Mom, you do it too!"
+    },
+    {
+      "who": "wendy",
+      "text": "It's dinner. Layla's halfway through a video when Mom asks her to put her phone down. Layla looks across the table."
+    },
+    {
+      "who": "wendy",
+      "text": "Mom's phone lights up. Layla points. \"You're on yours all day! You even checked it during my concert.\""
+    },
+    {
+      "who": "wendy",
+      "text": "Now they're counting how many times Mom checked her phone. Dinner's getting cold. Guess who's still watching that video?"
+    },
+    {
+      "who": "wendy",
+      "text": "There's a name for that move. The appeal to hypocrisy. You say \"you too.\" You dismiss someone's advice because they don't follow it themselves."
+    },
+    {
+      "who": "wendy",
+      "text": "And honestly, it stings when somebody makes a rule you have to follow and they don't. Layla has a fair point about that."
+    },
+    {
+      "who": "wendy",
+      "text": "But imagine Mom had left her phone upstairs. Would Layla's video suddenly get any louder? It was drowning out the conversation either way."
+    },
+    {
+      "who": "wendy",
+      "text": "Mom's habits tell us something about how fair she's being. We still have to decide whether dinner would be better with both phones away."
+    },
+    {
+      "who": "wendy",
+      "text": "So here's your shield question. Even if they do it too, is what they said true?"
+    },
+    {
+      "who": "wendy",
+      "text": "Layla hits pause. \"Okay, Mom. Can we both put them away? I want to tell you what happened today.\""
+    },
+    {
+      "who": "wendy",
+      "text": "Your turn. A coworker walks in late. When his manager mentions it, he says, \"You were late last week.\" Where's the fallacy? Write it in the comments."
+    }
+  ]
+}

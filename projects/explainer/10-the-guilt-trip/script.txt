@@ -1,0 +1,11 @@
+# Cut from wendy take 1 by voice-pick (see TTS.md). start | end | words
+0.30 | 1.97 | After everything I did for you?
+2.21 | 9.05 | Noah's about to turn in his homework. Ryan leans over. "Please, let me copy it. My dad's gonna be so mad."
+9.24 | 16.87 | Noah hesitates. Ryan adds, "Remember last term? Who stayed up helping you with that essay?" Noah remembers. It was almost midnight.
+16.87 | 24.19 | He feels awful. He takes a picture of the page and sends it. Ryan copies every answer. Even the one Noah crossed out.
+24.83 | 31.16 | That's a guilt trip. Here, feeling sorry for Ryan and owing him a favor are supposed to settle whether he should copy the work.
+31.31 | 38.76 | And Noah really is grateful. Remember what Ryan did for him? He sat there asking questions until Noah figured out what he wanted to say.
+39.27 | 47.03 | If Noah had handed in Ryan's essay, would that have been the same favor? There's a difference between helping somebody learn and handing over the answers.
+47.03 | 53.92 | Noah can care about his friend and still say, "I know you're stressed. I'll stay with you. Let's work through the first one together."
+54.15 | 58.37 | Here's your shield question. Take away the guilt: is there still a reason?
+59.17 | 68.57 | Your turn. A manager asks you to stay late without pay. "After everything I've done for you, you won't give me one evening?" Where's the fallacy? Write it in the comments.

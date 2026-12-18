@@ -1,0 +1,42 @@
+{
+  "n": 21,
+  "name": "21-sunk-cost",
+  "title": "Sunk Cost",
+  "lead": "ryan",
+  "friend": "sara",
+  "labels": [
+    "Back at the shop",
+    "Another repair",
+    "Paid already",
+    "Money spent",
+    "Starting today",
+    "Compare the options",
+    "A prepaid course"
+  ],
+  "shield": "If I were starting today, would I choose this?",
+  "school": false,
+  "stages": [
+    "Hook",
+    "Scene",
+    "Scene",
+    "Scene",
+    "Naming",
+    "Explanation",
+    "Explanation",
+    "Explanation",
+    "Shield",
+    "Quiz"
+  ],
+  "lines": [
+    "Would you pay for it again?",
+    "Ryan's car is back at the shop. The mechanic gives him a new estimate. Sara asks if he's thought about taking the bus to work.",
+    "Ryan pulls a stack of receipts out of the glove box. \"Look how much I've already spent. I can't stop now.\"",
+    "He pays for another repair. A week later, the car won't start. This time he has one more receipt to show Sara.",
+    "That's the sunk cost trap. Money you can't get back starts making decisions about money you still have.",
+    "It feels like walking away would waste all those repairs. But put the receipts in a drawer for a second. Will any of that money come back if Ryan pays again?",
+    "Now he can compare the next repair with a bus pass. How long will the fix last? Can he get to his early shift on time?",
+    "Maybe fixing the car really is his best option. The old breakdowns tell him something about reliability. The amount he's already spent can't settle today's decision.",
+    "Here's your shield question. If I were starting today, would I choose this?",
+    "Your turn. You hate an after-school course. You can leave, but there's no refund. \"I paid for the whole term, so I have to stay.\" Where's the trap? Write it in the comments."
+  ]
+}

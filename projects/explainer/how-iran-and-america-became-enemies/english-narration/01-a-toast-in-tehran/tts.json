@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "On New Year’s Eve, 1977, the American president raised a glass to the shah of Iran. Jimmy Carter praised the stability of the country his host governed. Less than two years later, Americans were being held hostage in their own embassy in that same city. What happened between the dinner and the embassy gate? Part of the answer was already sitting at that table. To see it, we need to know why the shah once fled Iran, who helped him return, and who in Iran remembered the price."
+    }
+  ]
+}

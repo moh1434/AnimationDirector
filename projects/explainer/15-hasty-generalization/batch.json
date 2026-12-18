@@ -1,0 +1,42 @@
+{
+  "n": 15,
+  "name": "15-hasty-generalization",
+  "title": "Hasty Generalization",
+  "lead": "ryan",
+  "friend": "noah",
+  "labels": [
+    "One big win",
+    "Five thousand",
+    "All his savings?",
+    "A vivid story",
+    "One out of how many?",
+    "The missing cases",
+    "One strict teacher"
+  ],
+  "shield": "How many cases is this based on?",
+  "school": false,
+  "stages": [
+    "Hook",
+    "Scene",
+    "Scene",
+    "Scene",
+    "Naming",
+    "Explanation",
+    "Explanation",
+    "Explanation",
+    "Shield",
+    "Quiz"
+  ],
+  "lines": [
+    "Five thousand dollars. One month.",
+    "At lunch, Noah shows Ryan a screenshot. \"My cousin made five thousand dollars in a month with this trading app.\"",
+    "Ryan looks at his savings. It took him a year to put that much away. He opens the app and starts typing in the whole amount.",
+    "Then he pauses. He knows exactly how much one person made. How much did everybody else make? He hasn't got a clue.",
+    "That's a hasty generalization. You take a tiny sample and use it to make a much bigger claim than it can support.",
+    "A story about somebody's cousin is easy to picture. Especially when you can already picture what you'd do with that money.",
+    "Imagine two rooms. In one, nearly everybody made money. In the other, one person made money and everybody else lost it. The very same screenshot could come from either room.",
+    "One story can show what's possible. To figure out what's typical, Ryan needs a wider view, including people who lost money.",
+    "Here's your shield question. How many cases is this based on?",
+    "Your turn. A student meets one strict teacher from another school. \"Wow, all the teachers there must be strict.\" Where's the fallacy? Write it in the comments."
+  ]
+}

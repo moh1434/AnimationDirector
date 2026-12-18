@@ -1,0 +1,27 @@
+{
+  "language": "en",
+  "takes": 1,
+  "voices": {
+    "wendy": {
+      "library": "wendy"
+    }
+  },
+  "lines": [
+    {
+      "who": "wendy",
+      "text": "Over the following decades, the shah became a close American partner. He wanted a powerful military and bought American arms. Washington saw an ally near the Soviet Union and the Gulf’s oil routes. The shah also pursued changes at home. His program called the White Revolution included land reform, and Iranian women gained the vote in 1963. Women’s organizations had worked for political rights before the palace claimed the achievement. A woman casting a ballot and an official announcing reform are two ways to illustrate that moment. Only one of them lets you see the voter."
+    },
+    {
+      "who": "wendy",
+      "text": "A ballot also leaves something out. The shah concentrated power, and his security service, SAVAK, monitored and repressed opponents. Someone could welcome a reform and still fear what happened to people who criticized the ruler. At the dinner in Tehran, Carter praised the shah’s leadership and the affection he believed the Iranian people felt for him. We know Carter said that because the toast survives. A toast tells you how a president chose to greet his host. It’s a pretty unusual way to find out what the guests who weren’t invited thought."
+    },
+    {
+      "who": "wendy",
+      "text": "In 1978, demonstrations and strikes made opposition visible on a scale the palace could hardly miss. Oil workers could interrupt the income on which the state depended. Merchants could close their shops. Religious networks could bring people together. Secular nationalists, leftists and religious activists could agree that the shah should go while wanting quite different countries to come after him. One of his most influential opponents was Ayatollah Ruhollah Khomeini, a Shiite cleric in exile. For him, the shah’s close ties to America were themselves an argument against the monarchy."
+    },
+    {
+      "who": "wendy",
+      "text": "The shah left in January 1979. Khomeini returned in February, the monarchy collapsed, and Iran became an Islamic republic. This time the shah would never return. But the American embassy remained open, and Iran had a provisional prime minister, Mehdi Bazargan, who maintained contacts with Americans. Imagine having to decide what to do with that embassy now. To diplomats, it was a place where people who disagreed could still speak to each other. To revolutionaries who remembered 1953, the building could look like the place from which the revolution might be undone."
+    }
+  ]
+}

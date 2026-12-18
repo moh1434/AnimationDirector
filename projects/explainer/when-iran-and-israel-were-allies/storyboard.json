@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "title": "When Iran and Israel Cooperated to Build an Oil Pipeline",
+  "language": "en",
+  "fps": 30,
+  "duration": 56.3,
+  "cast": {
+    "host": {
+      "preset": "wendy"
+    }
+  },
+  "directedBy": "Wendy explainer production",
+  "scenes": [
+    {
+      "id": "harbor",
+      "start": 0,
+      "end": 4.73,
+      "text": "In 1969, a tanker carrying Iranian oil could stop in Israel,",
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/harbor.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "light": "none",
+      "transition": "cut",
+      "camera": {
+        "zoom": [
+          1.035,
+          1
+        ],
+        "focus": {
+          "x": 0.5,
+          "y": 0.48
+        },
+        "drift": false
+      }
+    },
+    {
+      "id": "two-ships",
+      "start": 4.73,
+      "end": 9.15,
+      "text": "and its cargo could still reach Europe. The trick? The oil changed ships.",
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/two-ships.svg"
+      },
+      "speaker": "host",
+      "characters": [
+        {
+          "who": "host",
+          "x": 0.26,
+          "y": 0.72,
+          "size": 0.37,
+          "pose": "present",
+          "expression": "thinking",
+          "facing": "right",
+          "enter": "none"
+        }
+      ],
+      "actions": [
+        {
+          "who": "host",
+          "at": 2.25,
+          "pose": "explain",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        {
+          "name": "cargo_tanker",
+          "x": 0.38,
+          "y": 0.45,
+          "size": 0.22,
+          "enter": "fade",
+          "motion": "none",
+          "at": 1.45,
+          "move": [
+            {
+              "at": 1.5,
+              "duration": 1.2,
+              "x": 0.51,
+              "y": 0.45,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            }
+          ]
+        }
+      ],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.026
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "suez",
+      "start": 9.15,
+      "end": 14.9,
+      "text": "Two years earlier, the Suez Canal had closed. Find it on the map. Now move your finger",
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/suez.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.025
+        ],
+        "drift": false,
+        "focus": {
+          "x": 0.28,
+          "y": 0.6
+        }
+      }
+    },
+    {
+      "id": "eilat",
+      "start": 14.9,
+      "end": 20.35,
+      "text": "east to Eilat, an Israeli port on the Red Sea. That’s where the first tanker unloaded.",
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/eilat.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "cargo_drop",
+          "x": 0.65,
+          "y": 0.7708333333333334,
+          "size": 0.081,
+          "enter": "fade",
+          "motion": "none",
+          "at": 3.3,
+          "move": [
+            {
+              "at": 3.46,
+              "duration": 1.55,
+              "x": 0.6981481481481482,
+              "y": 0.7057291666666666,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            }
+          ]
+        }
+      ],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.025,
+          1.045
+        ],
+        "drift": false,
+        "focus": {
+          "x": 0.28,
+          "y": 0.6
+        }
+      }
+    },
+    {
+      "id": "route",
+      "start": 20.35,
+      "end": 29.68,
+      "text": "Iran, then ruled by the shah, and Israel had teamed up to build a pipeline. It carried the oil overland to Ashkelon, on the Mediterranean.",
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/route.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "cargo_drop",
+          "x": 0.6981481481481482,
+          "y": 0.7057291666666666,
+          "size": 0.081,
+          "enter": "fade",
+          "motion": "none",
+          "at": 3.75,
+          "move": [
+            {
+              "at": 5.01,
+              "duration": 1.25,
+              "x": 0.6814814814814815,
+              "y": 0.5890625,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            },
+            {
+              "at": 6.26,
+              "duration": 1.17,
+              "x": 0.6212962962962963,
+              "y": 0.4510416666666667,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            }
+          ]
+        }
+      ],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.026
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "north-port",
+      "start": 29.68,
+      "end": 33.1,
+      "text": "There, another tanker could pick it up for the voyage to Europe.",
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/north-port.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "cargo_tanker",
+          "x": 0.48055555555555557,
+          "y": 0.4635416666666667,
+          "size": 0.22,
+          "enter": "none",
+          "motion": "none",
+          "move": [
+            {
+              "at": 1,
+              "duration": 2.3,
+              "x": 0.30185185185185187,
+              "y": 0.42604166666666665,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            }
+          ]
+        }
+      ],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.026
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "split",
+      "start": 33.1,
+      "end": 42.13,
+      "text": "Iran gained another route to its customers. Israel gained a steady source of fuel. Some of that Iranian oil stayed in Israel, and the rest could travel on.",
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/split.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "cargo_drop",
+          "x": 0.5092592592592593,
+          "y": 0.58125,
+          "size": 0.081,
+          "enter": "fade",
+          "motion": "none",
+          "at": 4.8,
+          "move": [
+            {
+              "at": 5.1,
+              "duration": 0.8,
+              "x": 0.16111111111111112,
+              "y": 0.5807291666666666,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            },
+            {
+              "at": 5.9,
+              "duration": 0.65,
+              "x": 0.16111111111111112,
+              "y": 0.5338541666666666,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            }
+          ]
+        },
+        {
+          "name": "cargo_drop",
+          "x": 0.5092592592592593,
+          "y": 0.58125,
+          "size": 0.081,
+          "enter": "fade",
+          "motion": "none",
+          "at": 6.85,
+          "move": [
+            {
+              "at": 6.9,
+              "duration": 0.7,
+              "x": 0.8064814814814815,
+              "y": 0.5807291666666666,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            },
+            {
+              "at": 7.6,
+              "duration": 0.65,
+              "x": 0.8064814814814815,
+              "y": 0.625,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            }
+          ]
+        }
+      ],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.026
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "rupture",
+      "start": 42.13,
+      "end": 47.85,
+      "text": "In 1979, Iran’s revolution brought down the shah, and the oil partnership ended.",
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/rupture.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1.045,
+          1
+        ],
+        "drift": false
+      }
+    },
+    {
+      "id": "handoff",
+      "start": 47.85,
+      "end": 56.3,
+      "text": "But look at those two ships again. They never had to meet. For nearly a decade, the pipeline Iran and Israel built together made that handoff possible.",
+      "layout": "free",
+      "bg": {
+        "type": "image",
+        "image": "art/handoff.svg"
+      },
+      "speaker": "none",
+      "characters": [],
+      "actions": [],
+      "props": [
+        {
+          "name": "cargo_drop",
+          "x": 0.6268518518518519,
+          "y": 0.775,
+          "size": 0.081,
+          "enter": "fade",
+          "motion": "none",
+          "at": 2.9,
+          "move": [
+            {
+              "at": 3.05,
+              "duration": 0.65,
+              "x": 0.6981481481481482,
+              "y": 0.7057291666666666,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            },
+            {
+              "at": 3.7,
+              "duration": 1.2,
+              "x": 0.6814814814814815,
+              "y": 0.5890625,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            },
+            {
+              "at": 4.9,
+              "duration": 1.15,
+              "x": 0.6212962962962963,
+              "y": 0.4510416666666667,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            },
+            {
+              "at": 6.05,
+              "duration": 1,
+              "x": 0.4462962962962963,
+              "y": 0.46875,
+              "facing": "keep",
+              "ease": "sine.inOut"
+            }
+          ]
+        }
+      ],
+      "light": "none",
+      "transition": "fade",
+      "camera": {
+        "zoom": [
+          1,
+          1.026
+        ],
+        "drift": false
+      }
+    }
+  ],
+  "inputsHash": "b9b724fd491a",
+  "captionsByFormat": {
+    "shorts": true
+  },
+  "endHold": 1.05,
+  "captions": {
+    "enabled": true,
+    "style": "box",
+    "fontSize": 54,
+    "maxChars": 19,
+    "position": 0.162
+  }
+}
